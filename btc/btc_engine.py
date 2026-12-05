@@ -1903,7 +1903,8 @@ def m12(ctx):
           [s["verdict"], s["confidence"], s["ta"], s["line"],
            f"LONG close>{f0(lp.get('zone', (np.nan, np.nan))[1])} / BO close>={f0(br.get('trigger'))}",
            f0(lp.get("stop")), f0(lp.get("t1")),
-           "/".join(f"{sc[b]['prob'] * 100:.0f}%" for b in ("BULL", "BASE", "BEAR")), " | ".join(s["kill"])]
+           "/".join(f"{sc[b]['prob'] * 100:.0f}%" for b in ("BULL", "BASE", "BEAR")),
+           " · ".join(f"({i}) {k}" for i, k in enumerate(s["kill"], 1))]  # no "|" inside a field: the row is pipe-delimited
     ctx["res"]["M12"] = {"head": LOG_HEAD, "row": row}
     p = OUT / f"logrow_{ctx['close_date'] + pd.Timedelta(days=1):%Y%m%d}.csv"
     import csv

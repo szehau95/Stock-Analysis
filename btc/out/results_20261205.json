@@ -1,5 +1,5 @@
 {
- "run_utc": "2026-12-05T08:31:51.225741+00:00",
+ "run_utc": "2026-12-05T08:35:06.845669+00:00",
  "close_date": "04/12/2026",
  "close": 45429.12,
  "results": {
@@ -2531,7 +2531,7 @@
     "34677",
     "45000",
     "46%/38%/16%",
-    "UP \u2192 HOLD/BUY DIPS if one pillar alone reaches: Flows & Demand >= +0.17, On-chain Behaviour >= +1.92, Macro & Liquidity >= +0.97. Most reachable = Flows: ETF 20D net flow back above its median (+17,289 BTC) with stablecoin supply growing and Strategy buying | DOWN \u2192 REDUCE: Cycle & Valuation alone <= +0.63, or a weekly close below $34,677 (structure lost, TA bear target opens) | Either way: a Strategy 8-K showing BTC sales or basic mNAV < 0.8x \u2192 DOWN; buying resumed at mNAV > 1.0x \u2192 UP"
+    "(1) UP \u2192 HOLD/BUY DIPS if one pillar alone reaches: Flows & Demand >= +0.17, On-chain Behaviour >= +1.92, Macro & Liquidity >= +0.97. Most reachable = Flows: ETF 20D net flow back above its median (+17,289 BTC) with stablecoin supply growing and Strategy buying \u00b7 (2) DOWN \u2192 REDUCE: Cycle & Valuation alone <= +0.63, or a weekly close below $34,677 (structure lost, TA bear target opens) \u00b7 (3) Either way: a Strategy 8-K showing BTC sales or basic mNAV < 0.8x \u2192 DOWN; buying resumed at mNAV > 1.0x \u2192 UP"
    ]
   }
  },
