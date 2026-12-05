@@ -1,0 +1,160 @@
+
+<main>
+<section class="part" id="strategy">
+<div class="band"><div class="wrap">
+<h2>1 · The strategy in plain English</h2>
+<p>Everything here is about one set of trading rules, called v3, and the plan that holds it. Each evening v3 decides whether the money should sit in a 3× fund, a normal fund or cash. The plan keeps v3 to a fifth of your money, so its bad years stay bearable.</p>
+</div></div>
+<div class="wrap">
+
+<h3>The funds, and the words this guide uses</h3>
+<p>You only need a handful of terms. Each one is used the same way all the way through.</p>
+<div class="scroll"><table class="tbl" id="glossary">
+<thead><tr><th style="width:24%">Term</th><th>What it means</th></tr></thead>
+<tbody>
+<tr><td><b>QQQ</b></td><td>A fund that tracks the Nasdaq-100: the 100 largest non-financial companies on the Nasdaq, mostly big tech. Every v3 signal is read from QQQ’s price.</td></tr>
+<tr><td><b>TQQQ</b></td><td>A leveraged ETF that aims to move three times as much as QQQ each day. QQQ up 1%: TQQQ up about 3%. QQQ down 1%: TQQQ down about 3%.</td></tr>
+<tr><td><b>PSQ</b></td><td>An inverse fund that aims to move the opposite way to QQQ each day, so it rises when QQQ falls. v3 uses it as a hedge.</td></tr>
+<tr><td><b>VOO</b></td><td>A fund that tracks the S&amp;P 500, the 500 largest US companies. v3 parks banked profit here: the “VOO vault”.</td></tr>
+<tr><td><b>Cash (T-bills)</b></td><td>Short-term US government bills. When v3 is “in cash”, the money sits here and earns interest.</td></tr>
+<tr><td><b>200-day average</b></td><td>The average of QQQ’s closing prices over the last 200 trading days, about ten months. Above it, the long-term trend is up; below it, down. Drawn as the red line on every chart.</td></tr>
+<tr><td><b>Second close above or below</b></td><td>A close is the price at the end of the trading day. v3 acts on the second close on the new side of the 200-day average, not the first, so a one-day blip doesn’t trigger a trade.</td></tr>
+<tr><td><b>Volatility</b></td><td>How violently QQQ has been moving: the typical size of its daily moves over the last 20 trading days, stated as a yearly rate. In the calm 2004–06 market it stayed at 10–24%; on 9 Apr 2020, just after the Covid crash, it was 80%. v3’s limit for holding 3× is 35%.</td></tr>
+<tr><td><b>2-day RSI</b></td><td>A 0 to 100 gauge of how hard QQQ has moved over the last two days. Below 5 means it has been sold off very hard (deeply oversold); above 70 means it has bounced hard.</td></tr>
+<tr><td><b>Stretched</b></td><td>QQQ far above its 200-day average. In the logs, v3 steps down from TQQQ to QQQ at about 25% above it, and back up at about 20%.</td></tr>
+<tr><td><b>Bounce trade</b></td><td>A short trade while v3 is out of the market: when the 2-day RSI closes below 5, all the cash goes into QQQ for at most 10 trading days.</td></tr>
+<tr><td><b>Hedge</b></td><td>After 40 trading days in cash, half the cash goes into PSQ, so the v3 sleeve earns money if QQQ keeps falling.</td></tr>
+<tr><td><b>Banking</b></td><td>When the TQQQ holding is up about 75%, two-thirds of it moves into VOO, locking in part of the gain.</td></tr>
+<tr><td><b>Re-entry</b></td><td>The second close back above the 200-day average after a correction: the moment it feels like “the correction is over”.</td></tr>
+<tr><td><b>Drill</b></td><td>One correction and recovery, from a re-entry to the next exit, replayed action by action. There are eleven, from 2000 to 2026.</td></tr>
+<tr><td><b>Whipsaw, chop</b></td><td>A whipsaw is a quick in-and-out when QQQ hovers around its 200-day average; each one costs a few percent. Chop is a sideways market that causes one whipsaw after another.</td></tr>
+<tr><td><b>Fall, low, give-back</b></td><td>A fall (or drawdown) is how far a value is below its previous high. A give-back is profit lost between a peak and the next exit.</td></tr>
+<tr><td><b>100% v3</b></td><td>The v3 rules running all of the money. Shown so you can see v3’s trades at full size.</td></tr>
+<tr><td><b>20/30/50</b></td><td>Your plan: 20% in v3, 30% in gold and 50% in a four-fund index. Also called “the plan”.</td></tr>
+<tr><td><b>TQQQ 2-close</b></td><td>The plain rule v3 grew out of: buy TQQQ at the second close above the 200-day average, sell everything at the second close below, nothing else. The benchmark in every table.</td></tr>
+</tbody></table></div>
+
+<h3>Why a 3× fund needs rules</h3>
+<p>TQQQ multiplies each <i>day’s</i> move, not each year’s, and over several days that cuts both ways. If QQQ rises 10% one day and falls 10% the next, it ends 1% down. A 3× fund rises 30%, falls 30% and ends 9% down.</p>
+<figure class="fig" id="fig-leverage">
+<div class="figbox">{{leverage}}</div>
+<figcaption>Two days, same moves, very different endings: a 10% rise then a 10% fall for QQQ, and the 3× version of the same two days.</figcaption>
+</figure>
+<p>In a calm, rising market the multiplying works for you. In a choppy or falling market it works against you, quickly. That is the whole reason for the rules. Every evening v3 asks three questions, using QQQ’s closing price:</p>
+<ol>
+<li><b>Is the trend up?</b> QQQ above its 200-day average. If not, stay in cash.</li>
+<li><b>Is the market calm?</b> Volatility at 35% or less. If not, hold plain QQQ, not 3×.</li>
+<li><b>Has it run too far?</b> QQQ about 25% above its average. If so, hold plain QQQ until it cools.</li>
+</ol>
+<p>Only when the trend is up, the market is calm and nothing is stretched does v3 hold TQQQ. While it is out, two smaller rules (the hedge and bounce trades) try to earn something from the falls.</p>
+
+<h3 id="plan">The plan: 20/30/50</h3>
+<p>Every action in this guide is v3’s, so in your plan it moves only the 20% v3 sleeve. Gold and the index just sit, apart from the monthly rebalancing check.</p>
+<div class="alloc" role="img" aria-label="20% v3, 30% gold, 25% VOO, 12.5% RSP, 6.25% SPMO, 6.25% MOAT">
+<span style="flex:20;background:var(--v3)">v3 20%</span><span style="flex:30;background:#b8902c">Gold 30%</span><span style="flex:25;background:var(--plan)">VOO 25%</span><span style="flex:12.5;background:#4f95e6">RSP 12.5%</span><span style="flex:6.25;background:#7aaeea" title="SPMO 6.25%">SPMO</span><span style="flex:6.25;background:#9dc2ef" title="MOAT 6.25%">MOAT</span>
+</div>
+<div class="alloc-key"><span>Index sleeve, 50% in all: VOO 25%, RSP 12.5%, SPMO 6.25%, MOAT 6.25%</span></div>
+<div class="scroll"><table class="tbl">
+<thead><tr><th>Sleeve</th><th class="r">Weight</th><th>What it holds</th></tr></thead>
+<tbody>
+<tr><td><b>v3</b></td><td class="r">20%</td><td>TQQQ / QQQ / T-bill cash + VOO vault, run by the v3 rules</td></tr>
+<tr><td><b>Gold</b></td><td class="r">30%</td><td>Gold</td></tr>
+<tr><td><b>Index</b></td><td class="r">50%</td><td>25% VOO, 12.5% RSP, 6.25% SPMO, 6.25% MOAT. RSP holds the S&amp;P 500 companies in equal amounts, SPMO its strongest recent performers (momentum), MOAT companies with lasting competitive advantages.</td></tr>
+</tbody></table></div>
+<ul>
+<li><b>Rebalancing:</b> on the first trading day of each month, check the weights. If any sleeve is more than 5 points off target, reset all three.</li>
+<li><b>Money into or out of v3:</b> split it in the same proportions v3 holds that day. If v3 is in cash, the money stays cash.</li>
+<li><b>The money in the drills:</b> the drills use the same money for all three columns: $100k at each re-entry from 2000 to 2018, then one $1M fund put in on 9 Apr 2020 and rolled over through every drill since.</li>
+</ul>
+
+<h4>$100k from 31 May 2000 to 13 Nov 2026</h4>
+<div class="scroll"><table class="tbl">
+<thead><tr><th></th><th class="r">20/30/50</th><th class="r">100% v3</th><th class="r">TQQQ 2-close</th></tr></thead>
+<tbody>
+<tr><td>End value</td><td class="r"><b>$3.81M</b></td><td class="r"><b>$74.0M</b></td><td class="r"><b>$5.74M</b></td></tr>
+<tr><td>Return a year</td><td class="r">14.8%</td><td class="r">28.4%</td><td class="r">16.5%</td></tr>
+<tr><td>Worst fall</td><td class="r">−33% <small>Oct 2007 – Oct 2008</small></td><td class="r">−48% <small>Sep 2001 – Mar 2003</small></td><td class="r">−75% <small>Jul 2000 – Mar 2003</small></td></tr>
+<tr><td>Worst 12 months</td><td class="r">−32%</td><td class="r">−44%</td><td class="r">−54%</td></tr>
+<tr><td>Worst 5 years</td><td class="r">+16%</td><td class="r">−26%</td><td class="r">−61%</td></tr>
+<tr><td>Losing calendar years</td><td class="r">4 of 27</td><td class="r">7 of 27</td><td class="r">12 of 27</td></tr>
+<tr><td>Return a year since Jan 2010</td><td class="r">17.0%</td><td class="r">32.7%</td><td class="r">24.9%</td></tr>
+<tr><td>Worst fall since 2010</td><td class="r">−25% <small>Covid</small></td><td class="r">−38% <small>2015–16</small></td><td class="r">−62% <small>Covid</small></td></tr>
+</tbody></table></div>
+<p>100% v3 makes far more in the backtest. The plan gives most of that up to cut the worst fall to −33% and keep every 5-year stretch positive, which is what makes the v3 rules possible to follow for decades. The reasons, the ramp-up and the kill switches are in the 20/30/50 go-live review.</p>
+
+<h3 id="rules">The v3 rules, one switch at a time</h3>
+<p>v3 only ever moves between five places: cash, cash with a hedge, a short bounce trade, plain QQQ and 3× TQQQ, plus the VOO vault where banked profit waits. This map shows every route between them and the reading that opens it.</p>
+<figure class="fig wide" id="fig-flow">
+<div class="figbox">{{flow}}</div>
+<figcaption>How v3 moves. Each arrow is one switch; the label says what triggers it. Nothing else moves the money: not the news, not a forecast, not a gut feeling.</figcaption>
+</figure>
+<p>Every decision uses that day’s closing price, and the order goes in at the next US market open, about 10:30pm Malaysia time. Each trade costs 0.1%, and cash earns T-bill interest. Here is each switch, why it exists, and a real day it fired.</p>
+
+<div class="rules">
+<div class="rule" style="--c:var(--s-tq)"><div><h4>Get in</h4><div class="sig">Second close above the 200-day average</div></div><div>
+<p><b>Does:</b> buys at the next open. TQQQ if volatility is 35% or less; plain QQQ if it is higher.</p>
+<p><b>Why:</b> big gains come in up-trends, and the 200-day average is a slow, simple test of the trend. Volatility decides how much leverage, so you never have to judge whether the bear is over.</p>
+<p class="eg">Real case: <a href="#sw-in">14 Mar 2003</a>, the re-entry that made +103% over 14 months, two months after a false start that lost 22%.</p></div></div>
+
+<div class="rule" style="--c:var(--s-cash)"><div><h4>Get out</h4><div class="sig">Second close below the 200-day average</div></div><div>
+<p><b>Does:</b> sells everything at the next open. The money waits in T-bills.</p>
+<p><b>Why:</b> the deep crashes happen below the average. A 3× fund that rides one down can lose most of its value, so v3 sells even when the market looks oversold.</p>
+<p class="eg">Real case: <a href="#sw-out">12 Sep 2000</a>. The RSI said “oversold”; TQQQ fell another 42% in the next four weeks.</p></div></div>
+
+<div class="rule" style="--c:var(--s-qq)"><div><h4>Too wild: step down</h4><div class="sig">Volatility over 35% while holding TQQQ</div></div><div>
+<p><b>Does:</b> swaps TQQQ for plain QQQ. Still in the market, without the 3×.</p>
+<p><b>Why:</b> big daily swings eat a 3× fund even when prices go nowhere, as the two-day example above shows.</p>
+<p class="eg">Real case: <a href="#sw-vol">3 Mar 2020</a>, nine days before the Covid exit.</p></div></div>
+
+<div class="rule" style="--c:var(--s-tq)"><div><h4>Calm again: step up</h4><div class="sig">Volatility back below 32%</div></div><div>
+<p><b>Does:</b> swaps QQQ back into TQQQ.</p>
+<p><b>Why:</b> the gap between 35% and 32% stops v3 flipping back and forth around a single number.</p>
+<p class="eg">Real case: <a href="#sw-vol">7 May 2020</a>, into 3× a month after a 29% crash.</p></div></div>
+
+<div class="rule" style="--c:var(--s-qq)"><div><h4>Stretched: step down</h4><div class="sig">QQQ about 25% above its 200-day; back at about 20%</div></div><div>
+<p><b>Does:</b> swaps TQQQ for QQQ until QQQ is back to about 20% above its average, then returns to TQQQ.</p>
+<p><b>Why:</b> a market far above its average has a long way to fall back to it, and 3× would triple that fall. The price is missing some of the last leg up.</p>
+<p class="eg">Real case: <a href="#sw-stretch">6 Aug 2020</a>, 25.2% above the 200-day.</p></div></div>
+
+<div class="rule" style="--c:var(--vault)"><div><h4>Bank</h4><div class="sig">TQQQ up about 75%</div></div><div>
+<p><b>Does:</b> moves two-thirds of the TQQQ into VOO, the vault.</p>
+<p><b>Why:</b> it locks in part of a big gain, so the next chop or crash gives back profit, not principal. All figures in this guide use the two-thirds banking rule adopted on 16 Nov 2026.</p>
+<p class="eg">Real case: <a href="#sw-bank">9 Jan 2020</a>, six weeks before Covid.</p></div></div>
+
+<div class="rule" style="--c:var(--s-hedge)"><div><h4>Hedge on</h4><div class="sig">40 trading days in cash</div></div><div>
+<p><b>Does:</b> puts half the cash into PSQ. It comes off only at a bounce buy or a re-entry.</p>
+<p><b>Why:</b> in a long bear market the sleeve earns money as prices fall. It is insurance, not a forecast, and it costs money in rallies.</p>
+<p class="eg">Real case: <a href="#sw-hedge">7 Nov 2000</a>; 100% v3 went from $86k to $205k while QQQ fell to 71% below its top.</p></div></div>
+
+<div class="rule" style="--c:var(--s-bounce)"><div><h4>Bounce buy</h4><div class="sig">2-day RSI closes below 5, while out</div></div><div>
+<p><b>Does:</b> sells the PSQ and puts all the cash into QQQ.</p>
+<p><b>Why:</b> after a very sharp sell-off, prices often bounce for a few days. The trade uses plain QQQ, is small and fast, and is capped at 10 days.</p>
+<p class="eg">Real case: <a href="#sw-bounce">4 Apr 2025</a>, at an RSI of 3.2 in the tariff crash.</p></div></div>
+
+<div class="rule" style="--c:var(--s-bounce)"><div><h4>Bounce sell</h4><div class="sig">First close above the 5-day average, RSI over 70, or day 10</div></div><div>
+<p><b>Does:</b> sells the QQQ. If the hedge was on, half the cash goes back into PSQ.</p>
+<p><b>Why:</b> it takes the bounce and steps aside. The 10-day cap stops a bounce trade turning into an unplanned long-term holding.</p>
+<p class="eg">Real case: <a href="#sw-bounce">9 Apr 2025</a>, the tariff-pause day, for +10.3%.</p></div></div>
+</div>
+<p>What v3 never does: read the news, sell a dip by hand while QQQ is above its 200-day, or skip a signal because the last one lost.</p>
+
+<h3 id="benchmark">The benchmark: TQQQ 2-close</h3>
+<p>TQQQ 2-close, the last column of every table, is the plain rule v3 started from: buy TQQQ at the second close above the 200-day average, sell everything to cash at the second close below, and nothing else. It replaces “TQQQ held”, which nobody could realistically sit through. Like v3, it pays 0.1% a trade and earns T-bill interest while in cash. Because both use exactly the same entries and exits, the gap between them is what v3’s extra rules add: the volatility switch, banking, bounce trades and the hedge.</p>
+
+<h3 id="howto">How to use this guide</h3>
+<p>The original was written as a drill, a test of your discipline. Use it the same way:</p>
+<ol>
+<li>Read each action’s Market and Numbers lines first.</li>
+<li>Cover the rest and decide what you would do, and how you would feel.</li>
+<li>Then read v3 did, Temptation and Discipline.</li>
+<li>Note every action where your gut disagreed with the rule. Those are the moments to rehearse.</li>
+</ol>
+<p>After the seven worked examples in part 2, the scorecard comes first: how the plan did year by year, every fall of 10% or more, and a one-line summary of each drill. Then come the drills, one per correction: the 2000–04 dot-com bear in full detail, then ten more since 2004, ending with your own re-entry on 13 Nov 2026 and a short checklist for the bad weeks.</p>
+<p>Every value is end of day after the action. Decisions use that day’s close, and orders are placed at the next US open (about 10:30pm Malaysia time). In the 2000–04 write-ups, Plan is your 20/30/50 total, with the 100% v3 value in brackets. In the drill tables, the 20/30/50 column also shows how far the plan was below its previous peak.</p>
+<h4>Reading the charts</h4>
+<p>Each drill chart has two panels. The top one shows QQQ’s price as a percentage change from the re-entry day, with its 200-day average in red; the background shading and the strip beneath it show what v3 held. Numbered circles mark the switches, and the list under each chart says why each one happened. The bottom panel shows the value of the money in each strategy.</p>
+{{legend_states}}
+{{legend_values}}
+<p class="src">The value lines join the values logged in the action tables (each action, plus the highest and lowest value between actions), so smaller wiggles in between are not drawn. TQQQ 2-close is logged only at its trades, so its line runs straight between them.</p>
+</div>
+</section>

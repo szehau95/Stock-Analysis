@@ -1,0 +1,3 @@
+# Downloaded price data: recreate with build/fetch_qqq.py
+build/data/qqq_ind.json
+__pycache__/

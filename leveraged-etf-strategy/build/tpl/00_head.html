@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leveraged ETF Strategy Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Schibsted+Grotesk:wght@700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE  work: a plain-English handbook for one trading strategy, with graphics-desk charts and exact tables
+   IDEA   a printed trading rulebook: each switch, the reading that fires it, and a dated real case since 2000
+   PICTURE growth of $100k since May 2000 for the three strategies, the big crashes shaded
+   COLOUR white paper, near-black ink, warm stone bands, brick red for the 200-day line; blue plan, orange v3, grey benchmark
+   TYPE   Schibsted Grotesk 800 for headings, Inter for text and tables
+   LAYOUT one 920px column: title and finding over key figures, then the growth chart full width; each part opens on a stone band */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141312);--ink:light-dark(#161412,#ebe7e1);--ink2:light-dark(#5a554e,#b4ada3);--rule:light-dark(#dfd9d0,#38342f);--stone:light-dark(#efeae3,#201e1b);--soft:light-dark(#f7f5f1,#1b1a18);--brick:light-dark(#b5311a,#ff8366);--plan:#257de0;--v3:#f47230;--tq:#8c8c8c;--held:#b9b3aa;--s-tq:#0f8a2c;--s-qq:#f2a600;--s-cash:#d9d5cf;--s-hedge:#dc3c3d;--s-bounce:#6a4ce2;--vault:#4a5a6c}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:60px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,"Helvetica Neue",Arial,sans-serif;overflow-x:clip;overflow-wrap:break-word;-webkit-text-size-adjust:100%}
+.wrap{max-width:920px;margin:0 auto;padding-left:max(4vw,16px);padding-right:max(4vw,16px)}
+h1,h2,h3,h4{font-family:"Schibsted Grotesk",Inter,Arial,sans-serif;letter-spacing:-.015em;line-height:1.1;text-wrap:balance;color:var(--ink)}
+h1{font-size:clamp(32px,5.2vw,50px);font-weight:800;margin:0 0 16px}
+h2{font-size:clamp(27px,3.8vw,38px);font-weight:800;margin:0 0 12px}
+h3{font-size:clamp(21px,2.7vw,26px);font-weight:800;margin:44px 0 10px}
+h4{font-size:18px;font-weight:700;margin:28px 0 8px}
+p{margin:0 0 14px;max-width:72ch}
+ul,ol{padding-left:22px;margin:0 0 16px}
+li{margin:0 0 8px;max-width:70ch}
+a{color:inherit;text-decoration-color:var(--brick);text-underline-offset:3px}
+b,strong{font-weight:650}
+small{font-size:.82em}
+.top{padding:44px 0 8px}
+.lede{font-size:19px;line-height:1.5;max-width:66ch}
+.src{font-size:14px;color:var(--ink2);margin-top:6px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:22px 0 18px}
+.kpi{border-top:3px solid var(--c);padding:10px 2px 0}
+.kpi .nm{font-weight:650;font-size:15px}
+.kpi .big{font:800 clamp(30px,4.4vw,40px)/1.05 "Schibsted Grotesk",Inter,sans-serif;letter-spacing:-.02em;margin:4px 0 2px;white-space:nowrap}
+.kpi .sm{font-size:14.5px;color:var(--ink2)}
+.kpi .sm b{color:var(--ink)}
+.toc{position:sticky;top:0;z-index:5;background:var(--bg);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.toc .wrap{display:flex;gap:4px 16px;overflow-x:auto;white-space:nowrap;padding-top:10px;padding-bottom:10px;scrollbar-width:thin}
+@media(min-width:760px){.toc .wrap{flex-wrap:wrap}}
+.toc a{flex:none;font-size:14.5px;font-weight:600;text-decoration:none;color:var(--ink2)}
+.toc a:hover,.toc a:focus{color:var(--ink);text-decoration:underline}
+@media(max-width:900px){.toc{position:static}}
+.band{background:var(--stone);padding:clamp(30px,4.5vw,56px) 0 clamp(22px,3vw,34px);margin-top:56px;border-top:3px solid var(--ink)}
+.band p{font-size:17.5px}
+.band .wrap>p:last-child{margin-bottom:0}
+.part>.wrap{padding-top:8px}
+.fig{margin:22px 0 26px}
+.figbox{background:#fff;color:#161412;border:1px solid var(--rule);border-radius:10px;padding:14px 14px 6px;overflow-x:auto}
+.figbox>svg{min-width:600px}
+.fig.wide .figbox>svg{min-width:640px}
+figcaption{font-size:14px;line-height:1.5;color:var(--ink2);margin-top:8px;max-width:80ch}
+.fig svg text{paint-order:stroke;stroke:#fff;stroke-width:3px;stroke-linejoin:round}
+.fig svg text.nb{stroke:none}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13.5px;color:var(--ink2);margin:10px 0 0}
+.lg{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.lg .ln{display:inline-block;width:22px;height:0;border-top:3px solid}
+.lg .ln.dash{border-top-style:dashed}
+.lg .bx{display:inline-block;width:14px;height:12px;border-radius:2px}
+.lg .vault{display:inline-block;width:10px;height:10px;transform:rotate(45deg);border:2px solid var(--vault);background:#fff;box-shadow:inset 0 0 0 2px #fff,inset 0 0 0 5px var(--vault)}
+.lg .badge,.kn{display:inline-flex;align-items:center;justify-content:center;flex:none;width:20px;height:20px;border-radius:50%;background:#161412;color:#fff;font:700 11px/1 Inter,sans-serif;font-style:normal}
+:root[data-theme=dark] .lg .badge,:root[data-theme=dark] .kn{background:#ebe7e1;color:#161412}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .lg .badge,:root:not([data-theme=light]) .kn{background:#ebe7e1;color:#161412}}
+.ln.plan{border-color:var(--plan)}.ln.v3{border-color:var(--v3)}.ln.tq{border-color:var(--tq)}.ln.held{border-color:var(--held)}.ln.price{border-color:var(--ink)}.ln.ma{border-color:#c8371e}
+.lg .dt{display:inline-block;width:11px;height:11px;border-radius:50%}.dt.plan{background:var(--plan)}.dt.v3{background:var(--v3)}.dt.tq{background:var(--tq)}
+.bx.win{background:var(--v3)}.bx.loss{background:#9e978d}
+.bx.s-tq{background:var(--s-tq)}.bx.s-qq{background:var(--s-qq)}.bx.s-cash{background:var(--s-cash)}.bx.s-hedge{background:var(--s-hedge)}.bx.s-bounce{background:var(--s-bounce)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.4;margin:14px 0 22px}
+th{font-weight:650;text-align:left;vertical-align:bottom;border-bottom:2px solid var(--ink);padding:7px 8px;font-size:13.5px;line-height:1.3}
+td{border-bottom:1px solid var(--rule);padding:7px 8px;vertical-align:top}
+th small,td small{display:block;font-weight:400;color:var(--ink2)}
+.tbl td.r,.tbl th.r{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tbl th.r{white-space:normal}
+.tbl td.r small{white-space:normal;min-width:7em}
+.tbl td.c,.tbl th.c{text-align:center}
+.tbl tbody tr:hover{background:var(--soft)}
+.tbl .best{font-weight:700}
+td .nw,.nw{white-space:nowrap}
+.note{border-left:4px solid var(--brick);background:var(--soft);padding:12px 16px;margin:18px 0;border-radius:0 8px 8px 0}
+.note p:last-child{margin:0}
+.note h4{margin-top:0}
+.pull{font:700 clamp(19px,2.4vw,22px)/1.35 "Schibsted Grotesk",Inter,sans-serif;margin:18px 0}
+.gut{font-style:italic}
+.lesson{border-top:2px solid var(--ink);padding-top:10px;margin-top:22px;font-size:17px}
+/* rulebook */
+.rules{display:grid;gap:12px;margin:18px 0 26px}
+.rule{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:4px 20px;border:1px solid var(--rule);border-left:6px solid var(--c);border-radius:8px;padding:14px 16px;background:var(--bg)}
+.rule h4{margin:0;font-size:18px}
+.rule .sig{font-size:14px;color:var(--ink2);margin-top:4px}
+.rule p{margin:0 0 6px;font-size:15.5px}
+.rule .eg{font-size:14.5px;color:var(--ink2)}
+.rule .eg a{font-weight:600;color:var(--ink)}
+@media(max-width:620px){.rule{grid-template-columns:minmax(0,1fr)}}
+/* switch examples */
+.sw{margin:40px 0 0}
+.sw h3{margin-top:0}
+.sw .read{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px 22px;margin:6px 0 4px}
+.sw .read p{font-size:15.5px;margin:0}
+.sw .read b{display:block;font-size:13.5px;color:var(--ink2);font-weight:650;margin-bottom:2px}
+/* numbered keys under drill charts */
+.key{list-style:none;padding:0;margin:12px 0 6px;display:grid;gap:9px}
+.key li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:10px;margin:0;max-width:none;font-size:14.5px;line-height:1.5}
+.key li b{font-weight:650}
+.key li>div>span{display:block;color:var(--ink2)}
+.key li>div>span.sub{color:var(--ink2);margin-top:2px}
+.key li>div>span.sub b{color:var(--ink)}
+.keynote{font-size:13px;color:var(--ink2)}
+/* action logs */
+details.logd{margin:18px 0 8px;border:1px solid var(--rule);border-radius:10px;padding:0}
+details.logd>summary{cursor:pointer;padding:12px 16px;font-weight:650;list-style:none;display:flex;justify-content:space-between;gap:10px;align-items:center}
+details.logd>summary::-webkit-details-marker{display:none}
+details.logd>summary::after{content:"Show";font-size:13px;font-weight:600;color:var(--ink2);border:1px solid var(--rule);border-radius:6px;padding:4px 10px;flex:none}
+details.logd[open]>summary::after{content:"Hide"}
+details.logd>summary:focus-visible{outline:2px solid var(--brick);outline-offset:2px;border-radius:10px}
+details.logd .scroll{padding:0 10px 10px}
+table.log{font-size:12.6px;line-height:1.35;margin:0;min-width:820px}
+table.log th{font-size:11.8px;padding:6px 5px}
+table.log td{padding:6px 5px}
+table.log td.d{white-space:nowrap;font-variant-numeric:tabular-nums}
+table.log td.v{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:600}
+table.log td.v small{font-weight:400}
+table.log td.hl{font-variant-numeric:tabular-nums;white-space:nowrap}
+table.log td.hl span{display:block}
+table.log td.hl small{display:inline;color:var(--ink2)}
+table.log td.a i{color:var(--ink2)}
+table.log td.n{width:26px;padding-right:0}
+table.log tr.mark td{background:var(--stone);font-weight:650;font-size:12.5px;padding:7px 8px}
+.chip{display:inline-block;border-radius:4px;padding:1px 6px;margin:0 3px 2px 0;font-weight:600;font-size:12px;white-space:nowrap}
+.chip.tq{background:var(--s-tq);color:#fff}.chip.qq{background:var(--s-qq);color:#111}.chip.cash{background:var(--s-cash);color:#222}
+.chip.bank{background:var(--vault);color:#fff}.chip.hedge{background:var(--s-hedge);color:#fff}.chip.hedge-off{box-shadow:inset 0 0 0 1.5px var(--s-hedge);color:var(--ink)}
+.chip.bounce{background:var(--s-bounce);color:#fff}.chip.bounce-off{box-shadow:inset 0 0 0 1.5px var(--s-bounce);color:var(--ink)}
+.fill{font-size:12px;font-weight:600;color:var(--ink2)}
+.chip.rule{background:var(--ink);color:var(--bg)}.chip.gutw{box-shadow:inset 0 0 0 1.5px var(--brick);color:var(--brick)}
+.tbl tr.mark td{background:var(--stone);font-weight:650;font-size:13.5px}
+/* 2000-04 action cards */
+.act{border:1px solid var(--rule);border-radius:10px;padding:14px 18px 6px;margin:16px 0}
+.act h4{margin:0 0 8px;font-size:18px}
+.act dl{display:grid;grid-template-columns:minmax(0,100px) minmax(0,1fr);gap:6px 14px;margin:0 0 8px}
+.act dt{font-weight:650;font-size:14px;color:var(--ink2);padding-top:1px}
+.act dd{margin:0;font-size:15.5px}
+.act dd.t{font-style:italic}
+@media(max-width:560px){.act dl{grid-template-columns:minmax(0,1fr)}.act dt{padding-top:6px}}
+/* year-by-year heat table */
+.heat td.h{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:600}
+.units{display:flex;flex-wrap:wrap;gap:4px;margin:6px 0 4px}
+.units i{width:20px;height:20px;border-radius:3px;background:var(--s-cash)}
+.units i.w{background:var(--s-tq)}
+.tw{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px 28px;margin:12px 0 20px}
+.tw .big{font:800 34px/1 "Schibsted Grotesk",Inter,sans-serif;white-space:nowrap}
+.tw p{font-size:15px;margin:6px 0 0}
+.scen{border-top:4px solid var(--c);padding-top:8px}.scen h4{margin:0 0 6px}.scen p{font-size:15.5px}
+.alloc{display:flex;height:46px;border-radius:8px;overflow:hidden;margin:12px 0 6px;gap:2px;background:var(--bg)}
+.alloc span{display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:13.5px;white-space:nowrap;overflow:hidden}
+.alloc-key{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:4px 18px;font-size:14px;color:var(--ink2)}
+.check{list-style:none;padding:0}
+.check li{position:relative;padding-left:34px;margin-bottom:12px;font-size:17px}
+.check li::before{content:"";position:absolute;left:0;top:3px;width:20px;height:20px;border:2px solid var(--ink);border-radius:4px}
+.drill{margin-top:20px}
+.drill h3 .dn{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;background:var(--ink);color:var(--bg);font-size:18px;margin-right:10px;vertical-align:3px}
+.res{font-size:18px;font-weight:600}
+.drill h4.ph{font-size:clamp(19px,2.3vw,22px);border-top:2px solid var(--ink);padding-top:12px;margin-top:38px}
+.mkt{color:var(--ink2)}
+.mkt b{color:var(--ink)}
+footer{margin:60px 0 0;padding:26px 0 40px;border-top:3px solid var(--ink);font-size:14px;color:var(--ink2)}
+@media(max-width:600px){body{font-size:16px}.lede{font-size:17.5px}table{font-size:13.5px}th,td{padding:6px 5px}.band p{font-size:16.5px}}
+/* print: A4 pages, every log open, no sticky bar */
+@page{size:A4;margin:15mm 12mm 16mm}
+@media print{
+  :root{color-scheme:light}
+  body{font-size:9.4pt;line-height:1.45;background:#fff;color:#111}
+  .wrap{max-width:none;padding:0}
+  .toc{display:none}
+  .top{padding-top:0}
+  h1{font-size:27pt}h2{font-size:21pt}h3{font-size:15pt;margin-top:20pt}h4{font-size:11.5pt;margin-top:13pt}
+  .lede{font-size:11.5pt}.band p{font-size:10.5pt}.res{font-size:11pt}.lesson{font-size:10.5pt}
+  p,li{max-width:none}
+  .part{break-before:page}
+  .band{margin-top:0;padding:16pt 14pt 12pt;border-radius:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .band .wrap{padding:0}
+  .drill{break-before:page}
+  .drill.cont{break-before:auto}
+  h2,h3,h4{break-after:avoid}
+  .fig,.act,.rule,.key li,tr,.kpi,.note,.tw>div{break-inside:avoid}
+  .figbox{border:0;padding:0}
+  .figbox>svg,.fig.wide .figbox>svg{min-width:0}
+  figcaption,.legend{font-size:8pt}
+  .scroll{overflow:visible}
+  table{font-size:8.6pt}th{font-size:8pt}
+  table.log{min-width:0;font-size:7.2pt}table.log th{font-size:6.9pt;padding:3px 3px}table.log td{padding:3px 3px}
+  table.log tr.mark td{font-size:7.4pt}
+  .chip{font-size:6.9pt;padding:0 3px}
+  .kn,.lg .badge{width:14px;height:14px;font-size:7.5pt}
+  .key{gap:4pt}.key li{font-size:8.4pt;grid-template-columns:16px minmax(0,1fr);gap:6px}
+  details.logd{border:0}
+  details.logd>summary{padding:6pt 0;font-size:10.5pt}
+  details.logd>summary::after{display:none}
+  details.logd .scroll{padding:0}
+  .act{padding:8pt 10pt 2pt;margin:8pt 0}.act dd{font-size:9.2pt}.act dt{font-size:8.4pt}
+  .rule p{font-size:9.2pt}.rule .eg,.rule .sig{font-size:8.6pt}
+  .sw .read p{font-size:9pt}
+  .check li{font-size:10.5pt}
+  .kpi .big{font-size:24pt}
+  .tw .big{font-size:22pt}
+  footer{margin-top:20pt}
+  a{text-decoration:none}
+}
+</style>
+</head>
+<body>
+<header class="top">
+<div class="wrap">
+<h1>The leveraged ETF strategy: when to switch, and why, through every crash since 2000</h1>
+<p class="lede">The rules hold a 3× Nasdaq-100 fund (TQQQ) only while QQQ, the fund it multiplies, is above its 200-day average and calm. They step down to plain QQQ when the market turns wild or stretched, and go to cash when the trend breaks. Run as 20% of a 20/30/50 plan, $100k put in on 31 May 2000 grew to <b>$3.81M</b> by 13 Nov 2026, 14.8% a year, with a worst fall of <b>−33%</b>. The same rules on all the money made $74.0M but fell as far as −48%.</p>
+<div class="kpis">
+  <div class="kpi" style="--c:var(--plan)"><div class="nm">20/30/50: your plan</div><div class="big">$3.81M</div><div class="sm"><b>14.8%</b> a year · worst fall <b>−33%</b></div></div>
+  <div class="kpi" style="--c:var(--v3)"><div class="nm">100% v3: the rules on all the money</div><div class="big">$74.0M</div><div class="sm"><b>28.4%</b> a year · worst fall <b>−48%</b></div></div>
+  <div class="kpi" style="--c:var(--tq)"><div class="nm">TQQQ 2-close: the plain rule</div><div class="big">$5.74M</div><div class="sm"><b>16.5%</b> a year · worst fall <b>−75%</b></div></div>
+</div>
+<figure class="fig wide" id="fig-hero">
+<div class="figbox">{{hero}}</div>
+<figcaption>Growth of $100k put in on 31 May 2000, on a log scale, where each step up the axis is the same percentage gain. Shaded: the dot-com bust, the 2008 crash, the Covid crash and the 2022 bear market. The lines are rebuilt from the year-by-year returns in the scorecard (rounded to whole percents) and scaled to the reported values on 13 Nov 2026, so they show the shape of each year, not every day.</figcaption>
+</figure>
+<p class="src">A plain-English edition of “20/30/50 across 26 years: every correction, action by action (2000–2026)”, dated 16 Nov 2026. The strategy, its rules and every number are unchanged; the explanations and charts are new. All results are a backtest, not a promise: see the cautions in the scorecard and the data notes at the end.</p>
+</div>
+</header>
+<nav class="toc" aria-label="Sections"><div class="wrap">
+<a href="#strategy">1 · The strategy</a><a href="#switch">2 · When to switch</a><a href="#scorecard">3 · Scorecard</a><a href="#glance">4 · At a glance</a><a href="#highlights">5 · Sharpest moves</a><a href="#drills">6 · The drills</a><a href="#stick">7 · Sticking with it</a><a href="#notes">Data notes</a>
+</div></nav>
