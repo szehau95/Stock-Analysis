@@ -1,0 +1,48 @@
+[OK  ] coinmetrics_daily              community-api.coinmetrics.io           2026-12-04   6182 rows, 16 metrics; not in catalog: none
+[OK  ] mempool_space                  mempool.space/api                      2026-12-05   tip 978849
+[OK  ] fred_WALCL                     fred.stlouisfed.org                    2026-12-02   
+[OK  ] fred_WTREGEN                   fred.stlouisfed.org                    2026-12-02   
+[OK  ] fred_RRPONTSYD                 fred.stlouisfed.org                    2026-12-04   
+[OK  ] fred_DGS10                     fred.stlouisfed.org                    2026-12-03   
+[OK  ] fred_DFII10                    fred.stlouisfed.org                    2026-12-03   
+[OK  ] fred_DTWEXBGS                  fred.stlouisfed.org                    2026-11-27   
+[OK  ] fred_M2SL                      fred.stlouisfed.org                    2026-10-01   
+[OK  ] fred_T10YIE                    fred.stlouisfed.org                    2026-12-04   
+[OK  ] fred_DEXUSEU                   fred.stlouisfed.org                    2026-11-23   
+[OK  ] fred_DEXCHUS                   fred.stlouisfed.org                    2026-11-23   
+[OK  ] fred_DEXJPUS                   fred.stlouisfed.org                    2026-11-23   
+[OK  ] fred_DEXUSUK                   fred.stlouisfed.org                    2026-11-23   
+[OK  ] fred_DEXKOUS                   fred.stlouisfed.org                    2026-11-23   
+[OK  ] fred_DEXMAUS                   fred.stlouisfed.org                    2026-11-23   
+[OK  ] ecb_ez_m2                      data-api.ecb.europa.eu (BSI M2)        2026-10      EUR mn, month-end
+[OK  ] okx_derivs                     okx.com/api/v5                         2026-12-05   281 funding prints (USDT swap)
+[OK  ] deribit                        deribit.com/api/v2/public              2026-12-05   DVOL 1201d, 1296 options, 13 futures
+[FAIL] bitmex                         -                                                   JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+[OK  ] kraken_futures                 futures.kraken.com                     2026-12-05   1440 hourly funding prints
+[OK  ] hyperliquid                    api.hyperliquid.xyz                    2026-12-05   
+[OK  ] coingecko_derivs               api.coingecko.com (aggregator)         2026-12-05   33 BTC perp tickers across venues
+[OK  ] cftc_cot_tff                   publicreporting.cftc.gov (TFF fut-only) 2026-12-01   692 weekly rows
+[OK  ] stablecoins_usdt_usdc          stablecoins.llama.fi                   2026-12-05   issuer attestation pages = answer; DefiLlama on-chain supply used
+[OK  ] spot_premia                    coinbase/kraken/upbit/okx APIs         2026-12-05   
+[OK  ] sec_strategy                   data.sec.gov (submissions + XBRL)      2026-09-30   latest 8-K 2026-11-30; 8-K bodies 403 on www.sec.gov
+[OK  ] fomc_calendar                  federalreserve.gov                     2026-12-05   57 meetings parsed
+[OK  ] fear_greed                     api.alternative.me                     2026-12-05   
+[OK  ] bgeo_sth-realized-price        bitcoin-data.com (BGeometrics)         2026-11-28   1446 rows; free tier ≈4y history, 7d delay on some
+[OK  ] bgeo_lth-realized-price        bitcoin-data.com (BGeometrics)         2026-11-28   1446 rows; free tier ≈4y history, 7d delay on some
+[OK  ] bgeo_sth-sopr                  bitcoin-data.com (BGeometrics)         2026-11-28   1455 rows; free tier ≈4y history, 7d delay on some
+[OK  ] bgeo_asopr                     bitcoin-data.com (BGeometrics)         2026-11-28   1455 rows; free tier ≈4y history, 7d delay on some
+[OK  ] bgeo_long-term-hodler-supply-btc bitcoin-data.com (BGeometrics)         2026-12-04   1461 rows; free tier ≈4y history, 7d delay on some
+[FAIL] bgeo_etf-balance-btc           bitcoin-data.com (BGeometrics)                      HTTP 403 {"error":{"status":403,"code":"INVALID_TOKEN","message":"Access denied: invalid 
+[OK  ] bgeo_etf-flow-btc              bitcoin-data.com (BGeometrics)         2026-12-02   714 rows; free tier ≈4y history, 7d delay on some
+[OK  ] bgeo_supply-in-profit-pct      bitcoin-data.com (BGeometrics)         2026-12-04   1454 rows; free tier ≈4y history, 7d delay on some
+[OK  ] bgeo_reserve-risk              bitcoin-data.com (BGeometrics)         2026-12-04   1461 rows; free tier ≈4y history, 7d delay on some
+[OK  ] bgeo_hodl-five-year            bitcoin-data.com (BGeometrics)         2026-12-04   1461 rows; free tier ≈4y history, 7d delay on some
+[FAIL] bgeo_cdd                       bitcoin-data.com (BGeometrics)                      HTTP 429
+[FAIL] bgeo_mining-cost               bitcoin-data.com (BGeometrics)                      HTTP 429
+[FAIL] bgeo_hashprice                 bitcoin-data.com (BGeometrics)                      HTTP 429
+[FAIL] bgeo_m2-bank                   bitcoin-data.com (BGeometrics)                      HTTP 429
+[FAIL] bgeo_strategy                  bitcoin-data.com (BGeometrics)                      HTTP 429
+[FAIL] bgeo_treasury-companies        bitcoin-data.com (BGeometrics)                      HTTP 429
+[FAIL] bgeo_lth-sopr                  bitcoin-data.com (BGeometrics)                      HTTP 429
+
+37 OK / 9 FAIL → /home/user/Stock-Analysis/btc/data/manifest.json

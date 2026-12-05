@@ -1,0 +1,53 @@
+{
+  "_about": "PM interpretive overrides for the 05/12/2026 run. Every number below is copied from the engine output (brief/results_20261205); no arithmetic done outside btc_engine.py.",
+  "pm_call": "NEUTRAL, confidence L — the split is the message. Valuation is at cycle-low extremes (MVRV-Z p4, Mayer 0.64, price/200W p0; the close sits below realized price $52,059, MVRV 0.87, and the floor band $58,249 is 28.2% above it). But the marginal buyer has left: US spot ETFs sold 95,421 BTC net in 20 days (p1), stablecoin supply fell 3.19% in 30D, and the chart is in a Stage 4 decline with daily RSI 12.7. Cheap says buy, the chart says not yet, and the chart sets timing. No long until the $38,501–$40,150 support is tested and reclaimed on a daily close with OBV confirming and R/R ≥ 1.5 (1.24 today → WAIT). Line in the sand: $34,677 on a closing basis.",
+  "tailwind": "Valuation at cycle-low extremes: MVRV-Z −0.22 (p4; P, Coin Metrics 04/12/2026), Mayer 0.64, price/200W SMA 0.66 (p0). Across the 9 past episodes with MVRV within ±0.10 of today's 0.87, de-trended 365D outcomes were BULL 46% / BASE 48% / BEAR 5% (code)",
+  "risk": "ETF demand has turned into supply: 20D net flow −95,421 BTC (p1; 5th pct −52,790; S, BGeometrics to 02/12/2026), lead prints −715.6m (03/12) and −535.7m (04/12) (L). The treasury bid is impaired too: Strategy basic mNAV 0.70x (P, 05/12/2026 08:59 MYT)",
+  "reads": {
+    "M1": [
+      "Day 958 of the 2024-halving cycle, −64.0% from the $126,296 ATH (06/10/2025), 424 days since the closing high: already longer than every prior peak-to-trough (406 / 364 / 366 days).",
+      "Weakest cycle at the same age: 0.70x the halving price vs 6.06x (2016 cycle) and 1.96x (2020 cycle); 2.88x the cycle low vs 20.57x and 5.39x.",
+      "4-year test: peak timing HELD (534 days halving→peak vs 525 / 546), bear duration STRETCHED, amplitude COMPRESSING. The drawdown trend points to −73.8% ≈ $32,700, a hypothesis (n=3) with weight 0."
+    ],
+    "M2": [
+      "Five of six valuation lenses sit in the bottom decile: MVRV-Z p6/p3, Mayer p5/p3, power-law residual p1/p0, Puell p9/p7, price/200W p0/p0 (full history / since 2016). Thermocap (p38/p20) is the outlier.",
+      "The close $45,429 is below realized price $52,059 and the LTH cost basis $48,121; the average holder is under water (NUPL −0.153, STH-MVRV 0.826).",
+      "Fair $118,662 and stretched $216,537 frame the 6–18M upside; they are not targets. S2F ($1,195,617 today) is shown as a FAILED MODEL with weight 0."
+    ],
+    "M3": [
+      "Capitulation markers are in: supply in profit 39.7% (p0), Reserve Risk p0, STH-SOPR 7D 0.994 (losses being realised).",
+      "But old hands are distributing, not absorbing: LTH supply −2.76% in 30D (p8), ≥5Y supply −0.10 pp, CDD 30D p85, exchange net inflow +34,131 BTC over 30D.",
+      "Net −0.02: the bottoming signals and the distribution cancel out. Confirmation needs LTH supply turning up and STH-SOPR holding above 1 on retests."
+    ],
+    "M4": [
+      "Hashprice $19.97/PH/day is the lowest since 2016; the close is 0.92x the production cost $49,561 (S) and below listed-miner cost estimates of $62,862–$75,500 (S).",
+      "Hash ribbon in CAPITULATION since 24/11/2026: hashrate 938 EH/s, −5.3% over 30D, next difficulty est. −6.57% (ETA 12/12/2026). The signal to watch is the recovery cross, not the capitulation.",
+      "Security is intact: top-2 pools hold 46.5% of 1W blocks (< 51%). Miner treasury sales and the AI/HPC pivot (L) add supply overhang, not security risk."
+    ],
+    "M5": [
+      "The marginal buyer turned seller: US spot ETF net flow 5D −23,623 / 20D −95,421 BTC (p1, beyond the 5th pct −52,790); lead prints −715.6m (03/12) and −535.7m (04/12).",
+      "Strategy is no longer the offset: basic mNAV 0.70x (EV 1.11x); in November it bought only 3,173 BTC while selling 6,318,208 MSTR shares and buying back STRC. Its USD reserve covers 4.7 years of preferred dividends, so no forced-sale trigger yet.",
+      "Absorption −7.27x issuance, stablecoins −3.19% in 30D (p5), Coinbase premium −0.2 bp: no dip-buying demand visible. Flows are the pillar that must flip first (needs ≥ +0.17 from −1.29)."
+    ],
+    "M6": [
+      "Shorts are crowded, not longs: OI-weighted funding −2.6% ann. on a 24h basis (Deribit −51.8%), CME basis +7.7% ann., OKX OI/mcap at its 180D high while funding is negative.",
+      "Fear is fully priced: DVOL 132.2 (p100), 30D 25d put skew +26.6 vol, front-end backwardation −7.67% ann. These are squeeze-fuel readings; they help with timing, not direction.",
+      "COT 01/12/2026: leveraged funds −4,516 BTC vs asset managers +4,613 BTC is a basis trade, not a directional short. Max pain for the 25/12 expiry is $65,000; all-expiry P/C OI 0.81."
+    ],
+    "M7": [
+      "Macro is a headwind: DXY +5.90% over 60D (p94), 10Y real yield +52 bp over 60D to 2.95%, 2Y 97 bp above EFFR (a hike is priced; FedWatch ~94% for +25 bp on 09/12, L).",
+      "Liquidity is flat, not contracting: Fed net liquidity $5.77tn (+0.09% 13W); US+EZ M2 +3.22% YoY (p37). The M2 lead is weak (corr 0.48, flat from 0 to 12W), so no reliable lead.",
+      "Regime IDIOSYNCRATIC (120D corr QQQ 0.42, gold 0.33): BTC is falling on its own flows; macro amplifies the move but is not driving it."
+    ],
+    "M8": [
+      "US policy is a drag on timing: the CLARITY Act is stalled and lapses on 03/01/2027 if not passed; the SBR holds forfeited coins only (no buying); GENIUS rules take effect 18/01/2027 (a slow positive for stablecoin rails).",
+      "Live tails: treasury-company forced selling (H/H) and an ETF outflow cascade (H/M). Quantum is a narrative tail (NSA PQC advisory 02/12/2026), not a protocol event.",
+      "Locally, the first Malaysian spot BTC ETF (Shariah) listed on Bursa on 02/12/2026, giving a non-US-situs access route."
+    ],
+    "M9": [
+      "STAGE 4 DECLINE: the close $45,429 is below EMA21 $60,542, EMA50 $67,392 and EMA200 $73,154; the weekly close is below the 20W/21W band; OBV is below its 13-EMA.",
+      "Daily RSI 12.7 is extreme, but there is no bullish divergence: RSI made a lower low with price (22.6 at 21/11/2026). ATR $3,824 (8.4%) means any stop has to be wide.",
+      "TA AVOID: the long-on-support plan at $38,501–$40,150 offers R/R 1.24 (< 1.5), so WAIT. A breakout needs a daily close ≥ $49,077 on ≥ 27,991 BTC volume. Trend repair has not started."
+    ]
+  }
+}

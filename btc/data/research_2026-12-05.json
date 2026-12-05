@@ -1,0 +1,97 @@
+{
+ "_about": "Dated facts gathered by web search / web-fetch / issuer pages on 05/12/2026 (MYT). Tier per master prompt §5: P=primary, S=verified secondary, L=lead only. The engine reads this file; nothing here is computed.",
+ "flows": {
+  "etf_daily_usd_m_lead": [
+   {"date": "2026-12-02", "net_usd_m": 190.2, "source": "Farside via news (coin-turk/livebitcoinnews)", "tier": "L", "url": "https://en.coin-turk.com/us-spot-bitcoin-etfs-see-535-7-million-outflow-528-4-million-pulled-from-ibit/"},
+   {"date": "2026-12-03", "net_usd_m": -715.6, "source": "Farside via news (coin-turk)", "tier": "L", "url": "https://en.coin-turk.com/bitcoin-falls-below-51000-as-us-spot-etfs-record-715-6-million-net-outflow/"},
+   {"date": "2026-12-04", "net_usd_m": -535.7, "ibit_usd_m": -528.4, "fbtc_usd_m": 0.0, "bitb_usd_m": -10.5, "source": "Farside via news (livebitcoinnews/tokenpost)", "tier": "L", "url": "https://www.livebitcoinnews.com/spot-bitcoin-etfs-bleed-535-7m-ibit/"}
+  ],
+  "etf_nov2026_total_usd_b_lead": {"value": -5.78, "ibit_share_pct": 83, "source": "Farside via BigGo Finance", "tier": "L", "url": "https://finance.biggo.com/news/48e4b2e9-9fc0-4c84-8a70-2dc39e53c328"},
+  "etf_total_btc_lead": {"value": 1244309, "asof": "2026-11-20", "ibit_btc": 778967, "source": "Bitbo US ETF tracker", "tier": "L", "url": "https://bitbo.io/treasuries/us-etfs/"},
+  "ibit_issuer": {"asof": "2026-12-04", "sponsor_fee_pct": 0.25, "nav_usd": 27.29, "net_assets_usd": 34751894461, "shares_outstanding": 1273360000, "basket_btc": 22.63, "basket_shares": 40000, "closing_price_0312": 29.67, "premium_discount_0312_pct": 0.50, "source": "iShares IBIT product page", "tier": "P", "url": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust"},
+  "ibit_10q_btc_0930": {"value": 801033, "source": "IBIT Form 10-Q (30/09/2026) via search", "tier": "P", "url": "https://www.sec.gov/Archives/edgar/data/0001980994/000143774926035539/ibit20260930_10q.htm"},
+  "fbtc_expense_ratio_pct": {"value": 0.25, "source": "secondary (Motley Fool/Nasdaq); Fidelity fact sheet is the answer", "tier": "S", "url": "https://www.fool.com/investing/2026/06/09/ibit-vs-fbtc-which-bitcoin-etf-is-better/"},
+  "etf_cost_basis_usd_secondary": {"value": 74600, "note": "Glassnode-derived, date unclear; Oct-2026 Glassnode figure was ~81,500", "tier": "S", "url": "https://cryptobriefing.com/bitcoin-below-50000-holders-etf-losses"},
+  "strategy": {
+   "tier": "P", "source": "SEC 10-Q (30/09/2026) + 8-Ks 09/11, 16/11, 23/11, 30/11/2026 (read via web-fetch)",
+   "holdings_btc": 852500, "holdings_asof": "2026-11-29", "avg_cost_usd": 75424, "aggregate_cost_usd_b": 64.30,
+   "weekly": [
+     {"week_end": "2026-11-08", "btc_bought": 1036, "avg_px": 79012, "mstr_shares_sold": 2051348, "strc_repurchased_usd_m": 188.3, "pref_div_from_reserve_usd_m": 21.1, "usd_reserve_b": 4.77, "usd_cash_m": 146.2},
+     {"week_end": "2026-11-15", "btc_bought": 485, "avg_px": 68887, "mstr_shares_sold": 2087040, "strc_repurchased_usd_m": 228.1, "pref_div_from_reserve_usd_m": 18.9, "usd_reserve_b": 4.75, "usd_cash_m": 151.2},
+     {"week_end": "2026-11-22", "btc_bought": 457, "avg_px": 64898, "mstr_shares_sold": 1925676, "strc_repurchased_usd_m": 211.8, "pref_div_from_reserve_usd_m": 17.6, "usd_reserve_b": 3.73, "usd_cash_m": 1090.0},
+     {"week_end": "2026-11-29", "btc_bought": 1195, "avg_px": 59842, "mstr_shares_sold": 254144, "strc_repurchased_usd_m": 227.1, "pref_div_from_reserve_usd_m": 17.1, "usd_reserve_b": 3.71, "usd_cash_m": 810.6}
+   ],
+   "strc_shares_repurchased_nov": [1887464, 2282510, 2183747, 2316243],
+   "class_a_shares_2510": 402714357, "class_b_shares_2510": 19640250,
+   "pref_liq_pref_0930_usd_b": 14.109839, "convert_principal_0930_usd_b": 6.713659, "other_secured_debt_carry_0930_usd_b": 0.03976,
+   "btc_sold_q3_2026": 5552, "btc_sold_9m_2026": 6947,
+   "notes": "No bitcoin sales reported in the four November 8-Ks. ATM sales between 26/10 and 01/11 not captured (8-K of 02/11 not read) -> share count is a floor."
+  },
+  "metaplanet": {"date": "2026-12-04", "item": "Revised capital-allocation policy: may sell up to ~15% of BTC held (guideline, staged, mNAV-dependent); withdrew 100,000 BTC end-2026 target; no sale decided", "tier": "S", "url": "https://www.theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130"},
+  "trump_media": {"date": "2026-12-05", "item": "Reported margin call on BTC-backed loan facility (unverified)", "tier": "L", "url": "https://finance.biggo.com/news/bc02c51e-5382-4468-bfd7-e0b6eb0f83ac"},
+  "msci_strategy": {"date": "2026-11-12", "item": "MSCI to exclude Strategy from its indexes; mNAV ~1.08x at the time", "tier": "S", "url": "https://www.coindesk.com/markets/2026/11/12/msci-is-dropping-strategy-from-its-index-and-the-exclusion-could-hit-its-bitcoin-buying-machine"},
+  "malaysia_spot_etf": {"date": "2026-12-02", "item": "Halogen Capital Shariah-compliant spot Bitcoin ETF listed on Bursa Malaysia (first MY spot BTC ETF; BitGo custodian)", "tier": "S", "url": "https://www.bitgo.com/press/halogen-capital-launches-malaysias-first-shariah-compliant-spot-bitcoin-etf/"}
+ },
+ "drawdown_drivers_0312_0512": [
+  {"date": "2026-12-02", "item": "NSA advisory: National Security Systems to accelerate post-quantum cryptography transition; joint NSA/CISA/ONCD statement: no immediate, widespread threat; NIST remains confident in its PQC standards", "tier": "S", "url": "https://www.cbsnews.com/news/bitcoin-cryptography-ai-nsa-warning/"},
+  {"date": "2026-12-03/04", "item": "US spot ETF outflows -715.6m (03/12) and -535.7m (04/12)", "tier": "L", "url": "https://en.coin-turk.com/us-spot-bitcoin-etfs-see-535-7-million-outflow-528-4-million-pulled-from-ibit/"},
+  {"date": "2026-12-04", "item": "Nov NFP -6k vs ~+80-90k consensus; UR 4.0%; AHE +3.0% y/y (BLS)", "tier": "P", "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"},
+  {"date": "2026-12-04/05", "item": "24h liquidations ~$3.6-4.2bn across crypto (CoinGlass via news)", "tier": "L", "url": "https://www.cryptotimes.io/2026/12/05/bitcoin-price-crash-btc-plunges-17-to-43k-as-quantum-panic-3-79b-liquidations-hit/"},
+  {"date": "2026-12-04", "item": "Treasury-company stress: Metaplanet 15% sale policy; Trump Media margin call (reported)", "tier": "S/L", "url": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target"}
+ ],
+ "macro": {
+  "fed_target_range": {"value": "3.75-4.00%", "tier": "S", "url": "https://time.news/fed-fomc-meeting-dec-9-10-2026-schedule-rate-projections-dot-plot/"},
+  "fedwatch_dec_hike_prob_pct": {"value": 94, "move": "+25bp", "asof": "2026-12-04", "tier": "L", "url": "https://www.bitrue.com/blog/fed-rate-hike-december-2026"},
+  "nfp_nov2026": {"value_k": -6, "consensus_k": 85, "ur_pct": 4.0, "ahe_yoy_pct": 3.0, "tier": "P", "url": "https://www.bls.gov/news.release/empsit.htm"},
+  "cpi_nov2026_release": {"value": "2026-12-10 08:30 ET", "tier": "P", "url": "https://www.bls.gov/schedule/news_release/cpi.htm"},
+  "cpi_dec2026_release": {"value": "2027-01-13 08:30 ET", "tier": "P", "url": "https://www.bls.gov/schedule/news_release/cpi.htm"}
+ },
+ "regulation": [
+  {"item": "US market structure (CLARITY Act)", "status": "STALLED: Senate cloture failed 49-50 on 15/09/2026; motion to reconsider pending; lapses with the 119th Congress (03/01/2027) if not passed", "date": "2026-11-26", "tier": "S", "url": "https://www.americanbanker.com/news/crypto-market-structure-bill-fails-in-senate-vote-49-50"},
+  {"item": "Stablecoin law (GENIUS Act)", "status": "OCC final rule issued 21/10/2026 (Bulletin 2026-50); Act + rule effective 18/01/2027; other agencies' rules pending", "date": "2026-10-21", "tier": "P", "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-92.html"},
+  {"item": "US Strategic Bitcoin Reserve", "status": "March-2025 EO: forfeited coins only, no-sale clause; zero confirmed open-market purchases; implementation stalled (custody/agency friction)", "date": "2026", "tier": "S", "url": "https://www.bit.com/knowledge-hub/us-strategic-bitcoin-reserve"},
+  {"item": "Basel crypto standard (SCO60)", "status": "In force 01/01/2026 (Group 2b = 1,250% RW; 2% Tier-1 cap); expedited targeted review announced 25/02/2026; update expected by end-2026; no amended text published", "date": "2026-02-25", "tier": "P", "url": "https://www.bis.org/media-releases/20260225-basel-committee-discusses-recent-market-developments-and-targeted-review-cryptoasset-standard"},
+  {"item": "Post-quantum (NSA/CISA/ONCD, NIST)", "status": "NSA advisory 02/12/2026 to accelerate PQC; joint statement: no immediate widespread threat; NIST stands by ML-KEM/ML-DSA", "date": "2026-12-02", "tier": "S", "url": "https://cyberscoop.com/nsa-post-quantum-cryptography-advisory/"},
+  {"item": "Malaysia SC", "status": "ETF Guidelines revision effective 02/03/2026 enables digital-currency ETFs; first spot BTC ETF (Halogen, Shariah) listed on Bursa 02/12/2026; Recognized Markets guidelines 14th revision 20/05/2026", "date": "2026-12-02", "tier": "S", "url": "https://www.blockhead.co/2026/12/03/malaysia-lists-its-first-spot-bitcoin-etf-on-wednesday/"}
+ ],
+ "tails": {
+  "quantum_exposed_btc": [
+   {"value": 6040000, "detail": "1.92M P2PK + 4.12M reused-address", "asof": "2026-05", "source": "Glassnode", "tier": "S", "url": "https://cryptobriefing.com/bitcoin-quantum-security-6-million-coins-exposed/"},
+   {"value": 7100000, "asof": "2026-10", "source": "Project Eleven", "tier": "L", "url": "https://shattered.io/bitcoin-quantum-risk-bip-360-2026/"}
+  ],
+  "mtgox_remaining_btc": {"value": 34388, "asof": "2026-09-30", "deadline": "2026-10-31 (passed; further extension reported, unconfirmed)", "tier": "L", "url": "https://mabonchain.com/news/mt-gox-bitcoin-repayment-deadline-oct-31/"},
+  "us_gov_btc_tracker": {"value": 198000, "note": "tracker estimate; no official count; EO no-sale clause", "tier": "L", "url": "https://financefeeds.com/national-strategic-reserves-for-digital-assets/"},
+  "miner_sales_2026": {"value": 60845, "detail": "MARA + Riot BTC sold in 2026", "tier": "L", "url": "https://github.com/Ricosworks1/blockchain-payment-flow-analysis/releases/tag/deep-dive-bitcoin-miners-60845-btc-sales-ai-pivot-nov-2026"}
+ },
+ "miners": {
+  "coinshares_q2_2026_cash_cost_usd": {"value": 75500, "detail": "listed-miner weighted avg ex-tax cash cost per BTC", "tier": "S", "url": "https://coinlaw.io/crypto-mining-profitability-statistics/"},
+  "cryptoquant_q3_2026_filings_cost_usd": {"value": 62862, "tier": "S", "url": "https://coinlaw.io/crypto-mining-profitability-statistics/"},
+  "hashprice_low_usd_ph_day": {"value": 25.93, "date": "2026-11-29", "source": "Hashrate Index via news", "tier": "S", "url": "https://github.com/Ricosworks1/blockchain-payment-flow-analysis/releases/tag/deep-dive-bitcoin-mining-hashprice-26-production-cost-crisis-nov-2026"},
+  "ai_hpc": {"item": "Listed miners signed >$70bn AI/HPC leases since mid-2025; Core Scientific exiting BTC mining before 2027; MARA+Riot sold ~60.8k BTC in 2026", "tier": "L", "url": "https://github.com/Ricosworks1/blockchain-payment-flow-analysis/releases/tag/comparative-analysis-bitcoin-miners-ai-pivot-power-sept-2026"}
+ },
+ "valuation_inputs": {
+  "gold_above_ground_tonnes": {"value": 219891, "asof": "2025-12-31", "source": "World Gold Council", "tier": "P", "url": "https://www.gold.org/goldhub/data/how-much-gold"},
+  "troy_oz_per_tonne": 32150.7466
+ },
+ "vehicles": {
+  "non_resident_estate_tax_threshold_usd": {"value": 60000, "note": "Form 706-NA filing threshold, not indexed; treaties can change result", "tier": "P", "url": "https://www.irs.gov/individuals/international-taxpayers/some-nonresidents-with-us-assets-must-file-estate-tax-returns"},
+  "non_us_alternatives_seen_in_ibkr": [
+   {"name": "iShares Bitcoin ETF (AU)", "venue": "ASX: IBIT", "conid": 831038535},
+   {"name": "iShares Bitcoin ETF (CA)", "venue": "Cboe Canada: IBIT / IBIT.U", "conid": 753752734},
+   {"name": "Fidelity Physical Bitcoin ETP", "venue": "Xetra/LSE/SIX: FBTC", "conid": 550570560},
+   {"name": "Halogen Shariah Bitcoin ETF (MY)", "venue": "Bursa Malaysia", "conid": null}
+  ]
+ },
+ "calendar": [
+  {"date": "2026-12-09", "time_et": "14:00", "event": "FOMC decision (+SEP); +25bp hike ~94% priced", "tier": "P/L", "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"},
+  {"date": "2026-12-10", "time_et": "08:30", "event": "US CPI (Nov)", "tier": "P", "url": "https://www.bls.gov/schedule/news_release/cpi.htm"},
+  {"date": "2026-12-24", "time_et": "", "event": "CME Dec BTC futures last trade (MBTZ6)", "tier": "P", "url": "IBKR search_futures"},
+  {"date": "2026-12-25", "time_et": "03:00", "event": "Deribit quarterly expiry (BTC-25DEC26, 08:00 UTC)", "tier": "P", "url": "Deribit API"},
+  {"date": "2027-01-03", "time_et": "", "event": "119th Congress ends - CLARITY Act lapses if not passed", "tier": "S", "url": "https://www.americanbanker.com/news/crypto-market-structure-bill-fails-in-senate-vote-49-50"},
+  {"date": "2027-01-13", "time_et": "08:30", "event": "US CPI (Dec)", "tier": "P", "url": "https://www.bls.gov/schedule/news_release/cpi.htm"},
+  {"date": "2027-01-18", "time_et": "", "event": "GENIUS Act + OCC rule effective", "tier": "P", "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-92.html"},
+  {"date": "2027-01-27", "time_et": "14:00", "event": "FOMC decision", "tier": "P", "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"},
+  {"date": "2027-03-17", "time_et": "14:00", "event": "FOMC decision", "tier": "P", "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"},
+  {"date": "2027-03-26", "time_et": "04:00", "event": "Deribit quarterly expiry (BTC-26MAR27)", "tier": "P", "url": "Deribit API"}
+ ]
+}

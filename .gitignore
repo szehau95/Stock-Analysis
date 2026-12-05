@@ -1,0 +1,8 @@
+# BTC 360° engine: raw vendor data stays local (redistribution terms).
+# Kept in git: the dated research facts (with source URLs), the fetch manifest and the fetch log.
+btc/data/*
+!btc/data/research_*.json
+!btc/data/manifest.json
+!btc/data/fetch_log.txt
+__pycache__/
+*.pyc

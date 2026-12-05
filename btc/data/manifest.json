@@ -1,0 +1,434 @@
+[
+ {
+  "name": "coinmetrics_daily",
+  "source": "community-api.coinmetrics.io",
+  "tier": "P",
+  "status": "OK",
+  "asof": "2026-12-04",
+  "note": "6182 rows, 16 metrics; not in catalog: none",
+  "fetched_utc": "2026-12-05 07:44"
+ },
+ {
+  "name": "mempool_space",
+  "source": "mempool.space/api",
+  "tier": "P",
+  "status": "OK",
+  "asof": "2026-12-05",
+  "note": "tip 978849",
+  "fetched_utc": "2026-12-05 07:44"
+ },
+ {
+  "name": "ecb_ez_m2",
+  "source": "data-api.ecb.europa.eu (BSI M2)",
+  "tier": "P",
+  "status": "OK",
+  "asof": "2026-10",
+  "note": "EUR mn, month-end",
+  "fetched_utc": "2026-12-05 07:44"
+ },
+ {
+  "name": "okx_derivs",
+  "source": "okx.com/api/v5",
+  "tier": "P",
+  "status": "OK",
+  "asof": "2026-12-05",
+  "note": "281 funding prints (USDT swap)",
+  "fetched_utc": "2026-12-05 07:44"
+ },
+ {
+  "name": "deribit",
+  "source": "deribit.com/api/v2/public",
+  "tier": "P",
+  "status": "OK",
+  "asof": "2026-12-05",
+  "note": "DVOL 1201d, 1296 options, 13 futures",
+  "fetched_utc": "2026-12-05 07:44"
+ },
+ {
+  "name": "bitmex",
+  "source": "-",
+  "tier": "-",
+  "status": "FAIL",
+  "asof": null,
+  "note": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "fetched_utc": "2026-12-05 07:44"
+ },
+ {
+  "name": "kraken_futures",
+  "source": "futures.kraken.com",
+  "tier": "P",
+  "status": "OK",
+  "asof": "2026-12-05",
+  "note": "1440 hourly funding prints",
+  "fetched_utc": "2026-12-05 07:44"
+ },
+ {
+  "name": "hyperliquid",
+  "source": "api.hyperliquid.xyz",
+  "tier": "P",
+  "status": "OK",
+  "asof": "2026-12-05",
+  "note": "",
+  "fetched_utc": "2026-12-05 07:44"
+ },
+ {
+  "name": "coingecko_derivs",
+  "source": "api.coingecko.com (aggregator)",
+  "tier": "L",
+  "status": "OK",
+  "asof": "2026-12-05",
+  "note": "33 BTC perp tickers across venues",
+  "fetched_utc": "2026-12-05 07:44"
+ },
+ {
+  "name": "cftc_cot_tff",
+  "source": "publicreporting.cftc.gov (TFF fut-only)",
+  "tier": "P",
+  "status": "OK",
+  "asof": "2026-12-01",
+  "note": "692 weekly rows",
+  "fetched_utc": "2026-12-05 07:44"
+ },
+ {
+  "name": "stablecoins_usdt_usdc",
+  "source": "stablecoins.llama.fi",
+  "tier": "S",
+  "status": "OK",
+  "asof": "2026-12-05",
+  "note": "issuer attestation pages = answer; DefiLlama on-chain supply used",
+  "fetched_utc": "2026-12-05 07:44"
+ },
+ {
+  "name": "spot_premia",
+  "source": "coinbase/kraken/upbit/okx APIs",
+  "tier": "P",
+  "status": "OK",
+  "asof": "2026-12-05",
+  "note": "",
+  "fetched_utc": "2026-12-05 07:44"
+ },
+ {
+  "name": "sec_strategy",
+  "source": "data.sec.gov (submissions + XBRL)",
+  "tier": "P",
+  "status": "OK",
+  "asof": "2026-09-30",
+  "note": "latest 8-K 2026-11-30; 8-K bodies 403 on www.sec.gov",
+  "fetched_utc": "2026-12-05 07:44"
+ },
+ {
+  "name": "fomc_calendar",
+  "source": "federalreserve.gov",
+  "tier": "P",
+  "status": "OK",
+  "asof": "2026-12-05",
+  "note": "57 meetings parsed",
+  "fetched_utc": "2026-12-05 07:44"
+ },
+ {
+  "name": "fear_greed",
+  "source": "api.alternative.me",
+  "tier": "L",
+  "status": "OK",
+  "asof": "2026-12-05",
+  "note": "",
+  "fetched_utc": "2026-12-05 07:44"
+ },
+ {
+  "name": "bgeo_sth-realized-price",
+  "source": "bitcoin-data.com (BGeometrics)",
+  "tier": "S",
+  "status": "OK",
+  "asof": "2026-11-28",
+  "note": "1446 rows; free tier \u22484y history, 7d delay on some",
+  "fetched_utc": "2026-12-05 07:44"
+ },
+ {
+  "name": "bgeo_lth-realized-price",
+  "source": "bitcoin-data.com (BGeometrics)",
+  "tier": "S",
+  "status": "OK",
+  "asof": "2026-11-28",
+  "note": "1446 rows; free tier \u22484y history, 7d delay on some",
+  "fetched_utc": "2026-12-05 07:44"
+ },
+ {
+  "name": "bgeo_sth-sopr",
+  "source": "bitcoin-data.com (BGeometrics)",
+  "tier": "S",
+  "status": "OK",
+  "asof": "2026-11-28",
+  "note": "1455 rows; free tier \u22484y history, 7d delay on some",
+  "fetched_utc": "2026-12-05 07:44"
+ },
+ {
+  "name": "bgeo_asopr",
+  "source": "bitcoin-data.com (BGeometrics)",
+  "tier": "S",
+  "status": "OK",
+  "asof": "2026-11-28",
+  "note": "1455 rows; free tier \u22484y history, 7d delay on some",
+  "fetched_utc": "2026-12-05 07:44"
+ },
+ {
+  "name": "bgeo_long-term-hodler-supply-btc",
+  "source": "bitcoin-data.com (BGeometrics)",
+  "tier": "S",
+  "status": "OK",
+  "asof": "2026-12-04",
+  "note": "1461 rows; free tier \u22484y history, 7d delay on some",
+  "fetched_utc": "2026-12-05 07:44"
+ },
+ {
+  "name": "bgeo_etf-balance-btc",
+  "source": "bitcoin-data.com (BGeometrics)",
+  "tier": "S",
+  "status": "FAIL",
+  "asof": null,
+  "note": "HTTP 403 {\"error\":{\"status\":403,\"code\":\"INVALID_TOKEN\",\"message\":\"Access denied: invalid ",
+  "fetched_utc": "2026-12-05 07:44"
+ },
+ {
+  "name": "bgeo_etf-flow-btc",
+  "source": "bitcoin-data.com (BGeometrics)",
+  "tier": "S",
+  "status": "OK",
+  "asof": "2026-12-02",
+  "note": "714 rows; free tier \u22484y history, 7d delay on some",
+  "fetched_utc": "2026-12-05 07:44"
+ },
+ {
+  "name": "bgeo_supply-in-profit-pct",
+  "source": "bitcoin-data.com (BGeometrics)",
+  "tier": "S",
+  "status": "OK",
+  "asof": "2026-12-04",
+  "note": "1454 rows; free tier \u22484y history, 7d delay on some",
+  "fetched_utc": "2026-12-05 07:44"
+ },
+ {
+  "name": "bgeo_reserve-risk",
+  "source": "bitcoin-data.com (BGeometrics)",
+  "tier": "S",
+  "status": "OK",
+  "asof": "2026-12-04",
+  "note": "1461 rows; free tier \u22484y history, 7d delay on some",
+  "fetched_utc": "2026-12-05 07:44"
+ },
+ {
+  "name": "bgeo_hodl-five-year",
+  "source": "bitcoin-data.com (BGeometrics)",
+  "tier": "S",
+  "status": "OK",
+  "asof": "2026-12-04",
+  "note": "1461 rows; free tier \u22484y history, 7d delay on some",
+  "fetched_utc": "2026-12-05 07:44"
+ },
+ {
+  "name": "bgeo_cdd",
+  "source": "bitcoin-data.com (BGeometrics)",
+  "tier": "S",
+  "status": "FAIL",
+  "asof": null,
+  "note": "HTTP 429",
+  "fetched_utc": "2026-12-05 07:44"
+ },
+ {
+  "name": "bgeo_mining-cost",
+  "source": "bitcoin-data.com (BGeometrics)",
+  "tier": "S",
+  "status": "FAIL",
+  "asof": null,
+  "note": "HTTP 429",
+  "fetched_utc": "2026-12-05 07:44"
+ },
+ {
+  "name": "bgeo_hashprice",
+  "source": "bitcoin-data.com (BGeometrics)",
+  "tier": "S",
+  "status": "FAIL",
+  "asof": null,
+  "note": "HTTP 429",
+  "fetched_utc": "2026-12-05 07:44"
+ },
+ {
+  "name": "bgeo_m2-bank",
+  "source": "bitcoin-data.com (BGeometrics)",
+  "tier": "S",
+  "status": "FAIL",
+  "asof": null,
+  "note": "HTTP 429",
+  "fetched_utc": "2026-12-05 07:44"
+ },
+ {
+  "name": "bgeo_strategy",
+  "source": "bitcoin-data.com (BGeometrics)",
+  "tier": "S",
+  "status": "FAIL",
+  "asof": null,
+  "note": "HTTP 429",
+  "fetched_utc": "2026-12-05 07:44"
+ },
+ {
+  "name": "bgeo_treasury-companies",
+  "source": "bitcoin-data.com (BGeometrics)",
+  "tier": "S",
+  "status": "FAIL",
+  "asof": null,
+  "note": "HTTP 429",
+  "fetched_utc": "2026-12-05 07:44"
+ },
+ {
+  "name": "bgeo_lth-sopr",
+  "source": "bitcoin-data.com (BGeometrics)",
+  "tier": "S",
+  "status": "FAIL",
+  "asof": null,
+  "note": "HTTP 429",
+  "fetched_utc": "2026-12-05 07:44"
+ },
+ {
+  "name": "fred_DGS2",
+  "source": "fred.stlouisfed.org",
+  "tier": "P",
+  "status": "OK",
+  "asof": "2026-12-03",
+  "note": "",
+  "fetched_utc": "2026-12-05 08:06"
+ },
+ {
+  "name": "fred_DFF",
+  "source": "fred.stlouisfed.org",
+  "tier": "P",
+  "status": "OK",
+  "asof": "2026-12-03",
+  "note": "",
+  "fetched_utc": "2026-12-05 08:06"
+ },
+ {
+  "name": "fred_WALCL",
+  "source": "fred.stlouisfed.org",
+  "tier": "P",
+  "status": "OK",
+  "asof": "2026-12-02",
+  "note": "",
+  "fetched_utc": "2026-12-05 08:06"
+ },
+ {
+  "name": "fred_WTREGEN",
+  "source": "fred.stlouisfed.org",
+  "tier": "P",
+  "status": "OK",
+  "asof": "2026-12-02",
+  "note": "",
+  "fetched_utc": "2026-12-05 08:06"
+ },
+ {
+  "name": "fred_RRPONTSYD",
+  "source": "fred.stlouisfed.org",
+  "tier": "P",
+  "status": "OK",
+  "asof": "2026-12-04",
+  "note": "",
+  "fetched_utc": "2026-12-05 08:06"
+ },
+ {
+  "name": "fred_DGS10",
+  "source": "fred.stlouisfed.org",
+  "tier": "P",
+  "status": "OK",
+  "asof": "2026-12-03",
+  "note": "",
+  "fetched_utc": "2026-12-05 08:06"
+ },
+ {
+  "name": "fred_DFII10",
+  "source": "fred.stlouisfed.org",
+  "tier": "P",
+  "status": "OK",
+  "asof": "2026-12-03",
+  "note": "",
+  "fetched_utc": "2026-12-05 08:06"
+ },
+ {
+  "name": "fred_DTWEXBGS",
+  "source": "fred.stlouisfed.org",
+  "tier": "P",
+  "status": "OK",
+  "asof": "2026-11-27",
+  "note": "",
+  "fetched_utc": "2026-12-05 08:06"
+ },
+ {
+  "name": "fred_M2SL",
+  "source": "fred.stlouisfed.org",
+  "tier": "P",
+  "status": "OK",
+  "asof": "2026-10-01",
+  "note": "",
+  "fetched_utc": "2026-12-05 08:06"
+ },
+ {
+  "name": "fred_T10YIE",
+  "source": "fred.stlouisfed.org",
+  "tier": "P",
+  "status": "OK",
+  "asof": "2026-12-04",
+  "note": "",
+  "fetched_utc": "2026-12-05 08:06"
+ },
+ {
+  "name": "fred_DEXUSEU",
+  "source": "fred.stlouisfed.org",
+  "tier": "P",
+  "status": "OK",
+  "asof": "2026-11-23",
+  "note": "",
+  "fetched_utc": "2026-12-05 08:06"
+ },
+ {
+  "name": "fred_DEXCHUS",
+  "source": "fred.stlouisfed.org",
+  "tier": "P",
+  "status": "OK",
+  "asof": "2026-11-23",
+  "note": "",
+  "fetched_utc": "2026-12-05 08:06"
+ },
+ {
+  "name": "fred_DEXJPUS",
+  "source": "fred.stlouisfed.org",
+  "tier": "P",
+  "status": "OK",
+  "asof": "2026-11-23",
+  "note": "",
+  "fetched_utc": "2026-12-05 08:06"
+ },
+ {
+  "name": "fred_DEXUSUK",
+  "source": "fred.stlouisfed.org",
+  "tier": "P",
+  "status": "OK",
+  "asof": "2026-11-23",
+  "note": "",
+  "fetched_utc": "2026-12-05 08:06"
+ },
+ {
+  "name": "fred_DEXKOUS",
+  "source": "fred.stlouisfed.org",
+  "tier": "P",
+  "status": "OK",
+  "asof": "2026-11-23",
+  "note": "",
+  "fetched_utc": "2026-12-05 08:06"
+ },
+ {
+  "name": "fred_DEXMAUS",
+  "source": "fred.stlouisfed.org",
+  "tier": "P",
+  "status": "OK",
+  "asof": "2026-11-23",
+  "note": "",
+  "fetched_utc": "2026-12-05 08:06"
+ }
+]
