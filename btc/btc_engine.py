@@ -688,6 +688,115 @@ def m4(ctx):
 
 
 # =============================================================================================== M3 — ON-CHAIN
+AGE_BANDS = ["age0d1d", "age1d1w", "age1w1m", "age1m3m", "age3m6m", "age6m1y", "age1y2y", "age2y3y", "age3y4y",
+             "age4y5y", "age5y7y", "age7y10y", "age10y"]
+AGE_GE = {">=1Y": "age1y2y", ">=2Y": "age2y3y", ">=3Y": "age3y4y", ">=5Y": "age5y7y", ">=7Y": "age7y10y", ">=10Y": "age10y"}
+
+
+def _chg(s, n):
+    """Calendar-day change: last value minus the last value on or before (last date - n days)."""
+    s = s.dropna()
+    if not len(s):
+        return np.nan
+    prev = s[s.index <= s.index[-1] - pd.Timedelta(days=n)]
+    return float(s.iloc[-1] - prev.iloc[-1]) if len(prev) else np.nan
+
+
+def _crow(name, s, tier="S", note="", level=True):
+    s = s.dropna()
+    d = daily(s)
+    c30 = (d - d.shift(30)).dropna()
+    out = {"name": name, "level": float(s.iloc[-1]) if level else None, "asof": fd(s.index[-1]), "tier": tier, "note": note,
+           "hist_from": fd(s.index[0])}
+    for n in (7, 30, 90):
+        out[f"d{n}"] = _chg(s, n)
+    out["pct30"] = pctile(c30, out["d30"])
+    return out
+
+
+def whale_block(ctx, cm, lths):
+    """Whale cohorts (address-based), the residual after stripping exchange + ETF custody, coin-age bands, LTH, CDD tape."""
+    w10k = bg("coins-addr-10K-BTC", "coinsAddr10Kbtc")
+    w1k = bg("coins-addr-10K-1K-BTC", "coinsAddr10Kto1Kbtc")
+    w100 = bg("coins-addr-1K-100-BTC", "coinsAddr1Kto100btc")
+    if not (len(w10k) and len(w1k)):
+        return {}
+    exs = cm.SplyExNtv.dropna()
+    etfc = bg("etf-btc-total", "etfBtcTotal")
+    sup = cm.SplyCur.dropna()
+    idx = w10k.index.intersection(w1k.index)
+    ge1k = w10k.reindex(idx) + w1k.reindex(idx)
+    common = idx.intersection(exs.index).intersection(etfc.index)
+    resid = ge1k.reindex(common) - exs.reindex(common) - etfc.reindex(common)
+    cohorts = [_crow(">=10K BTC addresses", w10k), _crow("1K-10K BTC addresses", w1k), _crow(">=1K BTC addresses (sum)", ge1k),
+               _crow("100-1K BTC addresses", w100),
+               _crow("Exchange balance (Coin Metrics)", exs, "P", "excludes ETF custody"),
+               _crow("US spot ETF cumulative net flow", etfc, "S", "change = ETF holdings change"),
+               _crow(">=1K ex-exchange ex-ETF (residual, approx.)", resid, "S/P (code)",
+                     f"to the last ETF date; history from {fd(common[0])}", level=False)]
+    # coin-age bands: fraction of supply (4 decimals) x Coin Metrics supply
+    age = {}
+    tape_age = {}
+    res_btc = np.nan
+    if exists("bgeo_address-cohorts.json"):
+        ac = pd.DataFrame(jload("bgeo_address-cohorts.json"))
+        ac.index = pd.to_datetime(ac["d"])
+        ac = ac.sort_index()
+        fr = ac[AGE_BANDS].apply(pd.to_numeric, errors="coerce")
+        s_al = sup.reindex(fr.index, method="ffill")
+        res_btc = 0.0001 * float(sup.iloc[-1])
+        for lab, first in AGE_GE.items():
+            cols = AGE_BANDS[AGE_BANDS.index(first):]
+            btc = (fr[cols].sum(axis=1) * s_al).dropna()
+            row = _crow(f"{lab} coin age", btc, "S", f"{len(cols)} bands")
+            row["d365"] = _chg(btc, 365)
+            row["pct_supply"] = float(fr[cols].sum(axis=1).iloc[-1] * 100)
+            age[lab] = row
+            tape_age[lab] = btc.diff()
+    # LTH (155D+) and LTH-SOPR
+    lth = lths.dropna()
+    lrow = _crow("LTH supply (155D+)", lth)
+    lrow["d365"] = _chg(lth, 365)
+    lsr = bg("lth-sopr", "lthSopr")
+    lsopr = {}
+    if len(lsr):
+        l30 = lsr[lsr.index > lsr.index[-1] - pd.Timedelta(days=30)]
+        m30 = lsr.rolling(30, min_periods=20).mean()
+        lsopr = {"last": float(lsr.iloc[-1]), "asof": fd(lsr.index[-1]), "mean30": float(l30.mean()), "min30": float(l30.min()),
+                 "pct_last": pctile(lsr, float(lsr.iloc[-1])), "pct_mean30": pctile(m30, float(m30.iloc[-1])), "hist_from": fd(lsr.index[0])}
+    # CDD and exchange net-flow tapes (raw daily, not forward-filled)
+    cd = bg("cdd", "cdd")
+    med365 = float(cd[cd.index > cd.index[-1] - pd.Timedelta(days=365)].median())
+    cd30 = cd[cd.index > cd.index[-1] - pd.Timedelta(days=30)]
+    cdd_top = [{"date": fd(d), "cdd": float(v), "x_med": float(v) / med365, "pct": pctile(cd, float(v))}
+               for d, v in cd30.sort_values(ascending=False).iloc[:5].items()]
+    exn = (cm.FlowInExNtv - cm.FlowOutExNtv).dropna()
+    ex30 = exn[exn.index > exn.index[-1] - pd.Timedelta(days=30)]
+    exh = exn[exn.index >= TWO_CYCLES]
+    ex_top = [{"date": fd(d), "btc": float(v), "pct": pctile(exh, float(v))} for d, v in ex30.sort_values(ascending=False).iloc[:5].items()]
+    # last-7-day tape
+    P = cm.PriceUSD.dropna()
+    d_ge1k = ge1k.diff()
+    d_lth = lth.diff()
+    tape = []
+    for d in sorted(set(ge1k.index[-7:]) | set(cd.index[-7:]))[-7:]:
+        tape.append({"date": fd(d), "price": float(P.get(d, np.nan)), "ge1k": float(d_ge1k.get(d, np.nan)),
+                     "exch": float(exn.get(d, np.nan)), "ge1k_ex": float(d_ge1k.get(d, np.nan)) - float(exn.get(d, np.nan)), "ge1y": float(tape_age.get(">=1Y", pd.Series(dtype=float)).get(d, np.nan)),
+                     "ge5y": float(tape_age.get(">=5Y", pd.Series(dtype=float)).get(d, np.nan)),
+                     "ge10y": float(tape_age.get(">=10Y", pd.Series(dtype=float)).get(d, np.nan)),
+                     "lth": float(d_lth.get(d, np.nan)), "cdd_x": float(cd.get(d, np.nan)) / med365})
+    last2 = {k: float(np.nansum([x[k] for x in tape[-2:]])) for k in ("ge1k", "exch", "ge1k_ex", "ge1y", "ge5y", "ge10y", "lth")}
+    last2["dates"] = f"{tape[-2]['date'][:5]}–{tape[-1]['date']}" if len(tape) >= 2 else ""
+    rz = cohorts[-1]
+    out = {"cohorts": cohorts, "last2": last2, "age": age, "lth": lrow, "lth_sopr": lsopr, "cdd_top": cdd_top, "cdd_med365": med365,
+           "ex_top": ex_top, "tape": tape, "age_resolution_btc": res_btc,
+           "news": ctx["research"].get("whales_news", []),
+           "sub": sub(">=1K whales ex-exch ex-ETF 30D (approx.)", rz["d30"], rz["pct30"], s_high(rz["pct30"]), " BTC",
+                      "address-based; exchange (CM) and ETF (BGeo) stripped in code", "S", pd.Timestamp(common[-1])),
+           "asof": fd(w10k.index[-1]), "asof_ts": w10k.index[-1], "resid_asof": fd(common[-1])}
+    return out
+
+
 def m3(ctx):
     cm = ctx["cm"][ctx["cm"].index <= ctx["close_date"]]
     lths = daily(bg("long-term-hodler-supply-btc", "longTermHodlerSupplyBtc"))
@@ -740,16 +849,25 @@ def m3(ctx):
                 "us_gov_btc_lead": rs.get("us_gov_btc_tracker", {}).get("value"),
                 "movement_30d": "N/A (no wallet-level primary source this run)"}
     asopr_v = float(asopr.iloc[-1]) if len(asopr) else np.nan
+    wh = whale_block(ctx, cm, lths)
+    if wh.get("sub"):
+        subs.insert(5, wh["sub"])
     score = mean_ok([s["score"] for s in subs])
     ctx["res"]["M3"] = {"subs": subs, "network": net, "overhang": overhang, "asopr": asopr_v,
-                        "asopr_date": fd(asopr.index[-1]) if len(asopr) else None, "score": score}
+                        "asopr_date": fd(asopr.index[-1]) if len(asopr) else None, "score": score, "whales": wh}
     for nm, s, lag in (("LTH supply / supply in profit / Reserve Risk / >=5Y HODL", lths, 2),
                        ("STH-SOPR / aSOPR", sths, 2), ("Coin-days destroyed", cdd, 2)):
         d = s.dropna().index[-1] if len(s.dropna()) else None
         health(ctx, nm, "bitcoin-data.com (BGeometrics)", "S", d, freshness(d, lag) if d is not None else "N/A",
                "free tier ~4y history; percentiles are vs 4y, not full history")
-    health(ctx, "Whale cohort balances (>= 1k BTC)", "-", "-", None, "N/A", "Glassnode/CryptoQuant paywalled; weight dropped")
-    health(ctx, "Known-wallet movements (gov / Mt Gox) 30D", "-", "-", None, "N/A", "lead-tier trackers only")
+    if wh:
+        d = wh["asof_ts"]
+        health(ctx, "Whale cohorts (>= 1k BTC) / coin-age bands / LTH-SOPR", "bitcoin-data.com (BGeometrics)", "S", d,
+               freshness(d, 2), "address-based, not entity-adjusted; residual strips exchange (CM, P) + ETF (BGeo, S) in code")
+    else:
+        health(ctx, "Whale cohort balances (>= 1k BTC)", "-", "-", None, "N/A", "BGeometrics cohort files missing; weight dropped")
+    health(ctx, "Named-wallet moves (dormant / Mt Gox / gov / treasuries)", "news citing Arkham, Whale Alert, Glassnode, Santiment",
+           "S/L", pd.Timestamp("2026-12-04"), "PARTIAL", "no free wallet-level primary feed; each item tiered in research file")
 
 
 # =============================================================================================== M5 — FLOWS
@@ -1085,6 +1203,13 @@ def m6(ctx):
     lf = be[be.exp.apply(lambda d: (d + pd.Timedelta(days=7)).month != d.month and d.weekday() == 4)] if len(be) else be
     nxt = lf.iloc[0].to_dict() if len(lf) else None
     pc_all = float(od[od.cp == "P"].oi.sum() / od[od.cp == "C"].oi.sum())
+    # open-interest walls: strikes with the most OI (BTC) across expiries <= 35 days
+    near = od[(od["T"] * 365 >= 0) & (od["T"] * 365 <= 35)]
+    walls = {}
+    for cp_, nm in (("P", "puts"), ("C", "calls")):
+        gw = near[near.cp == cp_].groupby("k").oi.sum().sort_values(ascending=False)   # not "g": that name holds the COT frame
+        walls[nm] = [{"strike": float(k), "oi_btc": float(v), "share_pct": float(v / gw.sum() * 100)} for k, v in gw.iloc[:4].items()]
+    walls["window"] = "Deribit expiries <= 35 days"
     # futures term structure (Deribit dated futures)
     idx_px = float(der["index"]["index_price"])
     ts_rows = []
@@ -1130,7 +1255,7 @@ def m6(ctx):
            "oi_perp_5v": oi_sum, "oi_known_total": known_oi, "oi_known_pct_mcap": known_oi / mcap * 100,
            "okx_fut_oi": okx_fut, "deribit_fut_oi": der_fut, "cme_oi_usd": cme_oi_usd, "coin_margined": coin_m, "stable_margined": stable_m,
            "okx_oi_mcap_pct": float(okx_oi_mc.iloc[-1]), "okx_oi_mcap_pctile_180d": oi_pct,
-           "cme_basis": basis, "cme_ann_used": cme_ann, "cot": cotr, "tenors": tenors, "next_expiry": nxt, "pc_all": pc_all,
+           "cme_basis": basis, "cme_ann_used": cme_ann, "cot": cotr, "tenors": tenors, "next_expiry": nxt, "pc_all": pc_all, "oi_walls": walls,
            "term": ts_rows, "structure": structure, "dvol": dvol, "subs": subs,
            "liq_clusters": "N/A (CoinGlass is lead-only and was not pulled)",
            "okx_ls_ratio": float(okx["rubik_ls_ratio_1d"]["data"][0][1]),
@@ -1289,7 +1414,7 @@ def m8(ctx):
         dict(tail="Quantum risk to exposed public keys", prob="L (event) / M (narrative)", impact="H",
              trigger="Credible large-scale CRQC demo or agency timeline pulled forward",
              warning="Movement of P2PK / reused-address coins; BIP-360 progress",
-             now=f"{fn(q[0]['value'] / 1e6, 2)}M BTC exposed (S, {q[0]['asof']}); NSA PQC advisory 02/12" if q else "N/A"),
+             now=f"{fn(q[0]['value'] / 1e6, 2)}M BTC exposed (S, {_dd(q[0]['asof'])}); NSA PQC advisory 02/12; AI-break claims unverified (fact check below)" if q else "N/A"),
         dict(tail="Treasury-company forced selling", prob="H" if ok(mnav) and mnav < 0.8 else ("M" if ok(mnav) and mnav < 1 else "L"),
              impact="H", trigger="mNAV < 1 with debt/pref obligations, margin calls, index exclusion",
              warning="Strategy mNAV, 8-K BTC sales, peers' sale policies",
@@ -1308,10 +1433,39 @@ def m8(ctx):
              now=f"Top-2 pools {fp(m4['pool_top2_share_1w'], 1, False)} of 1W blocks ({', '.join(m4['pool_top2'])}); ribbon {m4['ribbon_state'].split(' (')[0]}"),
         dict(tail="Government / estate coin sales", prob="L", impact="M",
              trigger="Transfers from seized-coin wallets or Mt Gox estate to exchanges",
-             warning="Known-wallet movements (N/A this run)",
+             warning="Known-wallet movements (news tier this run)",
              now=f"Mt Gox {fn(rs.get('tails', {}).get('mtgox_remaining_btc', {}).get('value'), 0)} BTC left (L); US EO no-sale clause (S)"),
     ]
-    ctx["res"]["M8"] = {"regulation": rs.get("regulation", []), "tails": tails,
+    # quantum & AI-cryptanalysis fact check (research file; ratios in code)
+    qa = rs.get("quantum_ai", {})
+    quantum = {}
+    if qa:
+        supply = float(ctx["cm"].SplyCur.dropna().iloc[-1])
+        C = ctx["close"]
+        hw = max([h["qubits"] for h in qa.get("hardware", []) if h.get("qubits")] or [np.nan])
+        est = [dict(e_, gap_x=e_["phys_n"] / hw if ok(e_.get("phys_n")) and ok(hw) else np.nan) for e_ in qa.get("estimates", [])]
+        exp = []
+        for x in qa.get("exposed", []):
+            lo, hi = x.get("btc", x.get("btc_lo")), x.get("btc", x.get("btc_hi"))
+            exp.append(dict(x, pct_lo=lo / supply * 100 if lo else np.nan, pct_hi=hi / supply * 100 if hi else np.nan,
+                            usd_lo=lo * C if lo else np.nan, usd_hi=hi * C if hi else np.nan,
+                            large_pct=x["btc_large"] / supply * 100 if x.get("btc_large") else np.nan))
+        p2pk = next((z for z in q if "P2PK" in z.get("detail", "")), {})
+        threat = [
+            dict(what="P2PK outputs (early-era coins; public key sits on-chain)", window="At rest: any time once a large enough machine exists",
+                 exposure=f"{p2pk.get('detail', 'N/A')} ({p2pk.get('source', '')}, {p2pk.get('tier', '')}, {_dd(p2pk.get('asof', ''))})"),
+            dict(what="Reused addresses / Taproot key-path (public key already revealed)", window="At rest",
+                 exposure="inside the exposed-supply estimates below"),
+            dict(what="Never-reused hashed addresses (P2PKH, P2WPKH, P2SH)", window="Only while a spend waits in the mempool (minutes)",
+                 exposure="needs a break inside one block interval; published estimates run from minutes (theory) to 25.7 days"),
+            dict(what="Mining / SHA-256 proof of work", window="n/a", exposure="Grover gives at most a square-root speed-up; not a practical attack (S)"),
+            dict(what="'Encryption'", window="n/a", exposure="Bitcoin does not encrypt coins: it uses signatures (ECDSA/Schnorr on secp256k1) and hashes (SHA-256)")]
+        quantum = {"verdict": qa.get("verdict"), "claims": qa.get("claims", []), "estimates": est, "hardware": qa.get("hardware", []),
+                   "hw_max_qubits": hw, "exposed": exp, "sha256": qa.get("sha256", {}), "mitigation": qa.get("mitigation", []),
+                   "threat": threat, "supply": supply}
+        health(ctx, "Quantum / AI-cryptanalysis claims", "web (papers, regulators, company releases via press) — research file",
+               "S/L", pd.Timestamp("2026-12-04"), "OK", "no primary-source demonstration of a break exists; company qubit claims are unverified")
+    ctx["res"]["M8"] = {"regulation": rs.get("regulation", []), "tails": tails, "quantum": quantum,
                         "drivers": rs.get("drawdown_drivers_0312_0512", []), "prob_note": "PM judgment, anchored to the live readings shown"}
     health(ctx, "Regulation / policy statuses", "web (primary where available) — see research file", "P/S",
            pd.Timestamp(NOW.date()), "OK", "each item carries its own tier and URL")
@@ -1636,7 +1790,72 @@ def m9(ctx):
            "bb_mid": float(mid.iloc[-1]), "rsi": float(r14.iloc[-1]), "rsi_sig": float(r_sig.iloc[-1]), "atr": a_now,
            "atr_pct": a_now / C * 100, "obv_vs_13": "above" if obv_up else "below", "vol": float(df.v.iloc[-1]),
            "vma20": float(vma.iloc[-1]), "vol_x": float(df.v.iloc[-1] / vma.iloc[-1]), "slope200_20d": slope200}
+    # ---- full S/R ladder (display only: the plans above keep the 0.4C-2.2C confluence set)
+    live = ctx["res"]["M0"]["live"]["price"]
+    Lf = [dict(x) for x in L]
+    have = {x["label"] for x in Lf}
+
+    def lvf(p, label, kind):
+        if ok(p) and label not in have:
+            Lf.append({"price": float(p), "label": label, "kind": kind})
+            have.add(label)
+    for p in pivots:
+        lvf(p["price"], f"Swing {p['type']} {p['date']}", "SWING")
+    piv_minor, _, _ = zigzag(h, l, A.values, 1.5)
+    for i, p, t_ in piv_minor:
+        if (dates[-1] - dates[i]).days <= 120:
+            lvf(p, f"Minor swing {t_} {fd(dates[i])} (1.5xATR)", "SWING")
+    lvf(float(e[9].iloc[-1]), "EMA9", "MA")
+    lvf(float(e[20].iloc[-1]), "EMA20", "MA")
+    lvf(float(mid.iloc[-1]), "BB mid (20D SMA)", "BB")
+    lvf(float(df.c.max()), f"ATH close {fd(df.c.idxmax())}", "SWING")
+    lvf(ATH, f"ATH intraday {fd(ath_d)}", "SWING")
+    lvf(LOW, f"Cycle low intraday {fd(low_d)}", "SWING")
+    band = ctx["res"]["M2"].get("band", {})
+    for k_ in ("floor", "fair", "stretched"):
+        lvf(band.get(k_), f"Valuation {k_} (median of lenses)", "VALUATION")
+    lvf(m2c.get("pl_lo_1s"), "Power-law -1 sigma", "VALUATION")
+    lvf(m2c.get("pl_fair"), "Power-law fair", "VALUATION")
+    lvf(m2c.get("pl_hi_1s"), "Power-law +1 sigma", "VALUATION")
+    lvf(m2c.get("ma2y"), "2Y MA", "VALUATION")
+    lvf(m2c.get("ma2y_x5"), "2Y MA x5", "VALUATION")
+    m4r = ctx["res"]["M4"]
+    lvf(m4r.get("coinshares_cash_cost"), "Listed-miner cash cost (CoinShares, S)", "ONCHAIN")
+    lvf(m4r.get("cryptoquant_cost"), "Listed-miner cost (CryptoQuant, S)", "ONCHAIN")
+    m6r = ctx["res"].get("M6", {})
+    nx = m6r.get("next_expiry") or {}
+    lvf(nx.get("max_pain"), f"Max pain {fd(nx.get('exp'))}", "OPTIONS")
+    for nm, w_ in (("Put", "puts"), ("Call", "calls")):
+        for x in (m6r.get("oi_walls") or {}).get(w_, [])[:3]:
+            lvf(x["strike"], f"{nm} OI wall {fu(x['strike'])} ({fn(x['oi_btc'], 0)} BTC, <=35D)", "OPTIONS")
+    t4 = ctx["res"]["M1"].get("four_year_test", {})
+    lvf(t4.get("dd_trend_implied_trough"), "4Y-cycle drawdown trend (hypothesis, weight 0)", "HYPOTHESIS")
+    for g in gaps:
+        if not g["roll_suspect"]:
+            lvf((g["lo"] + g["hi"]) / 2, f"CME gap {g['date']}", "CME")
+    pw = wdone.iloc[-1]
+    lvf(float(pw.h), f"Prior week high (w/e {fd(wdone.index[-1])})", "HL")
+    lvf(float(pw.l), f"Prior week low (w/e {fd(wdone.index[-1])})", "HL")
+    m_start = ctx["close_date"].replace(day=1)
+    pm_ = df[(df.index < m_start) & (df.index >= (m_start - pd.Timedelta(days=1)).replace(day=1))]
+    if len(pm_):
+        lvf(float(pm_.h.max()), f"Prior month high ({pm_.index[0]:%m/%Y})", "HL")
+        lvf(float(pm_.l.min()), f"Prior month low ({pm_.index[0]:%m/%Y})", "HL")
+    lo_b, hi_b = 0.3 * C, 3.0 * C
+    full = cluster([x for x in Lf if lo_b < x["price"] < hi_b], 0.5 * a_now)
+    for z in full:
+        z["side"] = "support" if z["hi"] < live else ("resistance" if z["lo"] > live else "at price")
+        z["dist_live_pct"] = (z["mid"] / live - 1) * 100
+        z["dist_close_pct"] = (z["mid"] / C - 1) * 100
+        z["dist_atr"] = (z["mid"] - live) / a_now
+        inz = [m for m in Lf if lo_b < m["price"] < hi_b and z["lo"] <= m["price"] <= z["hi"]]
+        z["kinds_list"] = sorted({m["kind"] for m in inz})
+        z["strength"] = len({m["label"] for m in inz if m["kind"] != "HYPOTHESIS"})   # weight-0 hypothesis adds no confluence
+    full.sort(key=lambda z: -z["mid"])
+    full_meta = {"live": live, "range": (lo_b, hi_b), "width": 0.5 * a_now, "n_levels": len([x for x in Lf if lo_b < x["price"] < hi_b]),
+                 "n_zones": len(full)}
     ctx["res"]["M9"] = {"phase": phase, "ind": ind, "pivots": pivots[-8:], "last_extreme": lastx, "tfib": tfib, "mfib": mfib,
+                        "full_ladder": full, "full_meta": full_meta,
                         "avwap": anchors, "weekly": wl, "gaps": gaps[:8], "rs": rsx, "zones": zones, "plans": plans,
                         "ladder": ladder, "ta_verdict": ta, "divergence": div, "subs": subs,
                         "score": mean_ok([s["score"] for s in subs]), "line": line}
@@ -1944,6 +2163,20 @@ def _short(t, n):
     return t if len(t) <= n else t[:n].rsplit(" ", 1)[0].rstrip(",;:(") + "…"
 
 
+def _dd(s):
+    """Research dates are stored ISO-style; print them DD/MM/YYYY (ranges as DD-DD/MM/YYYY, months as MM/YYYY)."""
+    s = str(s or "")
+    m = re.match(r"^(\d{4})-(\d{2})-(\d{2})(?:/(\d{2}))?(.*)$", s)
+    if m:
+        y, mo, d, d2, rest = m.groups()
+        return (f"{d}–{d2}/{mo}/{y}" if d2 else f"{d}/{mo}/{y}") + rest
+    m = re.match(r"^(\d{4})-(\d{2})(.*)$", s)
+    if m:
+        y, mo, rest = m.groups()
+        return f"{mo}/{y}{rest}"
+    return s
+
+
 def _urls(o, acc, label=""):
     if isinstance(o, dict):
         lab = o.get("item") or o.get("source") or o.get("event") or label.replace("_", " ")
@@ -2117,6 +2350,38 @@ def render(ctx, narrative):
           f"at the 2021 peak model {fu(s2['model_at_2021_peak'])} vs {fu(s2['actual_2021_peak'])}; at the 2025 peak {fu(s2['model_at_2025_peak'])} vs {fu(s2['actual_2025_peak'])}.",
           "Model caveats: MVRV/realized price assume lost coins still count; power law is fit-window sensitive and its residual is not stationary; "
           "production cost depends on an assumed fleet efficiency and power price; percentiles since 2016 show peak compression.", ""]
+    wh = m3.get("whales") or {}
+    if wh:
+        L += ["## Whale & LTH monitor (are big holders cashing out?)", ""]
+        rows = [[c["name"], fn(c["level"], 0) if c["level"] is not None else "n/m", fn(c["d7"], 0, True), fn(c["d30"], 0, True),
+                 fn(c["d90"], 0, True), fn(c["pct30"], 0), c["asof"], c["tier"], c["note"]] for c in wh["cohorts"]]
+        L += [md_table(["Cohort (BTC)", "Level", "Δ7D", "Δ30D", "Δ90D", "Δ30D pct", "As-of", "Tier", "Note"], rows), ""]
+        rows = [[k, fn(v["level"], 0), fp(v["pct_supply"], 2, False), fn(v["d7"], 0, True), fn(v["d30"], 0, True), fn(v["d90"], 0, True),
+                 fn(v["d365"], 0, True), fn(v["pct30"], 0)] for k, v in wh["age"].items()]
+        lr = wh["lth"]
+        rows.append(["LTH (155D+)", fn(lr["level"], 0), "", fn(lr["d7"], 0, True), fn(lr["d30"], 0, True), fn(lr["d90"], 0, True),
+                     fn(lr["d365"], 0, True), fn(lr["pct30"], 0)])
+        L += [md_table(["Coin age (BTC, as-of " + wh["asof"] + ")", "Level", "% supply", "Δ7D", "Δ30D", "Δ90D", "Δ365D", "Δ30D pct"], rows), ""]
+        rows = [[x["date"], fu(x["price"]), fn(x["ge1k"], 0, True), fn(x["exch"], 0, True), fn(x["ge1k_ex"], 0, True), fn(x["ge1y"], 0, True),
+                 fn(x["ge5y"], 0, True), fn(x["ge10y"], 0, True), fn(x["lth"], 0, True), fn(x["cdd_x"], 1) + "×"] for x in wh["tape"]]
+        l2 = wh["last2"]
+        rows.append([f"**{l2['dates']} total**", "", f"**{fn(l2['ge1k'], 0, True)}**", f"**{fn(l2['exch'], 0, True)}**", f"**{fn(l2['ge1k_ex'], 0, True)}**",
+                     f"**{fn(l2['ge1y'], 0, True)}**", f"**{fn(l2['ge5y'], 0, True)}**", f"**{fn(l2['ge10y'], 0, True)}**", f"**{fn(l2['lth'], 0, True)}**", ""])
+        L += ["**Last 7 days (daily change, BTC)**", "",
+              md_table(["Date", "Price (CM)", "≥1K addr", "Exch net flow (P)", "≥1K minus exch flow", "≥1Y age", "≥5Y age", "≥10Y age", "LTH",
+                        "CDD × 365D median"], rows), "",
+              "*≥1K minus exchange flow nets out deposits landing in exchange wallets (themselves ≥1K addresses); ETF outflows on 03–04/12 are lead-tier USD prints and are not netted.*", ""]
+        ls = wh["lth_sopr"]
+        L += [f"LTH-SOPR {fn(ls.get('last'), 3)} ({ls.get('asof')}; 30D mean {fn(ls.get('mean30'), 3)}, 30D min {fn(ls.get('min30'), 3)}; "
+              f"last print p{fn(ls.get('pct_last'), 0)} since {ls.get('hist_from')}): above 1 = long-term holders who sell are still selling at a profit. "
+              "Top CDD days (30D): " + "; ".join(f"{x['date']} {fn(x['cdd'] / 1e6, 1)}M ({fn(x['x_med'], 1)}× median, p{fn(x['pct'], 0)})" for x in wh["cdd_top"])
+              + ". Top exchange net-inflow days (30D, P): " + "; ".join(f"{x['date']} {fn(x['btc'], 0, True)} BTC (p{fn(x['pct'], 0)})" for x in wh["ex_top"]) + ".",
+              f"Method: cohort balances are address-based, not entity-adjusted (exchange cold wallets and ETF custody sit inside the ≥1K buckets), so the residual "
+              f"strips Coin Metrics exchange balances (P) and the ETF cumulative net flow (S) in code, as-of {wh['resid_asof']} (no ETF forward-fill). Age bands are "
+              f"BGeometrics supply fractions (4 decimals ⇒ ±{fn(wh['age_resolution_btc'] / 2, 0)} BTC rounding per band) × Coin Metrics supply; a falling ≥X band "
+              f"means coins older than X were spent faster than younger coins aged in. History from {wh['cohorts'][0]['hist_from']} (free tier ≈ 4 years).", ""]
+        rows = [[_dd(n.get("date")), n["item"], n.get("tier", "")] for n in wh.get("news", [])]
+        L += ["**Named wallets & third-party reads (news; a transfer is not proof of a sale)**", "", md_table(["Date", "Item", "Tier"], rows), ""]
     L += ["## Flow dashboard", ""]
     e5 = m5.get("etf", {})
     st = m5.get("strategy", {})
@@ -2204,6 +2469,19 @@ def render(ctx, narrative):
           "Swings (≥3×ATR): " + " · ".join(f"{p['type']} {p['date']} {fu(p['price'])}" for p in m9["pivots"][-6:]) + f" · now {m9['last_extreme']['type']} {m9['last_extreme']['date']} {fu(m9['last_extreme']['price'])}.",
           "CME gaps open (CME:BTC1!): " + ("; ".join(f"{g['dir']} {g['date']} {fu(g['lo'])}–{fu(g['hi'])} ({g['side']}, {fp(g['dist_pct'], 1)}){' roll?' if g['roll_suspect'] else ''}" for g in m9["gaps"][:6]) or "none") + ".",
           "RS 20D / 60D: " + " · ".join(f"vs {k} {fp(v['rs20'], 1)} / {fp(v['rs60'], 1)}" for k, v in m9["rs"].items()) + ".", ""]
+    fm = m9.get("full_meta")
+    if fm:
+        L += [f"## Full S/R ladder ({fu(fm['range'][0])}–{fu(fm['range'][1])}, clustered at 0.5×ATR = {fu(fm['width'])}; side and distance vs live {fu(fm['live'], 2)})", ""]
+        rows = []
+        for z in m9["full_ladder"]:
+            key = z["strength"] >= 3
+            zone = f"{fu(z['lo'])}–{fu(z['hi'])}" if z["hi"] - z["lo"] >= 1 else fu(z["mid"])
+            rows.append([f"**{z['side']}**" if key else z["side"], f"**{zone}**" if key else zone, z["strength"], fp(z["dist_live_pct"], 1),
+                         fn(z["dist_atr"], 1, True), _short("; ".join(z["members"]), 230)])
+        L += [md_table(["Side", "Zone", "Strength", "Dist % (live)", "Dist (ATR)", "Members"], rows), "",
+              f"{fm['n_levels']} levels → {fm['n_zones']} zones. **Bold** = strength ≥ 3 (three or more independent references). Kinds: moving averages, Bollinger, "
+              "AVWAPs, Fibonacci, swing pivots (3×ATR) and minor pivots (1.5×ATR, last 120 days), on-chain cost bases, weekly MAs, valuation lenses, Deribit OI walls (≤35D) "
+              "and max pain, CME gaps, prior week/month high-low; the 4-year trough is a weight-0 hypothesis. Plans use only the 0.4×–2.2× confluence set.", ""]
     L += ["## Plans", ""]
     rows = []
     for k, p in m9["plans"].items():
@@ -2217,8 +2495,30 @@ def render(ctx, narrative):
     L += ["## Tail register (probability × impact = PM judgment on live readings)", ""]
     rows = [[t_["tail"], t_["prob"], t_["impact"], t_["trigger"], t_["warning"], t_["now"]] for t_ in m8["tails"]]
     L += [md_table(["Tail", "Prob", "Impact", "Trigger", "Early warning", "Now"], rows), ""]
-    rows = [[r_["item"], r_["status"], r_.get("date", ""), r_.get("tier", "")] for r_ in m8["regulation"]]
+    rows = [[r_["item"], r_["status"], _dd(r_.get("date", "")), r_.get("tier", "")] for r_ in m8["regulation"]]
     L += ["**Regulation & policy**", "", md_table(["Item", "Status", "Date", "Tier"], rows), ""]
+    qz = m8.get("quantum") or {}
+    if qz:
+        L += ["## Quantum & AI-cryptanalysis fact check", "", f"**Verdict:** {qz['verdict']}", ""]
+        rows = [[_dd(c["date"]), c["item"], c["status"], c["tier"]] for c in qz["claims"]]
+        L += [md_table(["Date", "Claim / event", "Status", "Tier"], rows), ""]
+        rows = [[e_["source"], e_["date"], e_["physical"], e_["logical"], e_["runtime"], f"{fn(e_['gap_x'], 0)}×", e_["note"], e_["tier"]] for e_ in qz["estimates"]]
+        L += [md_table(["Estimate to break secp256k1", "Date", "Physical qubits", "Logical qubits", "Runtime",
+                        f"Physical ÷ largest named chip ({fn(qz['hw_max_qubits'], 0)})", "Note", "Tier"], rows), ""]
+        L += ["Hardware today: " + "; ".join(f"{h['item']} ({h['tier']})" for h in qz["hardware"]) + ".", ""]
+        rows = [[x["what"], x["window"], x["exposure"]] for x in qz["threat"]]
+        L += ["**Threat model**", "", md_table(["Target", "Attack window", "Exposure / status"], rows), ""]
+        rows = []
+        for x in qz["exposed"]:
+            pc = fp(x["pct_lo"], 1, False) + (f"–{fp(x['pct_hi'], 1, False)}" if ok(x["pct_hi"]) and x["pct_hi"] != x["pct_lo"] else "")
+            if ok(x.get("large_pct")):
+                pc += f" (≥100 BTC addresses: {fp(x['large_pct'], 2, False)})"
+            usd = fbn(x["usd_lo"]) + (f"–{fbn(x['usd_hi'])}" if ok(x["usd_hi"]) and x["usd_hi"] != x["usd_lo"] else "")
+            rows.append([x["item"], _dd(x.get("asof")), pc, usd, x["tier"]])
+        L += [md_table(["Exposed-supply estimate", "As-of", "% of supply (code)", "Value at close (code)", "Tier"], rows), ""]
+        rows = [[m_["item"], m_["status"], m_["tier"]] for m_ in qz["mitigation"]]
+        L += ["**Mitigation status**", "", md_table(["Item", "Status", "Tier"], rows), "",
+              f"SHA-256 / mining: {qz['sha256'].get('item')} ({qz['sha256'].get('tier')}).", ""]
     L += ["## Vehicle table", ""]
     rows = [[r_["v"], r_["purity"], r_["cost"], r_["liq"], r_["track"], r_["risk"]] for r_ in m11["rows"]]
     L += [md_table(["Vehicle", "Exposure purity", "Cost", "Liquidity", "Tracking", "Key risk"], rows), ""]

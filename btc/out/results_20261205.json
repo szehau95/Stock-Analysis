@@ -1,5 +1,5 @@
 {
- "run_utc": "2026-12-05T08:35:06.845669+00:00",
+ "run_utc": "2026-12-05T09:16:03.024107+00:00",
  "close_date": "04/12/2026",
  "close": 45429.12,
  "results": {
@@ -93,8 +93,8 @@
     "last": 44988.64
    },
    "live": {
-    "price": 44795.56,
-    "ts_myt": "05/12/2026 15:44 MYT",
+    "price": 45036.83,
+    "ts_myt": "05/12/2026 17:12 MYT",
     "source": "Coinbase Exchange ticker",
     "tier": "P"
    },
@@ -477,6 +477,16 @@
      "asof": "04/12/2026"
     },
     {
+     "name": ">=1K whales ex-exch ex-ETF 30D (approx.)",
+     "value": 121870.57472331962,
+     "pct": 97.80915287244402,
+     "score": 2.0,
+     "unit": " BTC",
+     "note": "address-based; exchange (CM) and ETF (BGeo) stripped in code",
+     "tier": "S",
+     "asof": "02/12/2026"
+    },
+    {
      "name": "Coin-days destroyed 30D avg",
      "value": 19425770.905666664,
      "pct": 85.2304469273743,
@@ -533,7 +543,429 @@
    },
    "asopr": 0.996,
    "asopr_date": "28/11/2026",
-   "score": -0.0245495313831767
+   "score": 0.17790542175514093,
+   "whales": {
+    "cohorts": [
+     {
+      "name": ">=10K BTC addresses",
+      "level": 3133841.6287566,
+      "asof": "04/12/2026",
+      "tier": "S",
+      "note": "",
+      "hist_from": "05/12/2022",
+      "d7": 85163.22040107986,
+      "d30": 175805.21820789017,
+      "d90": 116337.62875659997,
+      "pct30": 99.96505939902165
+     },
+     {
+      "name": "1K-10K BTC addresses",
+      "level": 4183801.9908058895,
+      "asof": "04/12/2026",
+      "tier": "S",
+      "note": "",
+      "hist_from": "05/12/2022",
+      "d7": 5731.536502059083,
+      "d30": -33400.02914175019,
+      "d90": 18790.99080588948,
+      "pct30": 29.245283018867923
+     },
+     {
+      "name": ">=1K BTC addresses (sum)",
+      "level": 7317643.61956249,
+      "asof": "04/12/2026",
+      "tier": "S",
+      "note": "",
+      "hist_from": "05/12/2022",
+      "d7": 90894.75690313987,
+      "d30": 142405.18906613998,
+      "d90": 135128.6195624899,
+      "pct30": 97.7288609364081
+     },
+     {
+      "name": "100-1K BTC addresses",
+      "level": 5116612.08660537,
+      "asof": "04/12/2026",
+      "tier": "S",
+      "note": "",
+      "hist_from": "05/12/2022",
+      "d7": -96355.65180351026,
+      "d30": -153466.52616535965,
+      "d90": -125274.91339462996,
+      "pct30": 0.4542278127183787
+     },
+     {
+      "name": "Exchange balance (Coin Metrics)",
+      "level": 2781387.71588303,
+      "asof": "04/12/2026",
+      "tier": "P",
+      "note": "excludes ETF custody",
+      "hist_from": "24/04/2011",
+      "d7": 71961.41159766028,
+      "d30": 72977.21599839022,
+      "d90": 80635.2100807,
+      "pct30": 86.38526612618963
+     },
+     {
+      "name": "US spot ETF cumulative net flow",
+      "level": 572330.7327712,
+      "asof": "02/12/2026",
+      "tier": "S",
+      "note": "change = ETF holdings change",
+      "hist_from": "11/01/2024",
+      "d7": -16938.13237024995,
+      "d30": -96909.41571456997,
+      "d90": -86133.19551731995,
+      "pct30": 0.4381694255111977
+     },
+     {
+      "name": ">=1K ex-exchange ex-ETF (residual, approx.)",
+      "level": null,
+      "asof": "02/12/2026",
+      "tier": "S/P (code)",
+      "note": "to the last ETF date; history from 11/01/2024",
+      "hist_from": "11/01/2024",
+      "d7": 39161.526364919264,
+      "d30": 121870.57472331962,
+      "d90": 129356.09396212036,
+      "pct30": 97.80915287244402
+     }
+    ],
+    "last2": {
+     "ge1k": 52173.2638126798,
+     "exch": 47788.23916071999,
+     "ge1k_ex": 4385.024651959808,
+     "ge1y": -98029.47130900435,
+     "ge5y": -23864.075692477636,
+     "ge10y": -9912.013544776477,
+     "lth": -139568.7969584111,
+     "dates": "03/12\u201304/12/2026"
+    },
+    "age": {
+     ">=1Y": {
+      "name": ">=1Y coin age",
+      "level": 13609950.826472353,
+      "asof": "04/12/2026",
+      "tier": "S",
+      "note": "7 bands",
+      "hist_from": "05/12/2022",
+      "d7": -132807.2863866333,
+      "d30": 748865.3183275387,
+      "d90": 925313.433421595,
+      "pct30": 99.26624737945492,
+      "d365": 1934763.2879351024,
+      "pct_supply": 67.64000000000001
+     },
+     ">=2Y": {
+      "name": ">=2Y coin age",
+      "level": 9861379.213563127,
+      "asof": "04/12/2026",
+      "tier": "S",
+      "note": "6 bands",
+      "hist_from": "05/12/2022",
+      "d7": -48857.422938609496,
+      "d30": 34592.95991964452,
+      "d90": 32140.644783094525,
+      "pct30": 61.6701607267645,
+      "d365": 341610.9129096791,
+      "pct_supply": 49.010000000000005
+     },
+     ">=3Y": {
+      "name": ">=3Y coin age",
+      "level": 8438813.389447818,
+      "asof": "04/12/2026",
+      "tier": "S",
+      "note": "5 bands",
+      "hist_from": "05/12/2022",
+      "d7": -49064.882862541825,
+      "d30": -68887.17105260864,
+      "d90": -151479.27597424202,
+      "pct30": 16.806429070580016,
+      "d365": -23202.877799693495,
+      "pct_supply": 41.94
+     },
+     ">=5Y": {
+      "name": ">=5Y coin age",
+      "level": 6811011.760438928,
+      "asof": "04/12/2026",
+      "tier": "S",
+      "note": "3 bands",
+      "hist_from": "05/12/2022",
+      "d7": -35219.51727430895,
+      "d30": -15658.861848697066,
+      "d90": 39981.63706277497,
+      "pct30": 12.3340321453529,
+      "d365": 723948.1719707884,
+      "pct_supply": 33.85
+     },
+     ">=7Y": {
+      "name": ">=7Y coin age",
+      "level": 5287840.149611079,
+      "asof": "04/12/2026",
+      "tier": "S",
+      "note": "2 bands",
+      "hist_from": "05/12/2022",
+      "d7": -19347.070667357184,
+      "d30": 27583.78793083504,
+      "d90": 10773.968047457747,
+      "pct30": 64.11600279524808,
+      "d365": 278486.1800848404,
+      "pct_supply": 26.280000000000005
+     },
+     ">=10Y": {
+      "name": ">=10Y coin age",
+      "level": 3599675.048574665,
+      "asof": "04/12/2026",
+      "tier": "S",
+      "note": "1 bands",
+      "hist_from": "05/12/2022",
+      "d7": -7522.330484939739,
+      "d30": 6373.015576730948,
+      "d90": 15366.397855082061,
+      "pct30": 29.105520614954578,
+      "d365": 226843.0929972371,
+      "pct_supply": 17.89
+     }
+    },
+    "lth": {
+     "name": "LTH supply (155D+)",
+     "level": 15834965.46031813,
+     "asof": "04/12/2026",
+     "tier": "S",
+     "note": "",
+     "hist_from": "05/12/2022",
+     "d7": -199450.3203304708,
+     "d30": -449128.61607874,
+     "d90": -688441.0041250605,
+     "pct30": 7.861635220125786,
+     "d365": 1755358.0513083898
+    },
+    "lth_sopr": {
+     "last": 1.1489,
+     "asof": "28/11/2026",
+     "mean30": 0.89682,
+     "min30": 0.6415,
+     "pct_last": 34.353507565337,
+     "pct_mean30": 9.721254355400696,
+     "hist_from": "05/12/2022"
+    },
+    "cdd_top": [
+     {
+      "date": "03/12/2026",
+      "cdd": 97825496.94,
+      "x_med": 11.864807038956865,
+      "pct": 99.48559670781893
+     },
+     {
+      "date": "04/12/2026",
+      "cdd": 87502508.89,
+      "x_med": 10.61277903899864,
+      "pct": 99.34842249657065
+     },
+     {
+      "date": "02/12/2026",
+      "cdd": 32009444.56,
+      "x_med": 3.8822791093156854,
+      "pct": 93.6556927297668
+     },
+     {
+      "date": "10/11/2026",
+      "cdd": 25844184.35,
+      "x_med": 3.1345229003032844,
+      "pct": 89.33470507544583
+     },
+     {
+      "date": "01/12/2026",
+      "cdd": 23670521.1,
+      "x_med": 2.8708892277369196,
+      "pct": 87.68861454046639
+     }
+    ],
+    "cdd_med365": 8245013.73,
+    "ex_top": [
+     {
+      "date": "04/12/2026",
+      "btc": 27521.53699057,
+      "pct": 99.35543278084714
+     },
+     {
+      "date": "03/12/2026",
+      "btc": 20266.70217014999,
+      "pct": 98.46093133385952
+     },
+     {
+      "date": "23/11/2026",
+      "btc": 9379.06741096,
+      "pct": 93.14654038410944
+     },
+     {
+      "date": "30/11/2026",
+      "btc": 9207.274590910001,
+      "pct": 92.88345172323072
+     },
+     {
+      "date": "10/11/2026",
+      "btc": 6721.72691836,
+      "pct": 88.72665088134701
+     }
+    ],
+    "tape": [
+     {
+      "date": "28/11/2026",
+      "price": 59332.5983634833,
+      "ge1k": 259.77552501950413,
+      "exch": 3775.196381079997,
+      "ge1k_ex": -3515.420856060493,
+      "ge1y": -3741.9484053123742,
+      "ge5y": -7907.080469418317,
+      "ge10y": 73.96123406011611,
+      "lth": -9756.519935971126,
+      "cdd_x": 2.854696604610748
+     },
+     {
+      "date": "29/11/2026",
+      "price": 59675.0793783752,
+      "ge1k": 2748.353654540144,
+      "exch": -1345.257765729999,
+      "ge1k_ex": 4093.611420270143,
+      "ge1y": 6311.005463792011,
+      "ge5y": 137.02209890075028,
+      "ge10y": 72.28026576293632,
+      "lth": 1160.180895211175,
+      "cdd_x": 0.42747447795941995
+     },
+     {
+      "date": "30/11/2026",
+      "price": 59584.4169920164,
+      "ge1k": 7096.507810240611,
+      "exch": 9207.274590910001,
+      "ge1k_ex": -2110.76678066939,
+      "ge1y": -3752.74255932495,
+      "ge5y": 4158.784675586969,
+      "ge10y": 2083.103112681303,
+      "lth": -19846.440712699667,
+      "cdd_x": 1.8063154517027102
+     },
+     {
+      "date": "01/12/2026",
+      "price": 59596.6386637873,
+      "ge1k": 10386.23273880966,
+      "exch": 5691.296166830001,
+      "ge1k_ex": 4694.936571979659,
+      "ge1y": -19821.06112889573,
+      "ge5y": -1863.1938746953383,
+      "ge10y": 78.4873271966353,
+      "lth": -9333.991353470832,
+      "cdd_x": 2.8708892277369196
+     },
+     {
+      "date": "02/12/2026",
+      "price": 58913.2470236148,
+      "ge1k": 18230.623361850157,
+      "exch": 4928.86459673,
+      "ge1k_ex": 13301.758765120157,
+      "ge1y": -13773.068447887897,
+      "ge5y": -5880.974012205377,
+      "ge10y": 81.8511201357469,
+      "lth": -22104.75226512924,
+      "cdd_x": 3.8822791093156854
+     },
+     {
+      "date": "03/12/2026",
+      "price": 52984.7371098889,
+      "ge1k": 23814.457258280367,
+      "exch": 20266.70217014999,
+      "ge1k_ex": 3547.755088130376,
+      "ge1y": -56050.68013057299,
+      "ge5y": -9917.06486074254,
+      "ge10y": -1936.3908669943921,
+      "lth": -85937.41013333015,
+      "cdd_x": 11.864807038956865
+     },
+     {
+      "date": "04/12/2026",
+      "price": 45168.2680973817,
+      "ge1k": 28358.80655439943,
+      "exch": 27521.53699057,
+      "ge1k_ex": 837.2695638294317,
+      "ge1y": -41978.79117843136,
+      "ge5y": -13947.010831735097,
+      "ge10y": -7975.622677782085,
+      "lth": -53631.38682508096,
+      "cdd_x": 10.61277903899864
+     }
+    ],
+    "age_resolution_btc": 2012.115734250791,
+    "news": [
+     {
+      "date": "2026-12-02",
+      "item": "Glassnode: accumulation addresses +~85,000 BTC in 30D, the largest since 12/2022; 1K-10K BTC wallets ~84,000 BTC of it (mid-to-late Nov); a weekly close below $54,000 could start a deeper downtrend",
+      "tier": "S",
+      "url": "https://beincrypto.com/bitcoin-accumulation-addresses-biggest-inflow-2022/"
+     },
+     {
+      "date": "2026-12-03",
+      "item": "Santiment: wallets holding 10-10,000 BTC cut balances 1.04% in 30D to 13.58M BTC; 75,009 transactions >= $100k in the last week of Nov (10-month high)",
+      "tier": "S",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-whale-transactions-hit-10-113217871.html"
+     },
+     {
+      "date": "2026-12-03/04",
+      "item": "Arkham: 3,400 BTC (~$183M) moved from 68 addresses linked to a 2009 miner after > 16 years dormant; not Satoshi-tagged",
+      "tier": "S",
+      "url": "https://cryptobriefing.com/arkham-3400-bitcoin-moves-after-16-years"
+     },
+     {
+      "date": "2026-12-03",
+      "item": "Whale Alert: four ~17-year-dormant wallets moved 50 BTC each (200 BTC) from P2PK-format to P2WSH addresses; no exchange deposit established",
+      "tier": "S",
+      "url": "https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years"
+     },
+     {
+      "date": "2026-12-03",
+      "item": "Glassnode: ~$4bn realized losses on 03/12, the largest single day on record",
+      "tier": "S",
+      "url": "https://cryptonews.net/news/bitcoin/33853985/"
+     },
+     {
+      "date": "2026-12-01",
+      "item": "K33: little evidence of widespread long-term-holder selling; LTHs hold 80% of supply vs a record 84% in July",
+      "tier": "S",
+      "url": "https://www.fxstreet.com/cryptocurrencies/news/bitcoins-long-term-holders-show-little-panic-despite-50-price-decline-202612012111"
+     },
+     {
+      "date": "2026-12-04",
+      "item": "LTHs hold 46% of their supply at a loss, the highest share since 03/2019",
+      "tier": "S",
+      "url": "https://cryptobriefing.com/bitcoin-long-term-holders-46-percent-loss/"
+     },
+     {
+      "date": "2026-12-04",
+      "item": "Trump Media-linked wallet moved > 1,000 BTC (Arkham); a transfer is not proof of a sale",
+      "tier": "L",
+      "url": "https://thedefiant.io/converge/tradfi-and-fintech/trump-media-linked-wallet-moves-more-than-1-000-bitcoin"
+     },
+     {
+      "date": "2026-06-02",
+      "item": "Mt. Gox last moved coins on 02/06/2026 (10,422.65 BTC to a new wallet); no December move found",
+      "tier": "S",
+      "url": "https://www.coindesk.com/markets/2026/06/02/mt-gox-moves-10-422-bitcoin-worth-usd739-million-to-a-new-wallet-as-deadline-nears"
+     }
+    ],
+    "sub": {
+     "name": ">=1K whales ex-exch ex-ETF 30D (approx.)",
+     "value": 121870.57472331962,
+     "pct": 97.80915287244402,
+     "score": 2.0,
+     "unit": " BTC",
+     "note": "address-based; exchange (CM) and ETF (BGeo) stripped in code",
+     "tier": "S",
+     "asof": "02/12/2026"
+    },
+    "asof": "04/12/2026",
+    "asof_ts": "04/12/2026",
+    "resid_asof": "02/12/2026"
+   }
   },
   "M5": {
    "etf": {
@@ -641,12 +1073,12 @@
     "usdc": 68519915752.2
    },
    "premia": {
-    "coinbase_bps": -0.1805782520813981,
-    "usdt_usd": 0.99825,
-    "kimchi_vs_usdt_pct": 0.07677923468591974,
-    "kimchi_vs_fx_pct": 4.52128883038867,
+    "coinbase_bps": 2.960980022670423,
+    "usdt_usd": 0.99841,
+    "kimchi_vs_usdt_pct": 0.11926448522134869,
+    "kimchi_vs_fx_pct": 4.288695209915949,
     "usdkrw_yahoo": 1322.7,
-    "asof_myt": "05/12/2026 15:44 MYT"
+    "asof_myt": "05/12/2026 17:12 MYT"
    },
    "sbr": "March-2025 EO: forfeited coins only, no-sale clause; zero confirmed open-market purchases; implementation stalled (custody/agency friction)",
    "other_treasuries": [
@@ -725,7 +1157,7 @@
     },
     {
      "name": "Coinbase premium",
-     "value": -0.1805782520813981,
+     "value": 2.960980022670423,
      "pct": null,
      "score": 0.0,
      "unit": " bp",
@@ -735,7 +1167,7 @@
     },
     {
      "name": "Korea premium (vs USDT)",
-     "value": 0.07677923468591974,
+     "value": 0.11926448522134869,
      "pct": null,
      "score": 0.0,
      "unit": "%",
@@ -751,42 +1183,42 @@
     {
      "venue": "OKX BTC-USDT-SWAP",
      "margin": "stable",
-     "rate": -2.47637188495e-05,
-     "r24": 3.2941024166233334e-05,
+     "rate": -2.91387877945e-05,
+     "r24": 1.240761777506667e-05,
      "per_h": 8,
-     "oi": 1515876386.6768036,
-     "ann_pct": -2.7116272140202504,
-     "ann24_pct": 3.60704214620255
+     "oi": 1516159928.0854046,
+     "ann_pct": -3.19069726349775,
+     "ann24_pct": 1.3586341463698004
     },
     {
      "venue": "OKX BTC-USD-SWAP",
      "margin": "coin",
-     "rate": 6.17259667324e-05,
-     "r24": 8.182125793940001e-05,
+     "rate": 4.615590121e-07,
+     "r24": 6.621728838300001e-05,
      "per_h": 8,
-     "oi": 639988099.9999999,
-     "ann_pct": 6.7589933571978,
-     "ann24_pct": 8.959427744364302
+     "oi": 637708070.0,
+     "ann_pct": 0.05054071182495,
+     "ann24_pct": 7.2507930779385
     },
     {
      "venue": "Deribit BTC-PERPETUAL",
      "margin": "coin",
-     "rate": -0.00013304312770434588,
-     "r24": -5.9090409722674007e-05,
+     "rate": -0.0001010023018110753,
+     "r24": -5.971971290592998e-05,
      "per_h": 1,
-     "oi": 996653370.0,
-     "ann_pct": -116.54577986900698,
-     "ann24_pct": -51.763198917062425
+     "oi": 1012671900.0,
+     "ann_pct": -88.47801638650196,
+     "ann24_pct": -52.31446850559466
     },
     {
      "venue": "Kraken PF_XBTUSD",
      "margin": "stable",
-     "rate": 9.226270833333e-06,
-     "r24": 9.499773437499959e-06,
+     "rate": 1.0235216666667e-05,
+     "r24": 1.0891643229166626e-05,
      "per_h": 1,
-     "oi": 100181881.27953874,
-     "ann_pct": 8.08221324999971,
-     "ann24_pct": 8.321801531249964
+     "oi": 102636648.38539551,
+     "ann_pct": 8.966049800000292,
+     "ann24_pct": 9.541079468749963
     },
     {
      "venue": "Hyperliquid BTC",
@@ -794,36 +1226,36 @@
      "rate": 1.25e-05,
      "r24": 1.25e-05,
      "per_h": 1,
-     "oi": 2308760754.4762845,
+     "oi": 2360317647.1755404,
      "note": "current only",
      "ann_pct": 10.950000000000001,
      "ann24_pct": 10.950000000000001
     }
    ],
-   "funding_ow_ann_pct": -2.5665174666190778,
-   "funding_ow_now_pct": -16.155817189530744,
+   "funding_ow_ann_pct": -3.458366415306846,
+   "funding_ow_now_pct": -12.015085585337637,
    "funding_hist": {
-    "okx_7d": 4.486282817681507,
-    "okx_30d": 3.6966803202995804,
+    "okx_7d": 4.1643245127099995,
+    "okx_30d": 3.5438449501178915,
     "okx_min_hist": -7.029858785251199,
     "okx_hist_from": "02/09/2026",
-    "okx_pct_now": 6.227758007117438,
-    "kraken_7d": 6.981154560374158,
-    "deribit_7d": -12.385185525040082
+    "okx_pct_now": 3.368794326241135,
+    "kraken_7d": 7.183404362755114,
+    "deribit_7d": -13.393684994989712
    },
    "cg_lead": {
-    "oi_usd": 30547841371.8,
-    "funding_ow_ann_pct_assumed_8h": -3.9829889436120607,
+    "oi_usd": 30373131604.89,
+    "funding_ow_ann_pct_assumed_8h": -0.33372340617919677,
     "tickers": 33
    },
-   "oi_perp_5v": 5561460492.432627,
-   "oi_known_total": 10344907150.960627,
-   "oi_known_pct_mcap": 1.1317208463365334,
-   "okx_fut_oi": 127841420.0,
-   "deribit_fut_oi": 837314960.0,
+   "oi_perp_5v": 5629494193.64634,
+   "oi_known_total": 10399479742.17434,
+   "oi_known_pct_mcap": 1.137691024532809,
+   "okx_fut_oi": 129034640.0,
+   "deribit_fut_oi": 822660630.0,
    "cme_oi_usd": 3818290278.528,
-   "coin_margined": 2601797850.0,
-   "stable_margined": 3924819022.4326267,
+   "coin_margined": 2602075240.0,
+   "stable_margined": 3979114223.6463404,
    "okx_oi_mcap_pct": 0.31422643296316205,
    "okx_oi_mcap_pctile_180d": 99.72222222222223,
    "cme_basis": [
@@ -864,159 +1296,206 @@
    "tenors": {
     "7D": {
      "exp": "11/12/2026",
-     "days": 6.010820578703703,
-     "F": 44638.37,
-     "atm_iv": 115.19142659999999,
-     "c25": 105.4646113219051,
-     "p25": 134.3153190752364,
-     "skew": 28.850707753331317,
-     "oi_c": 13529.6,
-     "oi_p": 13453.3,
-     "pc": 0.994360513245033,
+     "days": 5.9495481018518515,
+     "F": 44885.66,
+     "atm_iv": 113.193058,
+     "c25": 106.0457675356838,
+     "p25": 131.73037487597458,
+     "skew": 25.68460734029079,
+     "oi_c": 13585.1,
+     "oi_p": 13739.499999999996,
+     "pc": 1.0113653929672948,
      "max_pain": 57000.0
     },
     "30D": {
      "exp": "25/12/2026",
-     "days": 20.010820578703704,
-     "F": 44694.88,
-     "atm_iv": 97.17772160000001,
-     "c25": 84.96464988485343,
-     "p25": 111.59409579304116,
-     "skew": 26.629445908187733,
-     "oi_c": 114071.70000000001,
-     "oi_p": 86316.2,
-     "pc": 0.7566837348790277,
+     "days": 19.949548101851853,
+     "F": 44947.52,
+     "atm_iv": 95.04172480000001,
+     "c25": 84.65831351216463,
+     "p25": 109.13717788469783,
+     "skew": 24.478864372533206,
+     "oi_c": 114091.09999999998,
+     "oi_p": 85952.4,
+     "pc": 0.7533663887893097,
      "max_pain": 65000.0
     },
     "90D": {
      "exp": "26/02/2027",
-     "days": 83.0108205787037,
-     "F": 44771.23,
-     "atm_iv": 80.7433454,
-     "c25": 70.76843668737942,
-     "p25": 90.02939115357725,
-     "skew": 19.260954466197834,
-     "oi_c": 4625.799999999999,
-     "oi_p": 3937.7999999999993,
-     "pc": 0.8512689696917289,
+     "days": 82.94954810185186,
+     "F": 44996.66,
+     "atm_iv": 81.1830728,
+     "c25": 72.24683609385914,
+     "p25": 90.1977959307783,
+     "skew": 17.950959836919157,
+     "oi_c": 4750.8,
+     "oi_p": 4072.5,
+     "pc": 0.8572240464763828,
      "max_pain": 54000.0
     },
     "180D": {
      "exp": "25/06/2027",
-     "days": 202.0108205787037,
-     "F": 45311.97,
-     "atm_iv": 77.0446559,
-     "c25": 69.12615254388436,
-     "p25": 83.24355335408616,
-     "skew": 14.117400810201808,
-     "oi_c": 13832.800000000001,
-     "oi_p": 12196.2,
-     "pc": 0.881687004800185,
-     "max_pain": 66000.0
+     "days": 201.94954810185186,
+     "F": 45509.05,
+     "atm_iv": 77.69565599999999,
+     "c25": 70.65555152103128,
+     "p25": 83.20901104879529,
+     "skew": 12.553459527764,
+     "oi_c": 14328.3,
+     "oi_p": 12318.7,
+     "pc": 0.8597460968851853,
+     "max_pain": 65000.0
     }
    },
    "next_expiry": {
     "exp": "25/12/2026",
-    "days": 20.010820578703704,
-    "F": 44694.88,
-    "atm_iv": 97.17772160000001,
-    "c25": 84.96464988485343,
-    "p25": 111.59409579304116,
-    "skew": 26.629445908187733,
-    "oi_c": 114071.70000000001,
-    "oi_p": 86316.2,
-    "pc": 0.7566837348790277,
+    "days": 19.949548101851853,
+    "F": 44947.52,
+    "atm_iv": 95.04172480000001,
+    "c25": 84.65831351216463,
+    "p25": 109.13717788469783,
+    "skew": 24.478864372533206,
+    "oi_c": 114091.09999999998,
+    "oi_p": 85952.4,
+    "pc": 0.7533663887893097,
     "max_pain": 65000.0
    },
-   "pc_all": 0.8085982663706117,
+   "pc_all": 0.8057052390012927,
+   "oi_walls": {
+    "puts": [
+     {
+      "strike": 50000.0,
+      "oi_btc": 11285.699999999999,
+      "share_pct": 10.127289940191227
+     },
+     {
+      "strike": 40000.0,
+      "oi_btc": 9593.7,
+      "share_pct": 8.60896368849186
+     },
+     {
+      "strike": 45000.0,
+      "oi_btc": 8795.7,
+      "share_pct": 7.892873647796768
+     },
+     {
+      "strike": 60000.0,
+      "oi_btc": 7581.9,
+      "share_pct": 6.803663006950023
+     }
+    ],
+    "calls": [
+     {
+      "strike": 60000.0,
+      "oi_btc": 9921.5,
+      "share_pct": 6.943705698576756
+     },
+     {
+      "strike": 80000.0,
+      "oi_btc": 8343.7,
+      "share_pct": 5.839459480644548
+     },
+     {
+      "strike": 62000.0,
+      "oi_btc": 6590.0,
+      "share_pct": 4.612107096066202
+     },
+     {
+      "strike": 100000.0,
+      "oi_btc": 6407.6,
+      "share_pct": 4.48445181012956
+     }
+    ],
+    "window": "Deribit expiries <= 35 days"
+   },
    "term": [
     {
-     "inst": "BTC-6DEC26",
-     "days": 1.010798576388889,
-     "mark": 44712.19,
-     "basis_pct": -0.161796508401868,
-     "ann_pct": -58.42482067758775,
-     "oi_usd": 29124210
-    },
-    {
      "inst": "BTC-7DEC26",
-     "days": 2.010798576388889,
-     "mark": 44685.27,
-     "basis_pct": -0.22190638980098543,
-     "ann_pct": -40.280430485890236,
-     "oi_usd": 20173410
+     "days": 1.949525300925926,
+     "mark": 44932.47,
+     "basis_pct": -0.23639543914666383,
+     "ann_pct": -44.259151316246886,
+     "oi_usd": 20124410
     },
     {
      "inst": "BTC-8DEC26",
-     "days": 3.010798576388889,
-     "mark": 44668.64,
-     "basis_pct": -0.25903964862961093,
-     "ann_pct": -31.403453054375145,
-     "oi_usd": 1597120
+     "days": 2.949525300925926,
+     "mark": 44913.82,
+     "basis_pct": -0.27780405133869257,
+     "ann_pct": -34.37789759145019,
+     "oi_usd": 2346960
+    },
+    {
+     "inst": "BTC-9DEC26",
+     "days": 3.9495253009259255,
+     "mark": 44904.81,
+     "basis_pct": -0.2978089626443303,
+     "ann_pct": -27.522363596378764,
+     "oi_usd": 0
     },
     {
      "inst": "BTC-11DEC26",
-     "days": 6.010798576388889,
-     "mark": 44637.32,
-     "basis_pct": -0.32897432490820444,
-     "ann_pct": -19.976651532321437,
-     "oi_usd": 35165010
+     "days": 5.9495253009259255,
+     "mark": 44886.5,
+     "basis_pct": -0.3384626725229323,
+     "ann_pct": -20.764492833007015,
+     "oi_usd": 37472200
     },
     {
      "inst": "BTC-18DEC26",
-     "days": 13.010798576388888,
-     "mark": 44662.14,
-     "basis_pct": -0.2735535501561359,
-     "ann_pct": -7.67416736342266,
-     "oi_usd": 10485680
+     "days": 12.949525300925925,
+     "mark": 44913.5,
+     "basis_pct": -0.2785145476336792,
+     "ann_pct": -7.850311692817351,
+     "oi_usd": 10250810
     },
     {
      "inst": "BTC-25DEC26",
-     "days": 20.01079857638889,
-     "mark": 44693.93,
-     "basis_pct": -0.20256940715178695,
-     "ann_pct": -3.6948966993072854,
-     "oi_usd": 323391250
+     "days": 19.949525300925927,
+     "mark": 44948.36,
+     "basis_pct": -0.20111485749887414,
+     "ann_pct": -3.679632566679769,
+     "oi_usd": 312518020
     },
     {
      "inst": "BTC-29JAN27",
-     "days": 55.01079857638889,
-     "mark": 44708.48,
-     "basis_pct": -0.17008059681162813,
-     "ann_pct": -1.1284951217357766,
-     "oi_usd": 43688920
+     "days": 54.94952530092592,
+     "mark": 44932.42,
+     "basis_pct": -0.23650645419276417,
+     "ann_pct": -1.5709845591496734,
+     "oi_usd": 43781780
     },
     {
      "inst": "BTC-26FEB27",
-     "days": 83.0107985763889,
-     "mark": 44769.9,
-     "basis_pct": -0.03293539192558148,
-     "ann_pct": -0.1448175208406746,
-     "oi_usd": 7521450
+     "days": 82.94952530092593,
+     "mark": 44997.57,
+     "basis_pct": -0.09185384913589223,
+     "ann_pct": -0.4041813960112732,
+     "oi_usd": 8676570
     },
     {
      "inst": "BTC-26MAR27",
-     "days": 111.01079857638888,
-     "mark": 44880.61,
-     "basis_pct": 0.2142698446900848,
-     "ann_pct": 0.704512482702879,
-     "oi_usd": 166429160
+     "days": 110.94952530092593,
+     "mark": 45117.74,
+     "basis_pct": 0.17495971263976617,
+     "ann_pct": 0.5755797056391886,
+     "oi_usd": 168660270
     },
     {
      "inst": "BTC-25JUN27",
-     "days": 202.0107985763889,
-     "mark": 45311.16,
-     "basis_pct": 1.1756483527280093,
-     "ann_pct": 2.124201536599827,
-     "oi_usd": 90854330
+     "days": 201.94952530092596,
+     "mark": 45518.0,
+     "basis_pct": 1.0636573596092491,
+     "ann_pct": 1.9224354980724274,
+     "oi_usd": 90994920
     },
     {
      "inst": "BTC-24SEP27",
-     "days": 293.0107985763889,
-     "mark": 45784.84,
-     "basis_pct": 2.233332179664216,
-     "ann_pct": 2.782034824443244,
-     "oi_usd": 96998370
+     "days": 292.9495253009259,
+     "mark": 45983.94,
+     "basis_pct": 2.09818437112419,
+     "ann_pct": 2.6142295150457744,
+     "oi_usd": 98372040
     }
    ],
    "structure": "BACKWARDATION",
@@ -1024,7 +1503,7 @@
     "close": 132.15,
     "date": "04/12/2026",
     "high_completed_bar": 139.31,
-    "forming": 97.28,
+    "forming": 96.57,
     "pct": 99.95833333333334,
     "chg30": 94.09,
     "hist_from": "23/08/2023"
@@ -1032,7 +1511,7 @@
    "subs": [
     {
      "name": "Funding OI-weighted 24h (5 venues)",
-     "value": -2.5665174666190778,
+     "value": -3.458366415306846,
      "pct": null,
      "score": 1.0,
      "unit": "% ann",
@@ -1062,7 +1541,7 @@
     },
     {
      "name": "25d skew ~30D (put - call)",
-     "value": 26.629445908187733,
+     "value": 24.478864372533206,
      "pct": null,
      "score": 2.0,
      "unit": " vol",
@@ -1082,7 +1561,7 @@
     },
     {
      "name": "Term structure (Deribit front)",
-     "value": -7.67416736342266,
+     "value": -7.850311692817351,
      "pct": null,
      "score": 1.0,
      "unit": "% ann",
@@ -1092,7 +1571,7 @@
     }
    ],
    "liq_clusters": "N/A (CoinGlass is lead-only and was not pulled)",
-   "okx_ls_ratio": 2.52,
+   "okx_ls_ratio": 2.5,
    "okx_taker_buy_sell": 0.9745106353243226,
    "score": 1.0
   },
@@ -1372,7 +1851,7 @@
      "impact": "H",
      "trigger": "Credible large-scale CRQC demo or agency timeline pulled forward",
      "warning": "Movement of P2PK / reused-address coins; BIP-360 progress",
-     "now": "6.04M BTC exposed (S, 2026-05); NSA PQC advisory 02/12"
+     "now": "6.04M BTC exposed (S, 05/2026); NSA PQC advisory 02/12; AI-break claims unverified (fact check below)"
     },
     {
      "tail": "Treasury-company forced selling",
@@ -1396,7 +1875,7 @@
      "impact": "H",
      "trigger": "USDT/USDC trades < 0.99 for > 24h or redemption halt",
      "warning": "Kraken USDT/USD, supply 30D change",
-     "now": "USDT/USD 0.9982; supply 30D -3.19%"
+     "now": "USDT/USD 0.9984; supply 30D -3.19%"
     },
     {
      "tail": "Exchange / custodian failure",
@@ -1419,10 +1898,232 @@
      "prob": "L",
      "impact": "M",
      "trigger": "Transfers from seized-coin wallets or Mt Gox estate to exchanges",
-     "warning": "Known-wallet movements (N/A this run)",
+     "warning": "Known-wallet movements (news tier this run)",
      "now": "Mt Gox 34,388 BTC left (L); US EO no-sale clause (S)"
     }
    ],
+   "quantum": {
+    "verdict": "NOT VALID as a present threat: no public evidence that ECDSA/Schnorr on secp256k1 or SHA-256 has been broken or weakened; the AI claims are rumours or unverified; the real items are policy (NSA PQC push) and a long-dated quantum risk to exposed public keys.",
+    "claims": [
+     {
+      "date": "2026-11-15/24",
+      "item": "X rumours that an AI lab 'cracked ECDSA' (first post 15/11), escalating to fast-factoring and 'P=NP' claims; no evidence or named witness (traced by Galaxy Research)",
+      "status": "UNSUPPORTED",
+      "tier": "L",
+      "url": "https://www.bitkub.com/en/blog/did-ai-break-bitcoin-security-the-viral-rumor-explained-BtYWpLvnrAoIEJNQKo3gDB"
+     },
+     {
+      "date": "2026-11-28",
+      "item": "Guardian (via explainer): no AI company announced an encryption breakthrough; neither Anthropic nor OpenAI reported breaking any digital-signature standard",
+      "status": "NO EVIDENCE",
+      "tier": "L",
+      "url": "https://www.bitkub.com/en/blog/did-ai-break-bitcoin-security-the-viral-rumor-explained-BtYWpLvnrAoIEJNQKo3gDB"
+     },
+     {
+      "date": "2026-11 (end)",
+      "item": "Anthropic published four papers on lattice cryptography (the maths behind post-quantum standards) describing an attack on paper only; the company said no real-world impact on systems currently in use",
+      "status": "THEORETICAL; lattice, not Bitcoin's curve",
+      "tier": "S",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/ai-encryption-rumor-faded-fast-005802555.html"
+     },
+     {
+      "date": "2026-12-02",
+      "item": "NSA advisory: national-security systems to accelerate post-quantum migration; joint NSA/CISA/ONCD statement: no immediate, widespread threat; NIST stands by ML-KEM/ML-DSA; Bitcoin not mentioned",
+      "status": "POLICY, not a break",
+      "tier": "S",
+      "url": "https://cyberscoop.com/nsa-post-quantum-cryptography-advisory/"
+     },
+     {
+      "date": "2026-12-04",
+      "item": "Martin Shkreli claimed 'OpenAI disclosed P=BQP to intelligence community' and a 'practical break' of P-256; no proof published, OpenAI did not comment; P-256 is a different curve from Bitcoin's secp256k1",
+      "status": "UNVERIFIED",
+      "tier": "S",
+      "url": "https://interestingengineering.com/ai-robotics/openai-p-bqp-unverified-claim-bitcoin-quantum-security"
+     },
+     {
+      "date": "2026-11",
+      "item": "Cloudflare CEO: its post-quantum encryption may turn out to be 'post-AI cryptography'",
+      "status": "COMMENTARY",
+      "tier": "L",
+      "url": "https://www.tikr.com/blog/cloudflares-ceo-says-its-post-quantum-encryption-may-really-be-post-ai-cryptography"
+     },
+     {
+      "date": "2026-11-19",
+      "item": "IOSCO final report: 'Practical quantum computers capable of compromising widely used cryptography do not yet exist'; cryptographically relevant quantum computer plausible 2030-2035; no binding deadlines",
+      "status": "REGULATOR VIEW",
+      "tier": "S",
+      "url": "https://www.tftc.io/iosco-quantum-risk-report-bitcoin-bip-360-post-quantum"
+     }
+    ],
+    "estimates": [
+     {
+      "source": "Webber et al. (2022)",
+      "date": "2022",
+      "physical": "13M (1-day attack) / 317M (1-hour)",
+      "logical": "N/A",
+      "runtime": "1 day / 1 hour",
+      "note": "older surface-code baseline",
+      "tier": "S",
+      "url": "https://coin360.com/news/bitcoin-moves-toward-post-quantum-defense-with-bip-360-as-coin-shares-says-only-10-230-btc-face-near-term-risk",
+      "phys_n": 13000000,
+      "gap_x": 123809.52380952382
+     },
+     {
+      "source": "Google Quantum AI",
+      "date": "03/2026",
+      "physical": "< 500,000",
+      "logical": "< 1,200 (secondhand)",
+      "runtime": "~9 min with precomputation (secondhand)",
+      "note": "superconducting; figures via press coverage, paper not read here",
+      "tier": "S/L",
+      "url": "https://www.tftc.io/iosco-quantum-risk-report-bitcoin-bip-360-post-quantum",
+      "phys_n": 500000,
+      "gap_x": 4761.9047619047615
+     },
+     {
+      "source": "IonQ (company claim)",
+      "date": "08/09/2026",
+      "physical": "19,397",
+      "logical": "1,457",
+      "runtime": "25.7 days per attempt",
+      "note": "trapped-ion, qLDPC; 39M logical Toffoli gates; circuits withheld",
+      "tier": "S",
+      "url": "https://thequantuminsider.com/2026/09/08/ionq-estimates-20000-qubit-machine-could-break-bitcoin-secp256k1-26-days/",
+      "phys_n": 19397,
+      "gap_x": 184.73333333333332
+     },
+     {
+      "source": "Alice & Bob et al.",
+      "date": "29/10/2026",
+      "physical": "~29,600 cat qubits",
+      "logical": "N/A",
+      "runtime": "~62 minutes",
+      "note": "assumes negligible bit-flip errors; theoretical",
+      "tier": "S",
+      "url": "https://incrypted.com/en/scientists-estimated-potential-break-of-bitcoins-cryptography-by-quantum-computer-in-62-minutes/",
+      "phys_n": 29600,
+      "qubit_type": "cat qubits (not like-for-like with surface-code qubits)",
+      "gap_x": 281.9047619047619
+     }
+    ],
+    "hardware": [
+     {
+      "item": "Google Willow: 105 physical qubits (largest named in sources)",
+      "tier": "S",
+      "url": "https://coin360.com/news/bitcoin-moves-toward-post-quantum-defense-with-bip-360-as-coin-shares-says-only-10-230-btc-face-near-term-risk",
+      "qubits": 105
+     },
+     {
+      "item": "IonQ roadmap: 10,000-physical-qubit fault-tolerant system in 2027 (company claim)",
+      "tier": "S",
+      "url": "https://thequantuminsider.com/2026/09/08/ionq-estimates-20000-qubit-machine-could-break-bitcoin-secp256k1-26-days/"
+     }
+    ],
+    "hw_max_qubits": 105,
+    "exposed": [
+     {
+      "item": "Glassnode: 6.04M BTC in addresses with exposed public keys (P2PK, reused addresses, Taproot key-path)",
+      "asof": "2026-05",
+      "tier": "S",
+      "url": "https://cryptobriefing.com/bitcoin-quantum-security-6-million-coins-exposed/",
+      "btc": 6040000,
+      "pct_lo": 30.01815401164778,
+      "pct_hi": 30.01815401164778,
+      "usd_lo": 274391884800.00003,
+      "usd_hi": 274391884800.00003,
+      "large_pct": null
+     },
+     {
+      "item": "BIP-361 text: 6.5-6.9M BTC (>34% of supply) with exposed keys",
+      "asof": "2026-03-01",
+      "tier": "S",
+      "url": "https://www.tftc.io/iosco-quantum-risk-report-bitcoin-bip-360-post-quantum",
+      "btc_lo": 6500000,
+      "btc_hi": 6900000,
+      "pct_lo": 32.30430481385936,
+      "pct_hi": 34.292262033173785,
+      "usd_lo": 295289280000.0,
+      "usd_hi": 313460928000.0,
+      "large_pct": null
+     },
+     {
+      "item": "CoinShares: 1.63M BTC in P2PK-type exposed addresses, of which only 10,230 BTC sit in addresses >= 100 BTC (~7,000 in 100-1,000 BTC; ~3,230 in 1,000-10,000 BTC)",
+      "asof": "2026-02-14",
+      "tier": "S",
+      "url": "https://coin360.com/news/bitcoin-moves-toward-post-quantum-defense-with-bip-360-as-coin-shares-says-only-10-230-btc-face-near-term-risk",
+      "btc": 1630000,
+      "btc_large": 10230,
+      "pct_lo": 8.100925668706271,
+      "pct_hi": 8.100925668706271,
+      "usd_lo": 74049465600.0,
+      "usd_hi": 74049465600.0,
+      "large_pct": 0.05084200588396636
+     }
+    ],
+    "sha256": {
+     "item": "Grover's algorithm gives at most a square-root speed-up on SHA-256 preimage search; fault-tolerance overhead erases it at Bitcoin scale, so mining and hash-based addresses are not the weak point",
+     "tier": "S",
+     "urls": [
+      "https://arxiv.org/abs/2603.25519",
+      "https://arxiv.org/pdf/1711.04235"
+     ],
+     "url": "https://arxiv.org/abs/2603.25519"
+    },
+    "mitigation": [
+     {
+      "item": "BIP-360 (P2MR: Taproot without the key-path spend)",
+      "status": "Draft; merged into the BIPs repo 11-13/02/2026; not activated",
+      "tier": "S",
+      "url": "https://www.tftc.io/iosco-quantum-risk-report-bitcoin-bip-360-post-quantum"
+     },
+     {
+      "item": "BIP-361 (post-quantum migration, legacy-signature sunset)",
+      "status": "Draft; published 14/04/2026; deployment pending a post-quantum signature scheme",
+      "tier": "S",
+      "url": "https://www.tftc.io/iosco-quantum-risk-report-bitcoin-bip-360-post-quantum"
+     },
+     {
+      "item": "Post-quantum signature proposals",
+      "status": "Contributors pledged drafts by end-01/2027; no scheme adopted",
+      "tier": "L",
+      "url": "https://spendnode.io/blog/bitcoin-s-post-quantum-push-targets-january-proposals"
+     },
+     {
+      "item": "Owner-side hygiene: four ~17-year-dormant wallets moved 50 BTC each from P2PK-format to new P2WSH addresses on 03/12/2026",
+      "status": "No exchange deposit established",
+      "tier": "S",
+      "url": "https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years"
+     }
+    ],
+    "threat": [
+     {
+      "what": "P2PK outputs (early-era coins; public key sits on-chain)",
+      "window": "At rest: any time once a large enough machine exists",
+      "exposure": "1.92M P2PK + 4.12M reused-address (Glassnode, S, 05/2026)"
+     },
+     {
+      "what": "Reused addresses / Taproot key-path (public key already revealed)",
+      "window": "At rest",
+      "exposure": "inside the exposed-supply estimates below"
+     },
+     {
+      "what": "Never-reused hashed addresses (P2PKH, P2WPKH, P2SH)",
+      "window": "Only while a spend waits in the mempool (minutes)",
+      "exposure": "needs a break inside one block interval; published estimates run from minutes (theory) to 25.7 days"
+     },
+     {
+      "what": "Mining / SHA-256 proof of work",
+      "window": "n/a",
+      "exposure": "Grover gives at most a square-root speed-up; not a practical attack (S)"
+     },
+     {
+      "what": "'Encryption'",
+      "window": "n/a",
+      "exposure": "Bitcoin does not encrypt coins: it uses signatures (ECDSA/Schnorr on secp256k1) and hashes (SHA-256)"
+     }
+    ],
+    "supply": 20121157.34250791
+   },
    "drivers": [
     {
      "date": "2026-12-02",
@@ -1556,6 +2257,858 @@
      "0.618": 57799.352,
      "0.786": 39178.903999999995
     }
+   },
+   "full_ladder": [
+    {
+     "lo": 126296.0,
+     "hi": 126296.0,
+     "mid": 126296.0,
+     "members": [
+      "ATH intraday 06/10/2025",
+      "Swing H 06/10/2025"
+     ],
+     "strength": 2,
+     "kinds": 1,
+     "side": "resistance",
+     "dist_live_pct": 180.42826282400424,
+     "dist_close_pct": 178.0067058309736,
+     "dist_atr": 21.251327285840723,
+     "kinds_list": [
+      "SWING"
+     ]
+    },
+    {
+     "lo": 123231.07,
+     "hi": 124720.09,
+     "mid": 124161.38666666667,
+     "members": [
+      "ATH close 06/10/2025",
+      "Swing H 14/07/2025",
+      "Swing H 14/08/2025"
+     ],
+     "strength": 3,
+     "kinds": 1,
+     "side": "resistance",
+     "dist_live_pct": 175.68855682486236,
+     "dist_close_pct": 173.30792818937866,
+     "dist_atr": 20.69307193354773,
+     "kinds_list": [
+      "SWING"
+     ]
+    },
+    {
+     "lo": 118662.3522582689,
+     "hi": 118662.3522582689,
+     "mid": 118662.3522582689,
+     "members": [
+      "Valuation fair (median of lenses)"
+     ],
+     "strength": 1,
+     "kinds": 1,
+     "side": "resistance",
+     "dist_live_pct": 163.47847363650794,
+     "dist_close_pct": 161.20328163580737,
+     "dist_atr": 19.2549354134607,
+     "kinds_list": [
+      "VALUATION"
+     ]
+    },
+    {
+     "lo": 116410.06,
+     "hi": 117998.17,
+     "mid": 117204.11499999999,
+     "members": [
+      "Swing H 18/09/2025",
+      "Swing H 27/10/2025"
+     ],
+     "strength": 2,
+     "kinds": 1,
+     "side": "resistance",
+     "dist_live_pct": 160.2405964185312,
+     "dist_close_pct": 157.99336416818107,
+     "dist_atr": 18.873569504408472,
+     "kinds_list": [
+      "SWING"
+     ]
+    },
+    {
+     "lo": 111903.68,
+     "hi": 112000.0,
+     "mid": 111951.84,
+     "members": [
+      "Swing H 22/05/2025",
+      "Swing L 03/08/2025"
+     ],
+     "strength": 2,
+     "kinds": 1,
+     "side": "resistance",
+     "dist_live_pct": 148.5784190405941,
+     "dist_close_pct": 146.4318921431892,
+     "dist_atr": 17.499966807996003,
+     "kinds_list": [
+      "SWING"
+     ]
+    },
+    {
+     "lo": 109358.01,
+     "hi": 110651.12,
+     "mid": 110004.565,
+     "members": [
+      "Swing H 09/06/2025",
+      "Swing H 20/01/2025"
+     ],
+     "strength": 2,
+     "kinds": 1,
+     "side": "resistance",
+     "dist_live_pct": 144.25468000301086,
+     "dist_close_pct": 142.1454895010073,
+     "dist_atr": 16.99070516601104,
+     "kinds_list": [
+      "SWING"
+     ]
+    },
+    {
+     "lo": 107250.0,
+     "hi": 108623.7,
+     "mid": 108087.52666666667,
+     "members": [
+      "Swing H 17/12/2024",
+      "Swing L 01/09/2025",
+      "Swing L 25/09/2025"
+     ],
+     "strength": 3,
+     "kinds": 1,
+     "side": "resistance",
+     "dist_live_pct": 139.99807860958833,
+     "dist_close_pct": 137.925644755317,
+     "dist_atr": 16.489351176779188,
+     "kinds_list": [
+      "SWING"
+     ]
+    },
+    {
+     "lo": 102735.99,
+     "hi": 103516.75,
+     "mid": 103126.37,
+     "members": [
+      "Swing H 07/01/2025",
+      "Swing L 17/10/2025"
+     ],
+     "strength": 2,
+     "kinds": 1,
+     "side": "resistance",
+     "dist_live_pct": 128.98230181831178,
+     "dist_close_pct": 127.00499151205219,
+     "dist_atr": 15.19188328435961,
+     "kinds_list": [
+      "SWING"
+     ]
+    },
+    {
+     "lo": 100138.704,
+     "hi": 100377.01,
+     "mid": 100257.85699999999,
+     "members": [
+      "Macro Fib 0.236",
+      "Swing L 05/06/2025"
+     ],
+     "strength": 2,
+     "kinds": 2,
+     "side": "resistance",
+     "dist_live_pct": 122.61304137080691,
+     "dist_close_pct": 120.69073096727382,
+     "dist_atr": 14.441694615355374,
+     "kinds_list": [
+      "FIB",
+      "SWING"
+     ]
+    },
+    {
+     "lo": 97963.62,
+     "hi": 98225.01,
+     "mid": 98094.315,
+     "members": [
+      "Swing H 14/01/2026",
+      "Swing L 22/06/2025"
+     ],
+     "strength": 2,
+     "kinds": 1,
+     "side": "resistance",
+     "dist_live_pct": 117.8091020171713,
+     "dist_close_pct": 115.92827463970248,
+     "dist_atr": 13.875873685377107,
+     "kinds_list": [
+      "SWING"
+     ]
+    },
+    {
+     "lo": 95128.88,
+     "hi": 95128.88,
+     "mid": 95128.88,
+     "members": [
+      "Swing H 02/03/2025"
+     ],
+     "strength": 1,
+     "kinds": 1,
+     "side": "resistance",
+     "dist_live_pct": 111.22463548167131,
+     "dist_close_pct": 109.4006663567333,
+     "dist_atr": 13.100337463066603,
+     "kinds_list": [
+      "SWING"
+     ]
+    },
+    {
+     "lo": 91271.19,
+     "hi": 91271.19,
+     "mid": 91271.19,
+     "members": [
+      "Swing L 30/12/2024"
+     ],
+     "strength": 1,
+     "kinds": 1,
+     "side": "resistance",
+     "dist_live_pct": 102.65900153274555,
+     "dist_close_pct": 100.90899845737712,
+     "dist_atr": 12.091454000962388,
+     "kinds_list": [
+      "SWING"
+     ]
+    },
+    {
+     "lo": 87249.05,
+     "hi": 89028.64,
+     "mid": 88037.3232399613,
+     "members": [
+      "2Y MA",
+      "Minor swing H 02/10/2026 (1.5xATR)",
+      "Minor swing H 21/09/2026 (1.5xATR)",
+      "Swing H 21/09/2026",
+      "Swing H 24/03/2025",
+      "Swing L 13/01/2025"
+     ],
+     "strength": 6,
+     "kinds": 2,
+     "side": "resistance",
+     "dist_live_pct": 95.47850779009379,
+     "dist_close_pct": 93.79050978746957,
+     "dist_atr": 11.245716087119757,
+     "kinds_list": [
+      "SWING",
+      "VALUATION"
+     ]
+    },
+    {
+     "lo": 84261.99,
+     "hi": 84856.07,
+     "mid": 84559.03,
+     "members": [
+      "Minor swing H 12/10/2026 (1.5xATR)",
+      "Minor swing H 21/10/2026 (1.5xATR)"
+     ],
+     "strength": 2,
+     "kinds": 1,
+     "side": "resistance",
+     "dist_live_pct": 87.7552882829453,
+     "dist_close_pct": 86.13398190411787,
+     "dist_atr": 10.336054469378091,
+     "kinds_list": [
+      "SWING"
+     ]
+    },
+    {
+     "lo": 82283.0,
+     "hi": 83956.648,
+     "mid": 82769.44959999999,
+     "members": [
+      "Macro Fib 0.382",
+      "Minor swing H 03/09/2026 (1.5xATR)",
+      "Minor swing L 28/09/2026 (1.5xATR)",
+      "Swing H 03/09/2026",
+      "Swing H 06/05/2026"
+     ],
+     "strength": 5,
+     "kinds": 2,
+     "side": "resistance",
+     "dist_live_pct": 83.78169511486486,
+     "dist_close_pct": 82.19470154825801,
+     "dist_atr": 9.86803395200478,
+     "kinds_list": [
+      "FIB",
+      "SWING"
+     ]
+    },
+    {
+     "lo": 79500.0,
+     "hi": 81265.3,
+     "mid": 80359.09948621695,
+     "members": [
+      "AVWAP Halving 20/04/2024",
+      "Call OI wall $80,000 (8,344 BTC, <=35D)",
+      "Minor swing H 14/09/2026 (1.5xATR)",
+      "Minor swing H 21/08/2026 (1.5xATR)",
+      "Minor swing H 25/08/2026 (1.5xATR)",
+      "Minor swing L 08/10/2026 (1.5xATR)",
+      "Minor swing L 15/10/2026 (1.5xATR)",
+      "Prior month high (11/2026)",
+      "Swing L 21/11/2025"
+     ],
+     "strength": 9,
+     "kinds": 4,
+     "side": "resistance",
+     "dist_live_pct": 78.42974180513357,
+     "dist_close_pct": 76.88896348028959,
+     "dist_atr": 9.237666460662364,
+     "kinds_list": [
+      "AVWAP",
+      "HL",
+      "OPTIONS",
+      "SWING"
+     ]
+    },
+    {
+     "lo": 76555.0,
+     "hi": 78167.81,
+     "mid": 77217.69619693179,
+     "members": [
+      "AVWAP Cycle ATH 06/10/2025",
+      "AVWAP ETF launch 11/01/2024",
+      "Swing L 11/03/2025",
+      "Swing L 28/02/2025"
+     ],
+     "strength": 4,
+     "kinds": 2,
+     "side": "resistance",
+     "dist_live_pct": 71.45455441009456,
+     "dist_close_pct": 69.97400829452955,
+     "dist_atr": 8.416110082011002,
+     "kinds_list": [
+      "AVWAP",
+      "SWING"
+     ]
+    },
+    {
+     "lo": 74420.69,
+     "hi": 76219.18,
+     "mid": 75352.95899999999,
+     "members": [
+      "ETF cost basis (S)",
+      "Listed-miner cash cost (CoinShares, S)",
+      "Minor swing L 02/09/2026 (1.5xATR)",
+      "Minor swing L 11/09/2026 (1.5xATR)",
+      "Minor swing L 15/09/2026 (1.5xATR)",
+      "Minor swing L 23/08/2026 (1.5xATR)",
+      "Strategy avg cost",
+      "Swing H 17/03/2026",
+      "Swing L 07/04/2025",
+      "Swing L 15/09/2026"
+     ],
+     "strength": 10,
+     "kinds": 2,
+     "side": "resistance",
+     "dist_live_pct": 67.31408271852169,
+     "dist_close_pct": 65.869290446304,
+     "dist_atr": 7.928434162184612,
+     "kinds_list": [
+      "ONCHAIN",
+      "SWING"
+     ]
+    },
+    {
+     "lo": 71980.0,
+     "hi": 73841.19720000001,
+     "mid": 73252.18966119777,
+     "members": [
+      "20W SMA",
+      "21W EMA",
+      "50W SMA",
+      "EMA200",
+      "Power-law -1 sigma",
+      "Swing H 08/04/2024",
+      "Swing H 14/03/2024",
+      "Swing H 21/05/2024",
+      "Swing H 29/10/2024"
+     ],
+     "strength": 9,
+     "kinds": 4,
+     "side": "resistance",
+     "dist_live_pct": 62.64952409216584,
+     "dist_close_pct": 61.2450112641358,
+     "dist_atr": 7.379029870078932,
+     "kinds_list": [
+      "MA",
+      "SWING",
+      "VALUATION",
+      "WEEKLY"
+     ]
+    },
+    {
+     "lo": 70000.0,
+     "hi": 71873.78,
+     "mid": 70944.0164625,
+     "members": [
+      "Macro Fib 0.500",
+      "SMA200",
+      "STH cost basis (28/11/2026)",
+      "Swing H 29/07/2024"
+     ],
+     "strength": 4,
+     "kinds": 4,
+     "side": "resistance",
+     "dist_live_pct": 57.52444490986599,
+     "dist_close_pct": 56.16418821782152,
+     "dist_atr": 6.775384225188242,
+     "kinds_list": [
+      "FIB",
+      "MA",
+      "ONCHAIN",
+      "SWING"
+     ]
+    },
+    {
+     "lo": 66550.0,
+     "hi": 68338.5196632315,
+     "mid": 67390.22381608974,
+     "members": [
+      "200W SMA",
+      "2021 cycle peak close 08/11/2021",
+      "BB upper",
+      "EMA50",
+      "Swing H 15/06/2026",
+      "Swing H 21/07/2026",
+      "Swing H 27/09/2024",
+      "Swing L 04/11/2024"
+     ],
+     "strength": 8,
+     "kinds": 4,
+     "side": "resistance",
+     "dist_live_pct": 49.63358614735927,
+     "dist_close_pct": 48.34146867931788,
+     "dist_atr": 5.845977603943175,
+     "kinds_list": [
+      "BB",
+      "MA",
+      "SWING",
+      "WEEKLY"
+     ]
+    },
+    {
+     "lo": 64533.96,
+     "hi": 65426.0,
+     "mid": 64859.51714285715,
+     "members": [
+      "Max pain 25/12/2026",
+      "Minor swing H 09/08/2026 (1.5xATR)",
+      "Minor swing H 23/11/2026 (1.5xATR)",
+      "Prior week high (w/e 29/11/2026)",
+      "Swing H 23/11/2026",
+      "Swing H 25/08/2024",
+      "Swing L 29/03/2026"
+     ],
+     "strength": 7,
+     "kinds": 3,
+     "side": "resistance",
+     "dist_live_pct": 44.014392537967574,
+     "dist_close_pct": 42.7707979878482,
+     "dist_atr": 5.184133829544212,
+     "kinds_list": [
+      "HL",
+      "OPTIONS",
+      "SWING"
+     ]
+    },
+    {
+     "lo": 62000.0,
+     "hi": 62862.0,
+     "mid": 62387.73999999999,
+     "members": [
+      "Call OI wall $62,000 (6,590 BTC, <=35D)",
+      "Listed-miner cost (CryptoQuant, S)",
+      "Minor swing H 27/11/2026 (1.5xATR)",
+      "Minor swing L 14/08/2026 (1.5xATR)",
+      "Swing L 14/08/2026"
+     ],
+     "strength": 5,
+     "kinds": 3,
+     "side": "resistance",
+     "dist_live_pct": 38.526046349176866,
+     "dist_close_pct": 37.329844821999615,
+     "dist_atr": 4.537701617148765,
+     "kinds_list": [
+      "ONCHAIN",
+      "OPTIONS",
+      "SWING"
+     ]
+    },
+    {
+     "lo": 59854.590000000004,
+     "hi": 60771.14,
+     "mid": 60229.07061752392,
+     "members": [
+      "BB mid (20D SMA)",
+      "Call OI wall $60,000 (9,922 BTC, <=35D)",
+      "EMA20",
+      "EMA21",
+      "Swing L 06/02/2026",
+      "Swing L 20/03/2024"
+     ],
+     "strength": 6,
+     "kinds": 4,
+     "side": "resistance",
+     "dist_live_pct": 33.732926179582165,
+     "dist_close_pct": 32.578114252540914,
+     "dist_atr": 3.97315499983871,
+     "kinds_list": [
+      "BB",
+      "MA",
+      "OPTIONS",
+      "SWING"
+     ]
+    },
+    {
+     "lo": 57717.55,
+     "hi": 59626.4478,
+     "mid": 58577.94337132082,
+     "members": [
+      "AVWAP Cycle low 21/11/2022",
+      "Macro Fib 0.618",
+      "Swing L 01/07/2026",
+      "Swing L 05/06/2026",
+      "Swing L 10/10/2024",
+      "Tactical Fib 0.786",
+      "Valuation floor (median of lenses)"
+     ],
+     "strength": 7,
+     "kinds": 4,
+     "side": "resistance",
+     "dist_live_pct": 30.06675507872294,
+     "dist_close_pct": 28.94360130973441,
+     "dist_atr": 3.541343482447738,
+     "kinds_list": [
+      "AVWAP",
+      "FIB",
+      "SWING",
+      "VALUATION"
+     ]
+    },
+    {
+     "lo": 55773.8214,
+     "hi": 57208.17,
+     "mid": 56522.930959728794,
+     "members": [
+      "EMA9",
+      "Minor swing L 25/11/2026 (1.5xATR)",
+      "Prior week low (w/e 29/11/2026)",
+      "Swing L 01/05/2024",
+      "Tactical Fib 0.618"
+     ],
+     "strength": 5,
+     "kinds": 4,
+     "side": "resistance",
+     "dist_live_pct": 25.50379535977285,
+     "dist_close_pct": 24.42004370705131,
+     "dist_atr": 3.003905783598402,
+     "kinds_list": [
+      "FIB",
+      "HL",
+      "MA",
+      "SWING"
+     ]
+    },
+    {
+     "lo": 53499.9,
+     "hi": 55303.93088398939,
+     "mid": 54824.36617679788,
+     "members": [
+      "AVWAP Swing low 21/11/2026",
+      "Minor swing L 21/11/2026 (1.5xATR)",
+      "Prior month low (11/2026)",
+      "Swing L 05/07/2024",
+      "Swing L 21/11/2026"
+     ],
+     "strength": 5,
+     "kinds": 3,
+     "side": "resistance",
+     "dist_live_pct": 21.73229371782577,
+     "dist_close_pct": 20.681109774518802,
+     "dist_atr": 2.5596881510743694,
+     "kinds_list": [
+      "AVWAP",
+      "HL",
+      "SWING"
+     ]
+    },
+    {
+     "lo": 51381.63587860545,
+     "hi": 53067.81,
+     "mid": 52259.59103405952,
+     "members": [
+      "BB lower",
+      "Realized price",
+      "Swing L 06/09/2024",
+      "Tactical Fib 0.500"
+     ],
+     "strength": 4,
+     "kinds": 4,
+     "side": "resistance",
+     "dist_live_pct": 16.037454310304522,
+     "dist_close_pct": 15.035446502286455,
+     "dist_atr": 1.8889346106072242,
+     "kinds_list": [
+      "BB",
+      "FIB",
+      "ONCHAIN",
+      "SWING"
+     ]
+    },
+    {
+     "lo": 49050.01,
+     "hi": 50361.7986,
+     "mid": 49615.08372,
+     "members": [
+      "Production cost (S)",
+      "Put OI wall $50,000 (11,286 BTC, <=35D)",
+      "Swing H 11/01/2024",
+      "Swing L 05/08/2024",
+      "Tactical Fib 0.382"
+     ],
+     "strength": 5,
+     "kinds": 4,
+     "side": "resistance",
+     "dist_live_pct": 10.16557719537543,
+     "dist_close_pct": 9.21427428046151,
+     "dist_atr": 1.1973290916131412,
+     "kinds_list": [
+      "FIB",
+      "ONCHAIN",
+      "OPTIONS",
+      "SWING"
+     ]
+    },
+    {
+     "lo": 47013.6828,
+     "hi": 48121.24,
+     "mid": 47567.4614,
+     "members": [
+      "LTH cost basis (28/11/2026)",
+      "Tactical Fib 0.236"
+     ],
+     "strength": 2,
+     "kinds": 2,
+     "side": "resistance",
+     "dist_live_pct": 5.6190264723338545,
+     "dist_close_pct": 4.7069839785582435,
+     "dist_atr": 0.6618240885456408,
+     "kinds_list": [
+      "FIB",
+      "ONCHAIN"
+     ]
+    },
+    {
+     "lo": 45000.0,
+     "hi": 45925.82,
+     "mid": 45308.60666666667,
+     "members": [
+      "Put OI wall $45,000 (8,796 BTC, <=35D)",
+      "Swing H 02/01/2024",
+      "Swing H 05/12/2023"
+     ],
+     "strength": 3,
+     "kinds": 2,
+     "side": "at price",
+     "dist_live_pct": 0.6034542543661869,
+     "dist_close_pct": -0.2652777190782829,
+     "dist_atr": 0.07107646917865557,
+     "kinds_list": [
+      "OPTIONS",
+      "SWING"
+     ]
+    },
+    {
+     "lo": 40625.68,
+     "hi": 41601.66,
+     "mid": 41113.67,
+     "members": [
+      "Current extreme L 04/12/2026",
+      "Swing L 03/01/2024"
+     ],
+     "strength": 2,
+     "kinds": 1,
+     "side": "support",
+     "dist_live_pct": -8.711003860618083,
+     "dist_close_pct": -9.499303530422786,
+     "dist_atr": -1.0260055222655975,
+     "kinds_list": [
+      "SWING"
+     ]
+    },
+    {
+     "lo": 38501.0,
+     "hi": 40150.0,
+     "mid": 39457.475999999995,
+     "members": [
+      "Macro Fib 0.786",
+      "Put OI wall $40,000 (9,594 BTC, <=35D)",
+      "Swing L 11/12/2023",
+      "Swing L 23/01/2024"
+     ],
+     "strength": 4,
+     "kinds": 3,
+     "side": "support",
+     "dist_live_pct": -12.388425206658649,
+     "dist_close_pct": -13.144969570178787,
+     "dist_atr": -1.4591421238681705,
+     "kinds_list": [
+      "FIB",
+      "OPTIONS",
+      "SWING"
+     ]
+    },
+    {
+     "lo": 31050.0,
+     "hi": 32700.004615955513,
+     "mid": 31870.738205318503,
+     "members": [
+      "4Y-cycle drawdown trend (hypothesis, weight 0)",
+      "Swing H 13/07/2023",
+      "Swing H 14/04/2023"
+     ],
+     "strength": 2,
+     "kinds": 2,
+     "side": "support",
+     "dist_live_pct": -29.234055315797093,
+     "dist_close_pct": -29.845134122522076,
+     "dist_atr": -3.443265859154094,
+     "kinds_list": [
+      "HYPOTHESIS",
+      "SWING"
+     ]
+    },
+    {
+     "lo": 28473.93,
+     "hi": 28613.37,
+     "mid": 28543.65,
+     "members": [
+      "Swing H 02/10/2023",
+      "Swing H 29/05/2023"
+     ],
+     "strength": 2,
+     "kinds": 1,
+     "side": "support",
+     "dist_live_pct": -36.621538416447166,
+     "dist_close_pct": -37.16882475381429,
+     "dist_atr": -4.3133835376891305,
+     "kinds_list": [
+      "SWING"
+     ]
+    },
+    {
+     "lo": 26521.32,
+     "hi": 28184.89,
+     "mid": 27353.105,
+     "members": [
+      "Swing H 29/08/2023",
+      "Swing L 11/10/2023"
+     ],
+     "strength": 2,
+     "kinds": 1,
+     "side": "support",
+     "dist_live_pct": -39.26503042065794,
+     "dist_close_pct": -39.78948964893003,
+     "dist_atr": -4.62474115361754,
+     "kinds_list": [
+      "SWING"
+     ]
+    },
+    {
+     "lo": 24262.18,
+     "hi": 25810.0,
+     "mid": 25040.97,
+     "members": [
+      "Swing H 02/02/2023",
+      "Swing H 21/02/2023",
+      "Swing L 11/09/2023",
+      "Swing L 12/05/2023",
+      "Swing L 15/06/2023",
+      "Swing L 17/08/2023"
+     ],
+     "strength": 6,
+     "kinds": 1,
+     "side": "support",
+     "dist_live_pct": -44.39890640615691,
+     "dist_close_pct": -44.87903353619881,
+     "dist_atr": -5.229422909707927,
+     "kinds_list": [
+      "SWING"
+     ]
+    },
+    {
+     "lo": 20720.0,
+     "hi": 21478.8,
+     "mid": 21188.416666666668,
+     "members": [
+      "CME gap 13/03/2023",
+      "Swing H 05/11/2022",
+      "Swing L 13/02/2023"
+     ],
+     "strength": 3,
+     "kinds": 2,
+     "side": "support",
+     "dist_live_pct": -52.95313487501969,
+     "dist_close_pct": -53.35939444420965,
+     "dist_atr": -6.236963003617615,
+     "kinds_list": [
+      "CME",
+      "SWING"
+     ]
+    },
+    {
+     "lo": 18385.36,
+     "hi": 19568.52,
+     "mid": 18976.940000000002,
+     "members": [
+      "Swing H 14/12/2022",
+      "Swing L 10/03/2023"
+     ],
+     "strength": 2,
+     "kinds": 1,
+     "side": "support",
+     "dist_live_pct": -57.863508599517324,
+     "dist_close_pct": -58.227366059479024,
+     "dist_atr": -6.815320060776005,
+     "kinds_list": [
+      "SWING"
+     ]
+    },
+    {
+     "lo": 15460.0,
+     "hi": 16273.4,
+     "mid": 15731.133333333333,
+     "members": [
+      "Cycle low intraday 21/11/2022",
+      "Swing L 19/12/2022",
+      "Swing L 21/11/2022"
+     ],
+     "strength": 3,
+     "kinds": 1,
+     "side": "support",
+     "dist_live_pct": -65.07051376987827,
+     "dist_close_pct": -65.37213722534504,
+     "dist_atr": -7.664180562057242,
+     "kinds_list": [
+      "SWING"
+     ]
+    }
+   ],
+   "full_meta": {
+    "live": 45036.83,
+    "range": [
+     13628.736,
+     136287.36000000002
+    ],
+    "width": 1911.8610547714152,
+    "n_levels": 156,
+    "n_zones": 40
    },
    "avwap": {
     "Cycle ATH 06/10/2025": 76698.99000542333,
@@ -2143,7 +3696,7 @@
   "M10": {
    "pillars": {
     "Cycle & Valuation": 1.8637631895425173,
-    "On-chain Behaviour": -0.0245495313831767,
+    "On-chain Behaviour": 0.17790542175514093,
     "Flows & Demand": -1.2857142857142858,
     "Derivatives & Positioning": 1.0,
     "Macro & Liquidity": -0.9757395741231948,
@@ -2157,7 +3710,7 @@
     "Macro & Liquidity": 15.0,
     "Technical": 15.0
    },
-   "composite": 0.008754574416816444,
+   "composite": 0.03912281738756409,
    "verdict": "NEUTRAL",
    "confidence": "L",
    "n_same_sign": 0,
@@ -2201,23 +3754,23 @@
      "winner": "Flows & Demand",
      "why": "larger weight x conviction (20 x 1.29)",
      "mag": 68.57142857142857,
-     "text": "Flows & Demand says -1.29 (ETF net flow 20D -95,421 BTC p1 (-2.0)), Derivatives & Positioning says +1.00 (25d skew ~30D (put - call) 26.63 vol (+2.0)), Flows & Demand wins because larger weight x conviction (20 x 1.29)."
+     "text": "Flows & Demand says -1.29 (ETF net flow 20D -95,421 BTC p1 (-2.0)), Derivatives & Positioning says +1.00 (25d skew ~30D (put - call) 24.48 vol (+2.0)), Flows & Demand wins because larger weight x conviction (20 x 1.29)."
     },
     {
-     "a": "Derivatives & Positioning",
-     "sa": 1.0,
-     "b": "Technical",
-     "sb": -1.0,
-     "winner": "Technical",
-     "why": "the chart sets timing (direction from fundamentals, entries wait for the chart)",
-     "mag": 50.0,
-     "text": "Derivatives & Positioning says +1.00 (25d skew ~30D (put - call) 26.63 vol (+2.0)), Technical says -1.00 (Phase STAGE 4 DECLINE (-2.0)), Technical wins because the chart sets timing (direction from fundamentals, entries wait for the chart)."
+     "a": "On-chain Behaviour",
+     "sa": 0.17790542175514093,
+     "b": "Flows & Demand",
+     "sb": -1.2857142857142858,
+     "winner": "Flows & Demand",
+     "why": "larger weight x conviction (20 x 1.29)",
+     "mag": 51.22668976142994,
+     "text": "On-chain Behaviour says +0.18 (LTH supply 30D change -2.76% p8 (-2.0)), Flows & Demand says -1.29 (ETF net flow 20D -95,421 BTC p1 (-2.0)), Flows & Demand wins because larger weight x conviction (20 x 1.29)."
     }
    ],
    "timing": "Direction NEUTRAL; TA AVOID. Act only on the listed triggers.",
    "scenarios": {
     "BULL": {
-     "prob": 0.45776757783377103,
+     "prob": 0.4592859899823084,
      "ret": 0.8261664438974297,
      "target": 82961.1345197896,
      "sample": "conditional",
@@ -2231,7 +3784,7 @@
      "early": "STH-SOPR > 1 on retests, LTH supply rising, hash-ribbon recovery cross, funding back to 0-10%"
     },
     "BASE": {
-     "prob": 0.3845125684473764,
+     "prob": 0.38451256844737636,
      "ret": 0.18512436262504872,
      "target": 53839.15688461686,
      "sample": "conditional",
@@ -2245,7 +3798,7 @@
      "early": "Supply in profit stabilises, exchange net outflows, DVOL mean-reverts below its median"
     },
     "BEAR": {
-     "prob": 0.1577198537188526,
+     "prob": 0.1562014415703152,
      "ret": -0.44060308424706296,
      "target": 25412.90961337007,
      "sample": "conditional",
@@ -2259,7 +3812,7 @@
      "early": "Strategy mNAV < 0.8x, USDT < 0.995, LTH supply falling, funding positive into the decline"
     }
    },
-   "exp_return": 0.3798830020700854,
+   "exp_return": 0.38180648031101694,
    "scen_method": {
     "mvrv_now": 0.8676374694120607,
     "cond_days": 567,
@@ -2289,13 +3842,13 @@
      "BASE": 0.28754365541327126,
      "BEAR": 0.2616414435389988
     },
-    "tilt_pp": 0.043772872084082225,
+    "tilt_pp": 0.19561408693782048,
     "cond_med_180d": 0.6043793148443644,
     "cond_med_540d": 2.1744130379610414
    },
    "kill": [
-    "UP \u2192 HOLD/BUY DIPS if one pillar alone reaches: Flows & Demand >= +0.17, On-chain Behaviour >= +1.92, Macro & Liquidity >= +0.97. Most reachable = Flows: ETF 20D net flow back above its median (+17,289 BTC) with stablecoin supply growing and Strategy buying",
-    "DOWN \u2192 REDUCE: Cycle & Valuation alone <= +0.63, or a weekly close below $34,677 (structure lost, TA bear target opens)",
+    "UP \u2192 HOLD/BUY DIPS if one pillar alone reaches: Flows & Demand >= +0.02, On-chain Behaviour >= +1.92, Macro & Liquidity >= +0.76. Most reachable = Flows: ETF 20D net flow back above its median (+17,289 BTC) with stablecoin supply growing and Strategy buying",
+    "DOWN \u2192 REDUCE: Cycle & Valuation alone <= +0.51, or a weekly close below $34,677 (structure lost, TA bear target opens)",
     "Either way: a Strategy 8-K showing BTC sales or basic mNAV < 0.8x \u2192 DOWN; buying resumed at mNAV > 1.0x \u2192 UP"
    ],
    "line": "$34,677 closing basis",
@@ -2329,13 +3882,13 @@
    "flip": {
     "Cycle & Valuation": {
      "now": 1.8637631895425173,
-     "up_to": 3.0287448918752515,
+     "up_to": 2.9072719199922608,
      "up_ok": false,
-     "dn_to": 0.6287448918752516,
+     "dn_to": 0.5072719199922611,
      "dn_ok": true
     },
     "On-chain Behaviour": {
-     "now": -0.0245495313831767,
+     "now": 0.17790542175514093,
      "up_to": 1.9170866391713803,
      "up_ok": true,
      "dn_to": -2.0829133608286194,
@@ -2343,36 +3896,36 @@
     },
     "Flows & Demand": {
      "now": -1.2857142857142858,
-     "up_to": 0.170512842201632,
+     "up_to": 0.018671627347893738,
      "up_ok": true,
-     "dn_to": -2.829487157798368,
+     "dn_to": -2.981328372652106,
      "dn_ok": false
     },
     "Derivatives & Positioning": {
      "now": 1.0,
-     "up_to": 3.9124542558318356,
+     "up_to": 3.608771826124359,
      "up_ok": false,
-     "dn_to": -2.0875457441681644,
+     "dn_to": -2.3912281738756405,
      "dn_ok": false
     },
     "Macro & Liquidity": {
      "now": -0.9757395741231948,
-     "up_to": 0.9658965964313623,
+     "up_to": 0.7634416432930445,
      "up_ok": true,
-     "dn_to": -3.0341034035686376,
+     "dn_to": -3.236558356706955,
      "dn_ok": false
     },
     "Technical": {
      "now": -1.0,
-     "up_to": 0.9416361705545571,
+     "up_to": 0.7391812174162393,
      "up_ok": true,
-     "dn_to": -3.058363829445443,
+     "dn_to": -3.2608187825837605,
      "dn_ok": false
     }
    },
    "contrib": {
     "Cycle & Valuation": 0.4659407973856293,
-    "On-chain Behaviour": -0.003682429707476505,
+    "On-chain Behaviour": 0.02668581326327114,
     "Flows & Demand": -0.2571428571428572,
     "Derivatives & Positioning": 0.1,
     "Macro & Liquidity": -0.14636093611847922,
@@ -2444,26 +3997,26 @@
     {
      "v": "Options overlay (Deribit 26/02/2027)",
      "purity": "Hedge / income on spot",
-     "cost": "90/75 put spread 4.29% of spot; 125% call 5.98%; collar net -1.69%",
+     "cost": "90/75 put spread 4.26% of spot; 125% call 6.34%; collar net -2.08%",
      "liq": "Deribit; IBIT chain via IBKR (not pulled)",
      "track": "Basis vs ETF NAV",
-     "risk": "ATM IV 80.7 \u00b7 25d skew +19.3 vol"
+     "risk": "ATM IV 81.2 \u00b7 25d skew +18.0 vol"
     }
    ],
    "overlay": {
     "expiry": "26/02/2027",
-    "put_spread_90_75_pct": 4.291598004137927,
+    "put_spread_90_75_pct": 4.259546620551837,
     "strikes_ps": [
      40000.0,
      34000.0
     ],
-    "call_110_pct": 11.003720333503232,
+    "call_110_pct": 11.345905892341786,
     "k110": 49000.0,
-    "call_125_pct": 5.982548708074359,
+    "call_125_pct": 6.34017579710494,
     "k125": 56000.0,
-    "collar_net_pct": -1.6909507039364318,
-    "atm_iv": 80.7433454,
-    "skew": 19.260954466197834
+    "collar_net_pct": -2.080629176553103,
+    "atm_iv": 81.1830728,
+    "skew": 17.950959836919157
    },
    "estate_threshold": 60000,
    "alts": [
@@ -2516,9 +4069,9 @@
     "04/12/2026",
     "45429.12",
     "958",
-    "+0.01",
+    "+0.04",
     "+1.86",
-    "-0.02",
+    "+0.18",
     "-1.29",
     "+1.00",
     "-0.98",
@@ -2531,7 +4084,7 @@
     "34677",
     "45000",
     "46%/38%/16%",
-    "(1) UP \u2192 HOLD/BUY DIPS if one pillar alone reaches: Flows & Demand >= +0.17, On-chain Behaviour >= +1.92, Macro & Liquidity >= +0.97. Most reachable = Flows: ETF 20D net flow back above its median (+17,289 BTC) with stablecoin supply growing and Strategy buying \u00b7 (2) DOWN \u2192 REDUCE: Cycle & Valuation alone <= +0.63, or a weekly close below $34,677 (structure lost, TA bear target opens) \u00b7 (3) Either way: a Strategy 8-K showing BTC sales or basic mNAV < 0.8x \u2192 DOWN; buying resumed at mNAV > 1.0x \u2192 UP"
+    "(1) UP \u2192 HOLD/BUY DIPS if one pillar alone reaches: Flows & Demand >= +0.02, On-chain Behaviour >= +1.92, Macro & Liquidity >= +0.76. Most reachable = Flows: ETF 20D net flow back above its median (+17,289 BTC) with stablecoin supply growing and Strategy buying \u00b7 (2) DOWN \u2192 REDUCE: Cycle & Valuation alone <= +0.51, or a weekly close below $34,677 (structure lost, TA bear target opens) \u00b7 (3) Either way: a Strategy 8-K showing BTC sales or basic mNAV < 0.8x \u2192 DOWN; buying resumed at mNAV > 1.0x \u2192 UP"
    ]
   }
  },
@@ -2689,20 +4242,20 @@
    "note": "free tier ~4y history; percentiles are vs 4y, not full history"
   },
   {
-   "metric": "Whale cohort balances (>= 1k BTC)",
-   "source": "-",
-   "tier": "-",
-   "asof": "N/A",
-   "status": "N/A",
-   "note": "Glassnode/CryptoQuant paywalled; weight dropped"
+   "metric": "Whale cohorts (>= 1k BTC) / coin-age bands / LTH-SOPR",
+   "source": "bitcoin-data.com (BGeometrics)",
+   "tier": "S",
+   "asof": "04/12/2026",
+   "status": "OK",
+   "note": "address-based, not entity-adjusted; residual strips exchange (CM, P) + ETF (BGeo, S) in code"
   },
   {
-   "metric": "Known-wallet movements (gov / Mt Gox) 30D",
-   "source": "-",
-   "tier": "-",
-   "asof": "N/A",
-   "status": "N/A",
-   "note": "lead-tier trackers only"
+   "metric": "Named-wallet moves (dormant / Mt Gox / gov / treasuries)",
+   "source": "news citing Arkham, Whale Alert, Glassnode, Santiment",
+   "tier": "S/L",
+   "asof": "04/12/2026",
+   "status": "PARTIAL",
+   "note": "no free wallet-level primary feed; each item tiered in research file"
   },
   {
    "metric": "US spot ETF daily net flow (BTC)",
@@ -2879,6 +4432,14 @@
    "asof": "05/12/2026",
    "status": "OK",
    "note": ""
+  },
+  {
+   "metric": "Quantum / AI-cryptanalysis claims",
+   "source": "web (papers, regulators, company releases via press) \u2014 research file",
+   "tier": "S/L",
+   "asof": "04/12/2026",
+   "status": "OK",
+   "note": "no primary-source demonstration of a break exists; company qubit claims are unverified"
   },
   {
    "metric": "Regulation / policy statuses",

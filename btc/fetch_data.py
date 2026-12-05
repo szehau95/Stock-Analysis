@@ -383,6 +383,43 @@ def bgeometrics():
             log(f"bgeo_{ep}", "bitcoin-data.com (BGeometrics)", "S", "FAIL", note=str(e)[:100])
 
 
+# whale / coin-age / miner-reserve cohorts (M3 whale block, M4 miner reserves). Free tier: 10 req/h, 15 req/day,
+# so this list is fetched as its own source ("bgeo_whales") and each endpoint at most once a day.
+BGEO_WHALES = ["address-cohorts", "coins-addr-10K-BTC", "coins-addr-10K-1K-BTC", "coins-addr-1K-100-BTC",
+               "lth-sopr", "miner-reserve", "exchange-inflow-mean-btc"]
+
+
+def bgeo_whales():
+    _bgeo_fetch(BGEO_WHALES)
+
+
+def _bgeo_fetch(eps):
+    today = NOW.strftime("%Y-%m-%d")
+    for ep in eps:
+        f = DATA / f"bgeo_{ep}.json"
+        meta = DATA / f"bgeo_{ep}.meta.json"
+        if f.exists() and meta.exists() and json.loads(meta.read_text()).get("fetched") == today:
+            log(f"bgeo_{ep}", "bitcoin-data.com (BGeometrics)", "S", "OK", _bg_last(json.loads(f.read_text())), "cached today")
+            continue
+        try:
+            r = get(f"https://bitcoin-data.com/v1/{ep}", timeout=90)
+            rem_h, rem_d = r.headers.get("X-RateLimit-Remaining-Hour"), r.headers.get("X-RateLimit-Remaining-Day")
+            if r.status_code != 200:
+                raise RuntimeError(f"HTTP {r.status_code} {r.text[:80]}")
+            d = r.json()
+            f.write_text(json.dumps(d, separators=(",", ":")))
+            meta.write_text(json.dumps({"fetched": today, "remaining_hour": rem_h, "remaining_day": rem_d}))
+            log(f"bgeo_{ep}", "bitcoin-data.com (BGeometrics)", "S", "OK", _bg_last(d),
+                f"{len(d) if isinstance(d, list) else 1} rows; quota left h/d {rem_h}/{rem_d}")
+            if rem_h == "0" or rem_d == "0":
+                break
+            time.sleep(1.0)
+        except Exception as e:
+            log(f"bgeo_{ep}", "bitcoin-data.com (BGeometrics)", "S", "FAIL", note=str(e)[:100])
+            if "429" in str(e):
+                break
+
+
 def _bg_last(d):
     if isinstance(d, list) and d:
         return d[-1].get("d") or d[-1].get("theDay")
@@ -396,7 +433,7 @@ SOURCES = [("coinmetrics", coinmetrics), ("mempool", mempool), ("fred", fred), (
            ("okx", okx), ("deribit", deribit), ("bitmex", bitmex), ("kraken_futures", kraken_futures),
            ("hyperliquid", hyperliquid), ("coingecko_derivs", coingecko_derivs), ("cftc", cftc),
            ("stablecoins", stablecoins), ("premia", premia), ("sec_strategy", sec_strategy),
-           ("fomc", fomc), ("fng", fng), ("bgeometrics", bgeometrics)]
+           ("fomc", fomc), ("fng", fng), ("bgeometrics", bgeometrics), ("bgeo_whales", bgeo_whales)]
 
 if __name__ == "__main__":
     only = set(sys.argv[1:])
