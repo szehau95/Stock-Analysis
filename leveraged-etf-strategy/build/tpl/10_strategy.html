@@ -12,11 +12,12 @@
 <div class="scroll"><table class="tbl" id="glossary">
 <thead><tr><th style="width:24%">Term</th><th>What it means</th></tr></thead>
 <tbody>
+<tr><td><b>ETF</b></td><td>An exchange-traded fund: a basket of shares that you buy and sell like a single stock. A leveraged ETF multiplies its index’s daily move; an inverse ETF moves the opposite way.</td></tr>
 <tr><td><b>QQQ</b></td><td>A fund that tracks the Nasdaq-100: the 100 largest non-financial companies on the Nasdaq, mostly big tech. Every v3 signal is read from QQQ’s price.</td></tr>
 <tr><td><b>TQQQ</b></td><td>A leveraged ETF that aims to move three times as much as QQQ each day. QQQ up 1%: TQQQ up about 3%. QQQ down 1%: TQQQ down about 3%.</td></tr>
 <tr><td><b>PSQ</b></td><td>An inverse fund that aims to move the opposite way to QQQ each day, so it rises when QQQ falls. v3 uses it as a hedge.</td></tr>
 <tr><td><b>VOO</b></td><td>A fund that tracks the S&amp;P 500, the 500 largest US companies. v3 parks banked profit here: the “VOO vault”.</td></tr>
-<tr><td><b>Cash (T-bills)</b></td><td>Short-term US government bills. When v3 is “in cash”, the money sits here and earns interest.</td></tr>
+<tr><td><b>Cash <span class="nw">(T-bills)</span></b></td><td>Short-term US government bills. When v3 is “in cash”, the money sits here and earns interest.</td></tr>
 <tr><td><b>200-day average</b></td><td>The average of QQQ’s closing prices over the last 200 trading days, about ten months. Above it, the long-term trend is up; below it, down. Drawn as the red line on every chart.</td></tr>
 <tr><td><b>Second close above or below</b></td><td>A close is the price at the end of the trading day. v3 acts on the second close on the new side of the 200-day average, not the first, so a one-day blip doesn’t trigger a trade.</td></tr>
 <tr><td><b>Volatility</b></td><td>How violently QQQ has been moving: the typical size of its daily moves over the last 20 trading days, stated as a yearly rate. In the calm 2004–06 market it stayed at 10–24%; on 9 Apr 2020, just after the Covid crash, it was 80%. v3’s limit for holding 3× is 35%.</td></tr>
@@ -31,7 +32,9 @@
 <tr><td><b>Fall, low, give-back</b></td><td>A fall (or drawdown) is how far a value is below its previous high. A give-back is profit lost between a peak and the next exit.</td></tr>
 <tr><td><b>100% v3</b></td><td>The v3 rules running all of the money. Shown so you can see v3’s trades at full size.</td></tr>
 <tr><td><b>20/30/50</b></td><td>Your plan: 20% in v3, 30% in gold and 50% in a four-fund index. Also called “the plan”.</td></tr>
-<tr><td><b>TQQQ 2-close</b></td><td>The plain rule v3 grew out of: buy TQQQ at the second close above the 200-day average, sell everything at the second close below, nothing else. The benchmark in every table.</td></tr>
+<tr><td><b>Sleeve</b></td><td>One part of the plan with its own job: the v3 sleeve (20%), the gold sleeve (30%) and the index sleeve (50%).</td></tr>
+<tr><td><b>TQQQ <span class="nw">2-close</span></b></td><td>The plain rule v3 grew out of: buy TQQQ at the second close above the 200-day average, sell everything at the second close below, nothing else. The benchmark in every table.</td></tr>
+<tr><td><b>Backtest</b></td><td>Replaying the rules on past prices to see what they would have done. Every result in this guide is worked out this way, with a 0.1% cost per trade and no taxes.</td></tr>
 </tbody></table></div>
 
 <h3>Why a 3× fund needs rules</h3>
@@ -80,7 +83,7 @@
 <tr><td>Return a year since Jan 2010</td><td class="r">17.0%</td><td class="r">32.7%</td><td class="r">24.9%</td></tr>
 <tr><td>Worst fall since 2010</td><td class="r">−25% <small>Covid</small></td><td class="r">−38% <small>2015–16</small></td><td class="r">−62% <small>Covid</small></td></tr>
 </tbody></table></div>
-<p>100% v3 makes far more in the backtest. The plan gives most of that up to cut the worst fall to −33% and keep every 5-year stretch positive, which is what makes the v3 rules possible to follow for decades. The reasons, the ramp-up and the kill switches are in the 20/30/50 go-live review.</p>
+<p>100% v3 makes far more in the backtest. The plan gives most of that up to cut the worst fall to −33% and keep every 5-year stretch positive, which is what makes the v3 rules possible to follow for decades. The reasons, the ramp-up and the kill switches are in a separate document, the 20/30/50 go-live review.</p>
 
 <h3 id="rules">The v3 rules, one switch at a time</h3>
 <p>v3 only ever moves between five places: cash, cash with a hedge, a short bounce trade, plain QQQ and 3× TQQQ, plus the VOO vault where banked profit waits. This map shows every route between them and the reading that opens it.</p>
@@ -144,9 +147,9 @@
 <h3 id="howto">How to use this guide</h3>
 <p>The original was written as a drill, a test of your discipline. Use it the same way:</p>
 <ol>
-<li>Read each action’s Market and Numbers lines first.</li>
+<li>Read each action’s “Market” and “Numbers” lines first.</li>
 <li>Cover the rest and decide what you would do, and how you would feel.</li>
-<li>Then read v3 did, Temptation and Discipline.</li>
+<li>Then read “v3 did”, “Temptation” and “Discipline”.</li>
 <li>Note every action where your gut disagreed with the rule. Those are the moments to rehearse.</li>
 </ol>
 <p>After the seven worked examples in part 2, the scorecard comes first: how the plan did year by year, every fall of 10% or more, and a one-line summary of each drill. Then come the drills, one per correction: the 2000–04 dot-com bear in full detail, then ten more since 2004, ending with your own re-entry on 13 Nov 2026 and a short checklist for the bad weeks.</p>

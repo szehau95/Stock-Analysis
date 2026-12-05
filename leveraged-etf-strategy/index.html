@@ -377,11 +377,12 @@ footer{margin:60px 0 0;padding:26px 0 40px;border-top:3px solid var(--ink);font-
 <div class="scroll"><table class="tbl" id="glossary">
 <thead><tr><th style="width:24%">Term</th><th>What it means</th></tr></thead>
 <tbody>
+<tr><td><b>ETF</b></td><td>An exchange-traded fund: a basket of shares that you buy and sell like a single stock. A leveraged ETF multiplies its index’s daily move; an inverse ETF moves the opposite way.</td></tr>
 <tr><td><b>QQQ</b></td><td>A fund that tracks the Nasdaq-100: the 100 largest non-financial companies on the Nasdaq, mostly big tech. Every v3 signal is read from QQQ’s price.</td></tr>
 <tr><td><b>TQQQ</b></td><td>A leveraged ETF that aims to move three times as much as QQQ each day. QQQ up 1%: TQQQ up about 3%. QQQ down 1%: TQQQ down about 3%.</td></tr>
 <tr><td><b>PSQ</b></td><td>An inverse fund that aims to move the opposite way to QQQ each day, so it rises when QQQ falls. v3 uses it as a hedge.</td></tr>
 <tr><td><b>VOO</b></td><td>A fund that tracks the S&amp;P 500, the 500 largest US companies. v3 parks banked profit here: the “VOO vault”.</td></tr>
-<tr><td><b>Cash (T-bills)</b></td><td>Short-term US government bills. When v3 is “in cash”, the money sits here and earns interest.</td></tr>
+<tr><td><b>Cash <span class="nw">(T-bills)</span></b></td><td>Short-term US government bills. When v3 is “in cash”, the money sits here and earns interest.</td></tr>
 <tr><td><b>200-day average</b></td><td>The average of QQQ’s closing prices over the last 200 trading days, about ten months. Above it, the long-term trend is up; below it, down. Drawn as the red line on every chart.</td></tr>
 <tr><td><b>Second close above or below</b></td><td>A close is the price at the end of the trading day. v3 acts on the second close on the new side of the 200-day average, not the first, so a one-day blip doesn’t trigger a trade.</td></tr>
 <tr><td><b>Volatility</b></td><td>How violently QQQ has been moving: the typical size of its daily moves over the last 20 trading days, stated as a yearly rate. In the calm 2004–06 market it stayed at 10–24%; on 9 Apr 2020, just after the Covid crash, it was 80%. v3’s limit for holding 3× is 35%.</td></tr>
@@ -396,7 +397,9 @@ footer{margin:60px 0 0;padding:26px 0 40px;border-top:3px solid var(--ink);font-
 <tr><td><b>Fall, low, give-back</b></td><td>A fall (or drawdown) is how far a value is below its previous high. A give-back is profit lost between a peak and the next exit.</td></tr>
 <tr><td><b>100% v3</b></td><td>The v3 rules running all of the money. Shown so you can see v3’s trades at full size.</td></tr>
 <tr><td><b>20/30/50</b></td><td>Your plan: 20% in v3, 30% in gold and 50% in a four-fund index. Also called “the plan”.</td></tr>
-<tr><td><b>TQQQ 2-close</b></td><td>The plain rule v3 grew out of: buy TQQQ at the second close above the 200-day average, sell everything at the second close below, nothing else. The benchmark in every table.</td></tr>
+<tr><td><b>Sleeve</b></td><td>One part of the plan with its own job: the v3 sleeve (20%), the gold sleeve (30%) and the index sleeve (50%).</td></tr>
+<tr><td><b>TQQQ <span class="nw">2-close</span></b></td><td>The plain rule v3 grew out of: buy TQQQ at the second close above the 200-day average, sell everything at the second close below, nothing else. The benchmark in every table.</td></tr>
+<tr><td><b>Backtest</b></td><td>Replaying the rules on past prices to see what they would have done. Every result in this guide is worked out this way, with a 0.1% cost per trade and no taxes.</td></tr>
 </tbody></table></div>
 
 <h3>Why a 3× fund needs rules</h3>
@@ -471,7 +474,7 @@ footer{margin:60px 0 0;padding:26px 0 40px;border-top:3px solid var(--ink);font-
 <tr><td>Return a year since Jan 2010</td><td class="r">17.0%</td><td class="r">32.7%</td><td class="r">24.9%</td></tr>
 <tr><td>Worst fall since 2010</td><td class="r">−25% <small>Covid</small></td><td class="r">−38% <small>2015–16</small></td><td class="r">−62% <small>Covid</small></td></tr>
 </tbody></table></div>
-<p>100% v3 makes far more in the backtest. The plan gives most of that up to cut the worst fall to −33% and keep every 5-year stretch positive, which is what makes the v3 rules possible to follow for decades. The reasons, the ramp-up and the kill switches are in the 20/30/50 go-live review.</p>
+<p>100% v3 makes far more in the backtest. The plan gives most of that up to cut the worst fall to −33% and keep every 5-year stretch positive, which is what makes the v3 rules possible to follow for decades. The reasons, the ramp-up and the kill switches are in a separate document, the 20/30/50 go-live review.</p>
 
 <h3 id="rules">The v3 rules, one switch at a time</h3>
 <p>v3 only ever moves between five places: cash, cash with a hedge, a short bounce trade, plain QQQ and 3× TQQQ, plus the VOO vault where banked profit waits. This map shows every route between them and the reading that opens it.</p>
@@ -603,9 +606,9 @@ footer{margin:60px 0 0;padding:26px 0 40px;border-top:3px solid var(--ink);font-
 <h3 id="howto">How to use this guide</h3>
 <p>The original was written as a drill, a test of your discipline. Use it the same way:</p>
 <ol>
-<li>Read each action’s Market and Numbers lines first.</li>
+<li>Read each action’s “Market” and “Numbers” lines first.</li>
 <li>Cover the rest and decide what you would do, and how you would feel.</li>
-<li>Then read v3 did, Temptation and Discipline.</li>
+<li>Then read “v3 did”, “Temptation” and “Discipline”.</li>
 <li>Note every action where your gut disagreed with the rule. Those are the moments to rehearse.</li>
 </ol>
 <p>After the seven worked examples in part 2, the scorecard comes first: how the plan did year by year, every fall of 10% or more, and a one-line summary of each drill. Then come the drills, one per correction: the 2000–04 dot-com bear in full detail, then ten more since 2004, ending with your own re-entry on 13 Nov 2026 and a short checklist for the bad weeks.</p>
@@ -736,9 +739,9 @@ footer{margin:60px 0 0;padding:26px 0 40px;border-top:3px solid var(--ink);font-
 </svg></div>
 <figcaption>Dec 2002 – Aug 2003. Top: QQQ as a % change from 10 Jan 2003, with its 200-day average in red; shading and the strip show what v3 held. Middle: how far QQQ was from its 200-day average; v3 enters on the second close above the red line. Bottom: the value of the money (the 2000–04 drill’s $100k).</figcaption></figure>
 <ol class="key">
-<li><span class="kn">1</span><div><b>10 Jan 2003 · Enter TQQQ (the false start)</b><span>QQQ was 35% above its Oct low and back above the 200-day: second close above (+2.4%), volatility 33%, inside the calm zone. v3 sold the PSQ and put everything into TQQQ. Plan $105.5k (100% v3 $147k).</span></div></li>
-<li><span class="kn">2</span><div><b>21 Jan 2003 · Exit to cash, plus a bounce buy the same day</b><span>Fears of war with Iraq hit stocks. Second close below (−4.4%), and an RSI of 2.3 gave a bounce signal too. The TQQQ trade lost 22% in 6 trading days, the worst trade in 26 years; in the plan it cost 6%.</span></div></li>
-<li><span class="kn">3</span><div><b>14 Mar 2003 · Enter TQQQ (the real one)</b><span>A 5.7% rally on 13 Mar started the war rally. Second close above (+3.8%), volatility 32%: everything into TQQQ. Plan $97.5k (100% v3 $119k).</span></div></li>
+<li><span class="kn">1</span><div><b>10 Jan 2003 · Enter TQQQ (the false start)</b><span>QQQ was 35% above its Oct low and made its second close above the 200-day, 2.4% above it. Volatility was 33%, inside the calm zone. v3 sold the PSQ and put everything into TQQQ. Plan $105.5k (100% v3 $147k).</span></div></li>
+<li><span class="kn">2</span><div><b>21 Jan 2003 · Exit to cash, plus a bounce buy the same day</b><span>Fears of war with Iraq hit stocks. Second close below the 200-day (QQQ 4.4% below it), and a 2-day RSI of 2.3 gave a bounce signal too. The TQQQ trade lost 22% in 6 trading days, the worst trade in 26 years; in the plan it cost 6%.</span></div></li>
+<li><span class="kn">3</span><div><b>14 Mar 2003 · Enter TQQQ (the real one)</b><span>A 5.7% rally on 13 Mar started the war rally. Second close above the 200-day (QQQ 3.8% above it), volatility 32%: everything into TQQQ. Plan $97.5k (100% v3 $119k).</span></div></li>
 <li><span class="kn">4</span><div><b>2 Apr 2003 · Switch to QQQ</b><span>Sharp swings during the invasion pushed volatility to 36%, over the 35% limit.</span></div></li>
 <li><span class="kn">5</span><div><b>10 Apr 2003 · Back to TQQQ</b><span>Baghdad fell on 9 Apr and volatility fell back to 30%, below 32%.</span></div></li>
 <li><span class="kn">6</span><div><b>7 Jul 2003 · Bank two-thirds into VOO</b><span>TQQQ was up 75% since the 10 Apr switch back. Plan $122.1k (100% v3 $217k).</span></div></li>
@@ -847,11 +850,11 @@ footer{margin:60px 0 0;padding:26px 0 40px;border-top:3px solid var(--ink);font-
 <ol class="key">
 <li><span class="kn">1</span><div><b>25 Aug 2000 · Back to TQQQ</b><span>QQQ was up 37% from the May low and heading for a 1 Sep high, still 13% below the March top. The market was calming: volatility fell to 29%, below the 32% re-entry level, and QQQ was 5.5% above the 200-day. v3 switched all its QQQ into TQQQ. Plan $105.5k (100% v3 $109k).</span></div></li>
 <li><span class="kn">2</span><div><b>1 Sep 2000 · The high</b><span>The plan’s first peak, $108.8k, came in the middle of this TQQQ trade; 100% v3 reached $124.3k.</span></div></li>
-<li><span class="kn">3</span><div><b>12 Sep 2000 · Exit to cash</b><span>QQQ slid 11% from the 1 Sep high. Second close below the 200-day (−3.0%); the 2-day RSI was 7.6. v3 sold all its TQQQ. Plan $99.8k (100% v3 $86k). The trade lost 21% in 12 days, while QQQ lost only 7%. In the plan it cost 5%.</span></div></li>
+<li><span class="kn">3</span><div><b>12 Sep 2000 · Exit to cash</b><span>QQQ slid 11% from the 1 Sep high. Second close below the 200-day (QQQ 3.0% below it); the 2-day RSI was 7.6. v3 sold all its TQQQ. Plan $99.8k (100% v3 $86k). The trade lost 21% in 12 days, while QQQ lost only 7%. In the plan it cost 5%.</span></div></li>
 <li><span class="kn">4</span><div><b>10 Oct 2000 · First bounce buy</b><span>Profit warnings; QQQ 36% below its top. 100% v3’s low, $83k, came on 12 Oct.</span></div></li>
 <li><span class="kn">5</span><div><b>7 Nov 2000 · Hedge on</b><span>40 trading days out of the market: half the cash into PSQ.</span></div></li>
 </ol>
-<div class="note"><p><b>Why sell anyway:</b> over the next four weeks TQQQ fell another 42%. Holding on would have turned a −14% portfolio into a −50% one. Intel’s profit warning on 21 Sep came after this exit. The temptation was <span class="gut">“It’s oversold, wait one more day”</span> or <span class="gut">“I’ll sell when I’m back to even.”</span> The 25 Aug switch was the only one in the whole period that cost real money, and nothing at the time told it apart from a healthy uptrend; the golden cross and a rising 200-day both said yes as well. The exit rule is what kept the mistake small.</p></div>
+<div class="note"><p><b>Why sell anyway:</b> over the next four weeks TQQQ fell another 42%. Holding on would have turned a −14% portfolio into a −50% one. Intel’s profit warning on 21 Sep came after this exit. The temptation was <span class="gut">“It’s oversold, wait one more day”</span> or <span class="gut">“I’ll sell when I’m back to even.”</span> The 25 Aug switch was the only one in the whole period that cost real money, and nothing at the time told it apart from a healthy uptrend; the golden cross (the 50-day average crossing above the 200-day) and a rising 200-day both said yes as well. The exit rule is what kept the mistake small.</p></div>
 </div>
 
 <div class="sw" id="sw-vol">
@@ -1358,7 +1361,7 @@ footer{margin:60px 0 0;padding:26px 0 40px;border-top:3px solid var(--ink);font-
 <ol class="key">
 <li><span class="kn">1</span><div><b>7 Mar 2025 · Exit to cash</b><span>Second close below the 200-day. 100% v3 at $8.23M.</span></div></li>
 <li><span class="kn">2</span><div><b>4 Apr 2025 · Bounce buy QQQ</b><span>Broad US tariffs announced on 2 Apr crashed markets for four days. The 2-day RSI closed at 3.2: all the cash into QQQ.</span></div></li>
-<li><span class="kn">3</span><div><b>9 Apr 2025 · Bounce sell (+10.3%)</b><span>The 90-day tariff pause set off a huge rally: +12% in one day for 100% v3, +9% for the plan. The RSI jumped to 84.9, above 70, and the bounce was sold that day for +10.3%.</span></div></li>
+<li><span class="kn">3</span><div><b>9 Apr 2025 · Bounce sell (+10.3%)</b><span>The 90-day tariff pause set off a huge rally: +12% in one day for 100% v3, +9% for the plan. The 2-day RSI jumped to 84.9, above 70, which is a sell signal: the bounce trade made +10.3%.</span></div></li>
 <li><span class="kn">4</span><div><b>5 May 2025 · Hedge on</b><span>40 trading days in cash: half the cash into PSQ.</span></div></li>
 <li><span class="kn">5</span><div><b>13 May 2025 · Enter TQQQ; hedge off</b><span>QQQ back above its 200-day, volatility 27%: TQQQ, five weeks after the crash, with tariff headlines still everywhere.</span></div></li>
 </ol>
@@ -2419,14 +2422,14 @@ footer{margin:60px 0 0;padding:26px 0 40px;border-top:3px solid var(--ink);font-
 </tbody></table></div>
 
 <h4>Why it switched here</h4>
-<ol class="key"><li><span class="kn">1</span><div><b>31 May 2000 · Enter QQQ (high vol)</b><span>Second close above the 200-day average (+0.4%). Volatility 73%, more than double the 35% limit, so v3 buys QQQ, not TQQQ.</span></div></li><li><span class="kn">2</span><div><b>31 Jul 2000 · Exit to cash</b><span>Second close below the 200-day average (−0.8%). v3 sells all its QQQ, +7% on the trade.</span></div></li><li><span class="kn">3</span><div><b>8 Aug 2000 · Enter QQQ (high vol)</b><span>Second close above (+3.4%). Volatility 42–43%, so QQQ again.</span></div></li><li><span class="kn">4</span><div><b>11 Aug – 12 Sep 2000 · 4 actions in quick succession</b><span class="sub"><b>11 Aug</b> Exit to cash: Second close below (−0.5%): out, three days after going in.</span><span class="sub"><b>15 Aug</b> Enter QQQ (high vol): Second close above (+1.3%), volatility still over 35%: QQQ again.</span><span class="sub"><b>25 Aug</b> Back to TQQQ: Volatility fell to 29%, below the 32% re-entry level, with QQQ 5.5% above its 200-day: all the QQQ is switched into TQQQ.</span><span class="sub"><b>12 Sep</b> Exit to cash: Second close below the 200-day (−3.0%), even though the 2-day RSI of 7.6 looked badly oversold. The TQQQ trade lost 21% in 12 days; TQQQ fell another 42% over the next four weeks.</span></div></li><li><span class="kn">5</span><div><b>7 Nov 2000 · Hedge on</b><span>40 trading days out of the market: half the cash goes into PSQ, which rises when QQQ falls.</span></div></li><li><span class="kn">6</span><div><b>2 Jan 2001 · Bounce buy QQQ; hedge off</b><span>Bounce buy on a 2-day RSI below 5. The surprise Fed cut on 3 Jan sent QQQ up 16.8% in a day, and the bounce was sold at once.</span></div></li><li><span class="kn">7</span><div><b>4 Sep 2001 · Bounce buy QQQ; hedge off</b><span>2-day RSI 3.0, QQQ 29% below its 200-day: a routine bounce buy, at 100% v3’s peak of $215k. Held through 9/11 and sold at the 10-day limit on 24 Sep for −16.5%, the worst bounce in 26 years.</span></div></li><li><span class="kn">8</span><div><b>6 Dec 2001 · Enter QQQ (high vol); hedge off</b><span>Back above the 200-day for the first time since Sep 2000 (+4.8%). Volatility 40%, so QQQ. The hedge comes off.</span></div></li><li><span class="kn">9</span><div><b>14 Dec 2001 · Exit to cash</b><span>Two closes below the 200-day: exit to cash.</span></div></li><li><span class="kn">10</span><div><b>18 Dec 2001 – 17 Jan 2002 · 5 actions in quick succession</b><span class="sub"><b>18 Dec</b> Enter QQQ (high vol): Two closes above, volatility 43%: enter QQQ.</span><span class="sub"><b>21 Dec</b> Exit to cash: Two closes below: exit to cash.</span><span class="sub"><b>4 Jan</b> Enter QQQ (high vol): Two closes above, volatility 36%: enter QQQ.</span><span class="sub"><b>14 Jan</b> Back to TQQQ: Volatility down to 32%: switch to TQQQ.</span><span class="sub"><b>17 Jan</b> Exit to cash: Two closes below: exit to cash. The six whipsaw trades together cost 100% v3 about $25k.</span></div></li><li><span class="kn">11</span><div><b>10 Jan 2003 · Enter TQQQ; hedge off</b><span>Second close above (+2.4%), volatility 33%, inside the calm zone: everything into TQQQ, and the hedge comes off. The false start.</span></div></li><li><span class="kn">12</span><div><b>21 Jan 2003 · Exit to cash; bounce buy QQQ</b><span>Second close below (−4.4%) and a 2-day RSI of 2.3: exit and a bounce buy the same day. The TQQQ trade lost 22% in 6 trading days, the worst in 26 years.</span></div></li><li><span class="kn">13</span><div><b>14 Mar 2003 · Enter TQQQ</b><span>Second close above (+3.8%), volatility 32%: everything into TQQQ. This trade made +103% over 14 months.</span></div></li><li><span class="kn">14</span><div><b>2 Apr 2003 · Switch to QQQ (vol &gt; 35%)</b><span>Volatility hit 36% during the invasion: switch to QQQ.</span></div></li><li><span class="kn">15</span><div><b>10 Apr 2003 · Back to TQQQ</b><span>Volatility fell back to 30%: back to TQQQ.</span></div></li><li><span class="kn">16</span><div><b>7 Jul 2003 · Bank ⅔ into VOO</b><span>TQQQ was up 75% since the 10 Apr switch back: two-thirds moved into the VOO vault.</span></div></li><li><span class="kn">17</span><div><b>10 May 2004 · Exit to cash</b><span>Second close below the 200-day: exit to cash, and the drill ends with 100% v3 at $240k.</span></div></li></ol>
+<ol class="key"><li><span class="kn">1</span><div><b>31 May 2000 · Enter QQQ (high vol)</b><span>Second close above the 200-day average (QQQ 0.4% above it). Volatility 73%, more than double the 35% limit, so v3 buys QQQ, not TQQQ.</span></div></li><li><span class="kn">2</span><div><b>31 Jul 2000 · Exit to cash</b><span>Second close below the 200-day average (QQQ 0.8% below it). v3 sells all its QQQ, +7% on the trade.</span></div></li><li><span class="kn">3</span><div><b>8 Aug 2000 · Enter QQQ (high vol)</b><span>Second close above the 200-day (QQQ 3.4% above it). Volatility 42–43%, so QQQ again.</span></div></li><li><span class="kn">4</span><div><b>11 Aug – 12 Sep 2000 · 4 actions in quick succession</b><span class="sub"><b>11 Aug</b> Exit to cash: Second close below the 200-day (QQQ 0.5% below it): out, three days after going in.</span><span class="sub"><b>15 Aug</b> Enter QQQ (high vol): Second close above the 200-day (QQQ 1.3% above it), volatility still over 35%: QQQ again.</span><span class="sub"><b>25 Aug</b> Back to TQQQ: Volatility fell to 29%, below the 32% re-entry level, with QQQ 5.5% above its 200-day: all the QQQ is switched into TQQQ.</span><span class="sub"><b>12 Sep</b> Exit to cash: Second close below the 200-day (QQQ 3.0% below it), even though the 2-day RSI of 7.6 looked badly oversold. The TQQQ trade lost 21% in 12 days; TQQQ fell another 42% over the next four weeks.</span></div></li><li><span class="kn">5</span><div><b>7 Nov 2000 · Hedge on</b><span>40 trading days out of the market: half the cash goes into PSQ, which rises when QQQ falls.</span></div></li><li><span class="kn">6</span><div><b>2 Jan 2001 · Bounce buy QQQ; hedge off</b><span>Bounce buy on a 2-day RSI below 5. The surprise Fed cut on 3 Jan sent QQQ up 16.8% in a day, and the bounce was sold at once.</span></div></li><li><span class="kn">7</span><div><b>4 Sep 2001 · Bounce buy QQQ; hedge off</b><span>2-day RSI 3.0, QQQ 29% below its 200-day: a routine bounce buy, at 100% v3’s peak of $215k. Held through 9/11 and sold at the 10-day limit on 24 Sep for −16.5%, the worst bounce in 26 years.</span></div></li><li><span class="kn">8</span><div><b>6 Dec 2001 · Enter QQQ (high vol); hedge off</b><span>Back above the 200-day for the first time since Sep 2000 (QQQ 4.8% above it). Volatility 40%, so QQQ. The hedge comes off.</span></div></li><li><span class="kn">9</span><div><b>14 Dec 2001 · Exit to cash</b><span>Two closes below the 200-day: exit to cash.</span></div></li><li><span class="kn">10</span><div><b>18 Dec 2001 – 17 Jan 2002 · 5 actions in quick succession</b><span class="sub"><b>18 Dec</b> Enter QQQ (high vol): Two closes above, volatility 43%: enter QQQ.</span><span class="sub"><b>21 Dec</b> Exit to cash: Two closes below: exit to cash.</span><span class="sub"><b>4 Jan</b> Enter QQQ (high vol): Two closes above, volatility 36%: enter QQQ.</span><span class="sub"><b>14 Jan</b> Back to TQQQ: Volatility down to 32%: switch to TQQQ.</span><span class="sub"><b>17 Jan</b> Exit to cash: Two closes below: exit to cash. The six whipsaw trades together cost 100% v3 about $25k.</span></div></li><li><span class="kn">11</span><div><b>10 Jan 2003 · Enter TQQQ; hedge off</b><span>Second close above the 200-day (QQQ 2.4% above it), volatility 33%, inside the calm zone: everything into TQQQ, and the hedge comes off. The false start.</span></div></li><li><span class="kn">12</span><div><b>21 Jan 2003 · Exit to cash; bounce buy QQQ</b><span>Second close below the 200-day (QQQ 4.4% below it) and a 2-day RSI of 2.3: exit and a bounce buy the same day. The TQQQ trade lost 22% in 6 trading days, the worst in 26 years.</span></div></li><li><span class="kn">13</span><div><b>14 Mar 2003 · Enter TQQQ</b><span>Second close above the 200-day (QQQ 3.8% above it), volatility 32%: everything into TQQQ. This trade made +103% over 14 months.</span></div></li><li><span class="kn">14</span><div><b>2 Apr 2003 · Switch to QQQ (vol &gt; 35%)</b><span>Volatility hit 36% during the invasion: switch to QQQ.</span></div></li><li><span class="kn">15</span><div><b>10 Apr 2003 · Back to TQQQ</b><span>Volatility fell back to 30%: back to TQQQ.</span></div></li><li><span class="kn">16</span><div><b>7 Jul 2003 · Bank ⅔ into VOO</b><span>TQQQ was up 75% since the 10 Apr switch back: two-thirds moved into the VOO vault.</span></div></li><li><span class="kn">17</span><div><b>10 May 2004 · Exit to cash</b><span>Second close below the 200-day: exit to cash, and the drill ends with 100% v3 at $240k.</span></div></li></ol>
 
 <h4 class="ph" id="d2000-p1">Phase 1 · Jun – Sep 2000: entry, whipsaws and the one costly TQQQ trade</h4>
 <p>Seven actions in four months. The plan went from $100k up to $109k and back to $100k; 100% v3 went up to $124k and down to $86k. Almost all of the damage came from a single 12-day TQQQ trade in September.</p>
 
 <div class="act"><h4>31 May 2000 · Enter QQQ</h4><dl>
 <dt>Market</dt><dd>QQQ had crashed 36% from the 27 Mar top to the 23 May low, two weeks after the Fed raised rates by 0.5%. Then it rebounded 12% in a week.</dd>
-<dt>Numbers</dt><dd>Second close above the 200-day (+0.4%). Volatility 73%, more than double the 35% limit.</dd>
+<dt>Numbers</dt><dd>Second close above the 200-day (QQQ 0.4% above it). Volatility 73%, more than double the 35% limit.</dd>
 <dt>v3 did</dt><dd>Put everything into QQQ, not TQQQ, because volatility was too high. Plan: $100k (100% v3 $100k).</dd>
 <dt>Temptation</dt><dd class="t">“The bubble has burst, wait for clarity.” Or the opposite: “It’s a V, go all in on TQQQ.”</dd>
 <dt>Discipline</dt><dd>The trend signal decides whether you’re in, and volatility decides how much leverage. You don’t have to judge whether the bear is over.</dd>
@@ -2434,7 +2437,7 @@ footer{margin:60px 0 0;padding:26px 0 40px;border-top:3px solid var(--ink);font-
 
 <div class="act"><h4>31 Jul 2000 · Exit to cash</h4><dl>
 <dt>Market</dt><dd>The June–July rally peaked on 17 Jul, still 14% below the March top, and faded on profit warnings.</dd>
-<dt>Numbers</dt><dd>Second close below the 200-day (−0.8%). Volatility 42%.</dd>
+<dt>Numbers</dt><dd>Second close below the 200-day (QQQ 0.8% below it). Volatility 42%.</dd>
 <dt>v3 did</dt><dd>Sold all QQQ, +7% on the trade. Plan: $102.6k (100% v3 $107k).</dd>
 <dt>Temptation</dt><dd class="t">“It’s only 0.8% below, it’ll bounce. Hold.”</dd>
 <dt>Discipline</dt><dd>Exits are mechanical. Taking a small win is fine.</dd>
@@ -2442,7 +2445,7 @@ footer{margin:60px 0 0;padding:26px 0 40px;border-top:3px solid var(--ink);font-
 
 <div class="act"><h4>8, 11 and 15 Aug 2000 · In, out, in</h4><dl>
 <dt>Market</dt><dd>A choppy late-summer rally sitting right on the 200-day.</dd>
-<dt>Numbers</dt><dd>+3.4% (in), −0.5% (out), +1.3% (in). Volatility 42–43%, so QQQ each time.</dd>
+<dt>Numbers</dt><dd>QQQ closed 3.4% above the 200-day (in), 0.5% below it (out), then 1.3% above it (in). Volatility 42–43%, so QQQ each time.</dd>
 <dt>v3 did</dt><dd>Bought QQQ, sold 3 days later, then bought again. Plan: $104.5k → $103.8k (100% v3 $107k → $104k).</dd>
 <dt>Temptation</dt><dd class="t">“This is noise. I’ll skip the next signal.”</dd>
 <dt>Discipline</dt><dd>Whipsaws are the premium you pay. Each cost about 3%, and skipping one is how you miss the trade that works.</dd>
@@ -2458,7 +2461,7 @@ footer{margin:60px 0 0;padding:26px 0 40px;border-top:3px solid var(--ink);font-
 
 <div class="act"><h4>12 Sep 2000 · Exit to cash, the hardest sell in the drill</h4><dl>
 <dt>Market</dt><dd>QQQ slid 11% from the 1 Sep high. Intel’s profit warning on 21 Sep came after this exit.</dd>
-<dt>Numbers</dt><dd>Second close below the 200-day (−3.0%). The 2-day RSI was 7.6, which looked badly oversold.</dd>
+<dt>Numbers</dt><dd>Second close below the 200-day (QQQ 3.0% below it). The 2-day RSI was 7.6, which looked badly oversold.</dd>
 <dt>v3 did</dt><dd>Sold all TQQQ. Plan: $99.8k (100% v3 $86k). The trade lost 21% in 12 days, while QQQ lost only 7%. In the plan it cost 5%.</dd>
 <dt>Temptation</dt><dd class="t">“It’s oversold, wait one more day.” Or “I’ll sell when I’m back to even.”</dd>
 <dt>Discipline</dt><dd>Sell anyway. Over the next four weeks TQQQ fell another 42%. Holding on here would have turned a −14% portfolio into a −50% one. <a href="#sw-out">This exit is drawn in close-up in part 2.</a></dd>
@@ -2568,7 +2571,7 @@ footer{margin:60px 0 0;padding:26px 0 40px;border-top:3px solid var(--ink);font-
 
 <div class="act"><h4>10 Jan 2003 · Enter TQQQ (the false start)</h4><dl>
 <dt>Market</dt><dd>QQQ was 35% above its Oct low and back above the 200-day.</dd>
-<dt>Numbers</dt><dd>Second close above (+2.4%). Volatility 33%, inside the calm zone.</dd>
+<dt>Numbers</dt><dd>Second close above the 200-day (QQQ 2.4% above it). Volatility 33%, inside the calm zone.</dd>
 <dt>v3 did</dt><dd>Sold the PSQ and put everything into TQQQ. Plan: $105.5k (100% v3 $147k).</dd>
 <dt>Temptation</dt><dd class="t">“3× after a three-year bear? Wait for proof.”</dd>
 <dt>Discipline</dt><dd>Follow it. You cannot know in advance which re-entry is the real one. <a href="#sw-in">The false start and the real one are drawn in close-up in part 2.</a></dd>
@@ -2576,7 +2579,7 @@ footer{margin:60px 0 0;padding:26px 0 40px;border-top:3px solid var(--ink);font-
 
 <div class="act"><h4>21 Jan 2003 · Exit to cash, plus a bounce buy the same day</h4><dl>
 <dt>Market</dt><dd>Fears of war with Iraq hit stocks.</dd>
-<dt>Numbers</dt><dd>Second close below (−4.4%). RSI 2.3, so a bounce signal too.</dd>
+<dt>Numbers</dt><dd>Second close below the 200-day (QQQ 4.4% below it). RSI 2.3, so a bounce signal too.</dd>
 <dt>v3 did</dt><dd>Sold the TQQQ and bought QQQ as a bounce trade, then sold it on 23 Jan (+1.9%). Plan: $99.5k (100% v3 $115k). The TQQQ trade lost 22% in 6 trading days, the worst trade in 26 years. In the plan it cost 6%.</dd>
 <dt>Temptation</dt><dd class="t">“Never again. No more TQQQ until this is clearly over.”</dd>
 <dt>Discipline</dt><dd>The next signal still gets followed. Read the next entry.</dd>
@@ -2589,7 +2592,7 @@ footer{margin:60px 0 0;padding:26px 0 40px;border-top:3px solid var(--ink);font-
 
 <div class="act"><h4>14 Mar 2003 · Enter TQQQ (the real one)</h4><dl>
 <dt>Market</dt><dd>A 5.7% rally on 13 Mar, the start of the war rally.</dd>
-<dt>Numbers</dt><dd>Second close above (+3.8%). Volatility 32%.</dd>
+<dt>Numbers</dt><dd>Second close above the 200-day (QQQ 3.8% above it). Volatility 32%.</dd>
 <dt>v3 did</dt><dd>Put everything into TQQQ. Plan: $97.5k (100% v3 $119k).</dd>
 <dt>Temptation</dt><dd class="t">“Last time this lost 22% in a week. Skip it.”</dd>
 <dt>Discipline</dt><dd>This trade made +103% over 14 months. Skipping it after the January loss would have thrown away the whole recovery.</dd>
