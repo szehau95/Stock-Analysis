@@ -1,0 +1,4454 @@
+{
+ "run_utc": "2026-12-05T09:18:43.175589+00:00",
+ "close_date": "04/12/2026",
+ "close": 45429.12,
+ "results": {
+  "M0": {
+   "tv_checks": {
+    "COINBASE_BTCUSD": {
+     "passed": true,
+     "count": true,
+     "high": true,
+     "low": true,
+     "last_close": true,
+     "bars": 1500,
+     "first": "28/10/2022",
+     "last": "05/12/2026"
+    },
+    "NASDAQ_QQQ": {
+     "passed": true,
+     "count": true,
+     "high": true,
+     "low": true,
+     "last_close": true,
+     "bars": 1500,
+     "first": "15/12/2020",
+     "last": "04/12/2026"
+    },
+    "SP_SPX": {
+     "passed": true,
+     "count": true,
+     "high": true,
+     "low": true,
+     "last_close": true,
+     "bars": 1500,
+     "first": "15/12/2020",
+     "last": "04/12/2026"
+    },
+    "NASDAQ_SOX": {
+     "passed": true,
+     "count": true,
+     "high": true,
+     "low": true,
+     "last_close": true,
+     "bars": 1500,
+     "first": "15/12/2020",
+     "last": "04/12/2026"
+    },
+    "TVC_GOLD": {
+     "passed": true,
+     "count": true,
+     "high": true,
+     "low": true,
+     "last_close": true,
+     "bars": 1500,
+     "first": "16/12/2020",
+     "last": "04/12/2026"
+    },
+    "TVC_DXY": {
+     "passed": true,
+     "count": true,
+     "high": true,
+     "low": true,
+     "last_close": true,
+     "bars": 1500,
+     "first": "01/02/2021",
+     "last": "04/12/2026"
+    },
+    "COINBASE_ETHUSD": {
+     "passed": true,
+     "count": true,
+     "high": true,
+     "low": true,
+     "last_close": true,
+     "bars": 1500,
+     "first": "28/10/2022",
+     "last": "05/12/2026"
+    },
+    "CME_BTC11": {
+     "passed": true,
+     "count": true,
+     "high": true,
+     "low": true,
+     "last_close": true,
+     "bars": 1500,
+     "first": "21/12/2020",
+     "last": "05/12/2026"
+    }
+   },
+   "close_date": "04/12/2026",
+   "close": 45429.12,
+   "forming_bar": {
+    "date": "05/12/2026",
+    "last": 44988.64
+   },
+   "live": {
+    "price": 45036.83,
+    "ts_myt": "05/12/2026 17:12 MYT",
+    "source": "Coinbase Exchange ticker",
+    "tier": "P"
+   },
+   "myr": {
+    "yahoo": 4.188,
+    "yahoo_ts_myt": "05/12/2026 11:30 MYT",
+    "fred": 4.12,
+    "fred_date": "23/11/2026"
+   }
+  },
+  "M1": {
+   "cycle_day": 958,
+   "days_since_cycle_low": 1486,
+   "days_since_ath_close": 424,
+   "ath_close": 124824.453666861,
+   "ath_close_date": "06/10/2025",
+   "ath_intraday": 126296.0,
+   "ath_intraday_date": "06/10/2025",
+   "cycle_low_close": 15758.2912819988,
+   "cycle_low_date": "09/11/2022",
+   "dd_close_basis": -0.6360559276210095,
+   "dd_intraday_ath": -0.6402964464432761,
+   "cycles": [
+    {
+     "halving": "28/11/2012",
+     "h_price": 12.3317,
+     "low_d": "18/11/2011",
+     "low": 2.1051,
+     "pk_d": "04/12/2013",
+     "pk": 1134.9322,
+     "h2p": 371,
+     "l2p": 747,
+     "mult": 539.1433,
+     "tr_d": "14/01/2015",
+     "trough": 175.6376,
+     "p2t": 406,
+     "dd": -0.8452,
+     "complete": true
+    },
+    {
+     "halving": "09/07/2016",
+     "h_price": 651.9419,
+     "low_d": "14/01/2015",
+     "low": 175.6376,
+     "pk_d": "16/12/2017",
+     "pk": 19640.5139,
+     "h2p": 525,
+     "l2p": 1067,
+     "mult": 111.8241,
+     "tr_d": "15/12/2018",
+     "trough": 3185.074,
+     "p2t": 364,
+     "dd": -0.8378,
+     "complete": true
+    },
+    {
+     "halving": "11/05/2020",
+     "h_price": 8591.6529,
+     "low_d": "15/12/2018",
+     "low": 3185.074,
+     "pk_d": "08/11/2021",
+     "pk": 67541.7555,
+     "h2p": 546,
+     "l2p": 1059,
+     "mult": 21.2057,
+     "tr_d": "09/11/2022",
+     "trough": 15758.2913,
+     "p2t": 366,
+     "dd": -0.7667,
+     "complete": true
+    },
+    {
+     "halving": "20/04/2024",
+     "h_price": 64907.9928,
+     "low_d": "09/11/2022",
+     "low": 15758.2913,
+     "pk_d": "06/10/2025",
+     "pk": 124824.4537,
+     "h2p": 534,
+     "l2p": 1062,
+     "mult": 7.9212,
+     "tr_d": "04/12/2026",
+     "trough": 45168.2681,
+     "p2t": 424,
+     "dd": -0.6381,
+     "complete": false
+    }
+   ],
+   "analogs": [
+    {
+     "cycle": 2016,
+     "date_aligned_halving": "22/02/2019",
+     "x_vs_halving": 6.056215171275732,
+     "dd_from_peak_same_day": -0.7989716290541191,
+     "date_aligned_low": "08/02/2019",
+     "x_vs_low": 20.567798609047824
+    },
+    {
+     "cycle": 2020,
+     "date_aligned_halving": "25/12/2022",
+     "x_vs_halving": 1.958277318718588,
+     "dd_from_peak_same_day": -0.7508972213246465,
+     "date_aligned_low": "09/01/2023",
+     "x_vs_low": 5.39463749214764
+    }
+   ],
+   "current_x_vs_halving": 0.6999002436315057,
+   "current_x_vs_low": 2.8828709399410037,
+   "analog_spread_halving": 3.092623865571122,
+   "analog_spread_low": 3.8126377609220317,
+   "next_halving": {
+    "tip": 978849,
+    "blocks_left": 71151,
+    "avg_block_s_2016": 607.2118055555555,
+    "eta": "18/04/2028",
+    "eta_at_600s": "12/04/2028"
+   },
+   "four_year_test": {
+    "halving_to_peak_days_prior": [
+     371,
+     525,
+     546
+    ],
+    "halving_to_peak_days_now": 534,
+    "timing_holding": true,
+    "peak_multiples": [
+     539.1,
+     111.8,
+     21.2,
+     7.9
+    ],
+    "amplitude_compressing": true,
+    "peak_to_trough_days_prior": [
+     406,
+     364,
+     366
+    ],
+    "bear_days_so_far": 424,
+    "bear_longer_than_all_prior": true,
+    "drawdowns_prior": [
+     -84.5,
+     -83.8,
+     -76.7
+    ],
+    "drawdown_compressing": true,
+    "dd_trend_next": -0.7380320629864141,
+    "dd_trend_implied_trough": 32700.004615955513,
+    "label": "HOLDING in peak timing, STRETCHED in bear duration, COMPRESSING in amplitude",
+    "n_cycles": 3,
+    "weight": 0
+   }
+  },
+  "M2": {
+   "current": {
+    "price_cm": 45168.2680973817,
+    "realized_price": 52058.918257632635,
+    "mvrv": 0.8676374694120607,
+    "mvrv_z_fullstd": -0.22294888580544198,
+    "mvrv_z_expanding": -0.2229488858054418,
+    "nupl": -0.15255511115446918,
+    "puell": 0.5510450277838703,
+    "mayer": 0.6397066494882838,
+    "sma200d": 71015.55070021519,
+    "sma200w": 68338.5196632315,
+    "price_vs_200w": 0.6647659361641461,
+    "ma2y": 88347.60943976785,
+    "ma2y_x5": 441738.04719883925,
+    "thermocap_multiple": 9.00435095043002,
+    "pl_fair": 147302.49294184468,
+    "pl_lo_1s": 73593.34065421252,
+    "pl_hi_1s": 294836.79139982344,
+    "pl_resid_log10": -0.5133766583120654,
+    "pl_slope": 5.627730538924618,
+    "pl_sigma_log10": 0.3013715793982918,
+    "sth_rp": 71873.78,
+    "sth_rp_date": "28/11/2026",
+    "lth_rp": 48121.24,
+    "lth_rp_date": "28/11/2026",
+    "sth_mvrv": 0.6320680504072557,
+    "price_vs_lth_rp": 0.9440554732172323,
+    "price_vs_rp": 0.8726481748079619,
+    "mvrv_close": 0.8726481748079619
+   },
+   "percentiles": {
+    "MVRV-Z": {
+     "value": -0.2229488858054418,
+     "pct_full": 6.005338078291815,
+     "pct_2cycles": 2.8808208366219414,
+     "history_from": "17/07/2011"
+    },
+    "Mayer Multiple": {
+     "value": 0.6360334835401739,
+     "pct_full": 4.762316335350043,
+     "pct_2cycles": 3.4333070244672457,
+     "history_from": "02/02/2011"
+    },
+    "Power-law residual": {
+     "value": -0.5133766583120654,
+     "pct_full": 0.9441844919786095,
+     "pct_2cycles": 0.013154433043935806,
+     "history_from": "18/07/2010"
+    },
+    "Puell Multiple": {
+     "value": 0.5510450277838703,
+     "pct_full": 8.674377224199288,
+     "pct_2cycles": 7.169166008945014,
+     "history_from": "17/07/2011"
+    },
+    "Thermocap multiple": {
+     "value": 9.00435095043002,
+     "pct_full": 38.24364973262032,
+     "pct_2cycles": 19.902657195474873,
+     "history_from": "18/07/2010"
+    },
+    "Price / 200W SMA": {
+     "value": 0.6609488809527695,
+     "pct_full": 0.05445436724025267,
+     "pct_2cycles": 0.06577216521967903,
+     "history_from": "11/05/2014"
+    },
+    "STH-MVRV": {
+     "value": 0.8255110328618211,
+     "pct_full": 4.045643153526971,
+     "pct_2cycles": 4.045643153526971,
+     "history_from": "05/12/2022"
+    }
+   },
+   "subscores": {
+    "MVRV-Z": 2.0,
+    "Mayer Multiple": 2.0,
+    "Power-law residual": 2.0,
+    "Puell Multiple": 2.0,
+    "Thermocap multiple": 1.0463423267976202,
+    "Price / 200W SMA": 2.0,
+    "STH-MVRV": 2.0
+   },
+   "band": {
+    "floor": 58249.42374829821,
+    "fair": 118662.3522582689,
+    "stretched": 216537.03214264882,
+    "components": {
+     "floor": {
+      "RP x MVRV p10 (since 2016)": 58249.42374829821,
+      "Power law -1 sigma": 73593.34065421252,
+      "Production cost (BGeometrics, S)": 49561.32
+     },
+     "fair": {
+      "RP x MVRV p50 (since 2016)": 90022.21157469312,
+      "Power-law fair": 147302.49294184468
+     },
+     "stretched": {
+      "RP x MVRV p90 (since 2016)": 138237.27288547417,
+      "Power law +1 sigma": 294836.79139982344
+     }
+    },
+    "mvrv_q": {
+     "p10": 1.118913448413,
+     "p50": 1.729237075753,
+     "p90": 2.65540041
+    },
+    "prod_cost_date": "28/11/2026",
+    "close_vs_fair": -0.6171564178913005
+   },
+   "gold_parity": {
+    "gold_price": 3794.89,
+    "gold_date": "04/12/2026",
+    "gold_tonnes": 219891,
+    "gold_cap": 26828581356674.906,
+    "btc_cap": 914086471451.673,
+    "parity_pct": 3.4071368116683884,
+    "implied": {
+     "10%": 133335.17997991553,
+     "25%": 333337.94994978874,
+     "50%": 666675.8998995775
+    }
+   },
+   "s2f": {
+    "fit_to": "22/03/2019",
+    "exponent": 3.3792784622540633,
+    "model_today": 1195617.0434483255,
+    "actual_today": 45429.12,
+    "model_at_2021_peak": 95712.20845354516,
+    "actual_2021_peak": 67541.7555081824,
+    "model_at_2025_peak": 1088958.43214969,
+    "actual_2025_peak": 124824.453666861,
+    "label": "FAILED MODEL \u2014 weight 0",
+    "miss_today_pct": -96.20036195963081
+   },
+   "score": 1.8637631895425173
+  },
+  "M4": {
+   "hashrate_ehs": 937.6133375903428,
+   "hr30_ehs": 983.0658018438514,
+   "hr60_ehs": 1010.8482889613823,
+   "hr_30d_chg_pct": -5.349829363311686,
+   "ribbon_state": "CAPITULATION (30D < 60D since 24/11/2026)",
+   "ribbon_score": -1.0,
+   "hashprice_usd_ph_day": 19.972173358493144,
+   "hashprice_7d": 24.716223812645918,
+   "hashprice_pct_full": 0.03342245989304812,
+   "hashprice_pct_2c": 0.052617732175743226,
+   "hashprice_min_since_2016": 19.972173358493144,
+   "difficulty_next_est_pct": -6.5735640328221105,
+   "difficulty_prev_pct": 7.61371412391162,
+   "retarget_progress_pct": 54.01785714285714,
+   "retarget_eta": "12/12/2026",
+   "pool_top2_share_1w": 46.481876332622605,
+   "pool_top2": [
+    "Foundry USA",
+    "AntPool"
+   ],
+   "prod_cost_bgeo": 49561.32,
+   "prod_cost_date": "28/11/2026",
+   "price_cost_ratio": 1.1972,
+   "price_cost_ratio_close": 0.9166244966841077,
+   "price_cost_pct": 0.034578146611341634,
+   "coinshares_cash_cost": 75500,
+   "cryptoquant_cost": 62862,
+   "hashprice_low_lead": {
+    "value": 25.93,
+    "date": "2026-11-29",
+    "source": "Hashrate Index via news",
+    "tier": "S",
+    "url": "https://github.com/Ricosworks1/blockchain-payment-flow-analysis/releases/tag/deep-dive-bitcoin-mining-hashprice-26-production-cost-crisis-nov-2026"
+   },
+   "ai_hpc": "Listed miners signed >$70bn AI/HPC leases since mid-2025; Core Scientific exiting BTC mining before 2027; MARA+Riot sold ~60.8k BTC in 2026",
+   "miner_reserves": "N/A (no free primary source this run)",
+   "fee_share_30d_pct": 0.7704993955831203
+  },
+  "M3": {
+   "subs": [
+    {
+     "name": "LTH supply 30D change",
+     "value": -2.7580816837071365,
+     "pct": 7.93151642208246,
+     "score": -2.0,
+     "unit": "%",
+     "note": "rising = accumulation",
+     "tier": "S",
+     "asof": "04/12/2026"
+    },
+    {
+     "name": "Supply in profit",
+     "value": 39.68,
+     "pct": 0.0343878954607978,
+     "score": 2.0,
+     "unit": "%",
+     "note": "low = capitulation zone",
+     "tier": "S",
+     "asof": "04/12/2026"
+    },
+    {
+     "name": "STH-SOPR (7D avg)",
+     "value": 0.9941428571428571,
+     "pct": 17.70186335403727,
+     "score": 1.6149068322981364,
+     "unit": "",
+     "note": "< 1 = short-term holders selling at a loss",
+     "tier": "S",
+     "asof": "28/11/2026"
+    },
+    {
+     "name": "Exchange net flow 30D",
+     "value": 34131.349558089976,
+     "pct": 74.41462772954486,
+     "score": -1.220731386477243,
+     "unit": " BTC",
+     "note": "+ = net inflow to exchanges",
+     "tier": "P",
+     "asof": "04/12/2026"
+    },
+    {
+     "name": ">=5Y supply 30D change",
+     "value": -0.10000000000000009,
+     "pct": 12.928022361984626,
+     "score": -1.8535988819007687,
+     "unit": " pp",
+     "note": "falling = dormant coins moving",
+     "tier": "S",
+     "asof": "04/12/2026"
+    },
+    {
+     "name": ">=1K whales ex-exch ex-ETF 30D (approx.)",
+     "value": 121870.57472331962,
+     "pct": 97.80915287244402,
+     "score": 2.0,
+     "unit": " BTC",
+     "note": "address-based; exchange (CM) and ETF (BGeo) stripped in code",
+     "tier": "S",
+     "asof": "02/12/2026"
+    },
+    {
+     "name": "Coin-days destroyed 30D avg",
+     "value": 19425770.905666664,
+     "pct": 85.2304469273743,
+     "score": -1.761522346368715,
+     "unit": "",
+     "note": "high = old coins spent",
+     "tier": "S",
+     "asof": "04/12/2026"
+    },
+    {
+     "name": "Reserve Risk",
+     "value": 0.0003362502,
+     "pct": 0.034223134839151265,
+     "score": 2.0,
+     "unit": "",
+     "note": "low = strong LTH conviction vs price",
+     "tier": "S",
+     "asof": "04/12/2026"
+    },
+    {
+     "name": "Price / production cost",
+     "value": 1.1972,
+     "pct": 0.034578146611341634,
+     "score": 2.0,
+     "unit": "x",
+     "note": "< 1 = below estimated all-in cost",
+     "tier": "S",
+     "asof": "28/11/2026"
+    },
+    {
+     "name": "Hash ribbon",
+     "value": "CAPITULATION (30D < 60D since 24/11/2026)",
+     "pct": null,
+     "score": -1.0,
+     "unit": "",
+     "note": "rule-based",
+     "tier": "P",
+     "asof": "04/12/2026"
+    }
+   ],
+   "network": {
+    "active_addr_30d_vs_365d_pct": 7.206225738418293,
+    "tx_30d_vs_365d_pct": -3.351519350876586,
+    "fee_share_30d_pct": 0.7704993955831203,
+    "exchange_supply_btc": 2781387.71588303,
+    "exchange_supply_30d_chg_btc": 72977.21599839022,
+    "note": "weight 0: ETF/custodial consolidation distorts address and tx counts"
+   },
+   "overhang": {
+    "mtgox_btc": 34388,
+    "mtgox_asof": "2026-09-30",
+    "us_gov_btc_lead": 198000,
+    "movement_30d": "N/A (no wallet-level primary source this run)"
+   },
+   "asopr": 0.996,
+   "asopr_date": "28/11/2026",
+   "score": 0.17790542175514093,
+   "whales": {
+    "cohorts": [
+     {
+      "name": ">=10K BTC addresses",
+      "level": 3133841.6287566,
+      "asof": "04/12/2026",
+      "tier": "S",
+      "note": "",
+      "hist_from": "05/12/2022",
+      "d7": 85163.22040107986,
+      "d30": 175805.21820789017,
+      "d90": 116337.62875659997,
+      "pct30": 99.96505939902165
+     },
+     {
+      "name": "1K-10K BTC addresses",
+      "level": 4183801.9908058895,
+      "asof": "04/12/2026",
+      "tier": "S",
+      "note": "",
+      "hist_from": "05/12/2022",
+      "d7": 5731.536502059083,
+      "d30": -33400.02914175019,
+      "d90": 18790.99080588948,
+      "pct30": 29.245283018867923
+     },
+     {
+      "name": ">=1K BTC addresses (sum)",
+      "level": 7317643.61956249,
+      "asof": "04/12/2026",
+      "tier": "S",
+      "note": "",
+      "hist_from": "05/12/2022",
+      "d7": 90894.75690313987,
+      "d30": 142405.18906613998,
+      "d90": 135128.6195624899,
+      "pct30": 97.7288609364081
+     },
+     {
+      "name": "100-1K BTC addresses",
+      "level": 5116612.08660537,
+      "asof": "04/12/2026",
+      "tier": "S",
+      "note": "",
+      "hist_from": "05/12/2022",
+      "d7": -96355.65180351026,
+      "d30": -153466.52616535965,
+      "d90": -125274.91339462996,
+      "pct30": 0.4542278127183787
+     },
+     {
+      "name": "Exchange balance (Coin Metrics)",
+      "level": 2781387.71588303,
+      "asof": "04/12/2026",
+      "tier": "P",
+      "note": "excludes ETF custody",
+      "hist_from": "24/04/2011",
+      "d7": 71961.41159766028,
+      "d30": 72977.21599839022,
+      "d90": 80635.2100807,
+      "pct30": 86.38526612618963
+     },
+     {
+      "name": "US spot ETF cumulative net flow",
+      "level": 572330.7327712,
+      "asof": "02/12/2026",
+      "tier": "S",
+      "note": "change = ETF holdings change",
+      "hist_from": "11/01/2024",
+      "d7": -16938.13237024995,
+      "d30": -96909.41571456997,
+      "d90": -86133.19551731995,
+      "pct30": 0.4381694255111977
+     },
+     {
+      "name": ">=1K ex-exchange ex-ETF (residual, approx.)",
+      "level": null,
+      "asof": "02/12/2026",
+      "tier": "S/P (code)",
+      "note": "to the last ETF date; history from 11/01/2024",
+      "hist_from": "11/01/2024",
+      "d7": 39161.526364919264,
+      "d30": 121870.57472331962,
+      "d90": 129356.09396212036,
+      "pct30": 97.80915287244402
+     }
+    ],
+    "last2": {
+     "ge1k": 52173.2638126798,
+     "exch": 47788.23916071999,
+     "ge1k_ex": 4385.024651959808,
+     "ge1y": -98029.47130900435,
+     "ge5y": -23864.075692477636,
+     "ge10y": -9912.013544776477,
+     "lth": -139568.7969584111,
+     "dates": "03/12\u201304/12/2026"
+    },
+    "age": {
+     ">=1Y": {
+      "name": ">=1Y coin age",
+      "level": 13609950.826472353,
+      "asof": "04/12/2026",
+      "tier": "S",
+      "note": "7 bands",
+      "hist_from": "05/12/2022",
+      "d7": -132807.2863866333,
+      "d30": 748865.3183275387,
+      "d90": 925313.433421595,
+      "pct30": 99.26624737945492,
+      "d365": 1934763.2879351024,
+      "pct_supply": 67.64000000000001
+     },
+     ">=2Y": {
+      "name": ">=2Y coin age",
+      "level": 9861379.213563127,
+      "asof": "04/12/2026",
+      "tier": "S",
+      "note": "6 bands",
+      "hist_from": "05/12/2022",
+      "d7": -48857.422938609496,
+      "d30": 34592.95991964452,
+      "d90": 32140.644783094525,
+      "pct30": 61.6701607267645,
+      "d365": 341610.9129096791,
+      "pct_supply": 49.010000000000005
+     },
+     ">=3Y": {
+      "name": ">=3Y coin age",
+      "level": 8438813.389447818,
+      "asof": "04/12/2026",
+      "tier": "S",
+      "note": "5 bands",
+      "hist_from": "05/12/2022",
+      "d7": -49064.882862541825,
+      "d30": -68887.17105260864,
+      "d90": -151479.27597424202,
+      "pct30": 16.806429070580016,
+      "d365": -23202.877799693495,
+      "pct_supply": 41.94
+     },
+     ">=5Y": {
+      "name": ">=5Y coin age",
+      "level": 6811011.760438928,
+      "asof": "04/12/2026",
+      "tier": "S",
+      "note": "3 bands",
+      "hist_from": "05/12/2022",
+      "d7": -35219.51727430895,
+      "d30": -15658.861848697066,
+      "d90": 39981.63706277497,
+      "pct30": 12.3340321453529,
+      "d365": 723948.1719707884,
+      "pct_supply": 33.85
+     },
+     ">=7Y": {
+      "name": ">=7Y coin age",
+      "level": 5287840.149611079,
+      "asof": "04/12/2026",
+      "tier": "S",
+      "note": "2 bands",
+      "hist_from": "05/12/2022",
+      "d7": -19347.070667357184,
+      "d30": 27583.78793083504,
+      "d90": 10773.968047457747,
+      "pct30": 64.11600279524808,
+      "d365": 278486.1800848404,
+      "pct_supply": 26.280000000000005
+     },
+     ">=10Y": {
+      "name": ">=10Y coin age",
+      "level": 3599675.048574665,
+      "asof": "04/12/2026",
+      "tier": "S",
+      "note": "1 bands",
+      "hist_from": "05/12/2022",
+      "d7": -7522.330484939739,
+      "d30": 6373.015576730948,
+      "d90": 15366.397855082061,
+      "pct30": 29.105520614954578,
+      "d365": 226843.0929972371,
+      "pct_supply": 17.89
+     }
+    },
+    "lth": {
+     "name": "LTH supply (155D+)",
+     "level": 15834965.46031813,
+     "asof": "04/12/2026",
+     "tier": "S",
+     "note": "",
+     "hist_from": "05/12/2022",
+     "d7": -199450.3203304708,
+     "d30": -449128.61607874,
+     "d90": -688441.0041250605,
+     "pct30": 7.861635220125786,
+     "d365": 1755358.0513083898
+    },
+    "lth_sopr": {
+     "last": 1.1489,
+     "asof": "28/11/2026",
+     "mean30": 0.89682,
+     "min30": 0.6415,
+     "pct_last": 34.353507565337,
+     "pct_mean30": 9.721254355400696,
+     "hist_from": "05/12/2022"
+    },
+    "cdd_top": [
+     {
+      "date": "03/12/2026",
+      "cdd": 97825496.94,
+      "x_med": 11.864807038956865,
+      "pct": 99.48559670781893
+     },
+     {
+      "date": "04/12/2026",
+      "cdd": 87502508.89,
+      "x_med": 10.61277903899864,
+      "pct": 99.34842249657065
+     },
+     {
+      "date": "02/12/2026",
+      "cdd": 32009444.56,
+      "x_med": 3.8822791093156854,
+      "pct": 93.6556927297668
+     },
+     {
+      "date": "10/11/2026",
+      "cdd": 25844184.35,
+      "x_med": 3.1345229003032844,
+      "pct": 89.33470507544583
+     },
+     {
+      "date": "01/12/2026",
+      "cdd": 23670521.1,
+      "x_med": 2.8708892277369196,
+      "pct": 87.68861454046639
+     }
+    ],
+    "cdd_med365": 8245013.73,
+    "ex_top": [
+     {
+      "date": "04/12/2026",
+      "btc": 27521.53699057,
+      "pct": 99.35543278084714
+     },
+     {
+      "date": "03/12/2026",
+      "btc": 20266.70217014999,
+      "pct": 98.46093133385952
+     },
+     {
+      "date": "23/11/2026",
+      "btc": 9379.06741096,
+      "pct": 93.14654038410944
+     },
+     {
+      "date": "30/11/2026",
+      "btc": 9207.274590910001,
+      "pct": 92.88345172323072
+     },
+     {
+      "date": "10/11/2026",
+      "btc": 6721.72691836,
+      "pct": 88.72665088134701
+     }
+    ],
+    "tape": [
+     {
+      "date": "28/11/2026",
+      "price": 59332.5983634833,
+      "ge1k": 259.77552501950413,
+      "exch": 3775.196381079997,
+      "ge1k_ex": -3515.420856060493,
+      "ge1y": -3741.9484053123742,
+      "ge5y": -7907.080469418317,
+      "ge10y": 73.96123406011611,
+      "lth": -9756.519935971126,
+      "cdd_x": 2.854696604610748
+     },
+     {
+      "date": "29/11/2026",
+      "price": 59675.0793783752,
+      "ge1k": 2748.353654540144,
+      "exch": -1345.257765729999,
+      "ge1k_ex": 4093.611420270143,
+      "ge1y": 6311.005463792011,
+      "ge5y": 137.02209890075028,
+      "ge10y": 72.28026576293632,
+      "lth": 1160.180895211175,
+      "cdd_x": 0.42747447795941995
+     },
+     {
+      "date": "30/11/2026",
+      "price": 59584.4169920164,
+      "ge1k": 7096.507810240611,
+      "exch": 9207.274590910001,
+      "ge1k_ex": -2110.76678066939,
+      "ge1y": -3752.74255932495,
+      "ge5y": 4158.784675586969,
+      "ge10y": 2083.103112681303,
+      "lth": -19846.440712699667,
+      "cdd_x": 1.8063154517027102
+     },
+     {
+      "date": "01/12/2026",
+      "price": 59596.6386637873,
+      "ge1k": 10386.23273880966,
+      "exch": 5691.296166830001,
+      "ge1k_ex": 4694.936571979659,
+      "ge1y": -19821.06112889573,
+      "ge5y": -1863.1938746953383,
+      "ge10y": 78.4873271966353,
+      "lth": -9333.991353470832,
+      "cdd_x": 2.8708892277369196
+     },
+     {
+      "date": "02/12/2026",
+      "price": 58913.2470236148,
+      "ge1k": 18230.623361850157,
+      "exch": 4928.86459673,
+      "ge1k_ex": 13301.758765120157,
+      "ge1y": -13773.068447887897,
+      "ge5y": -5880.974012205377,
+      "ge10y": 81.8511201357469,
+      "lth": -22104.75226512924,
+      "cdd_x": 3.8822791093156854
+     },
+     {
+      "date": "03/12/2026",
+      "price": 52984.7371098889,
+      "ge1k": 23814.457258280367,
+      "exch": 20266.70217014999,
+      "ge1k_ex": 3547.755088130376,
+      "ge1y": -56050.68013057299,
+      "ge5y": -9917.06486074254,
+      "ge10y": -1936.3908669943921,
+      "lth": -85937.41013333015,
+      "cdd_x": 11.864807038956865
+     },
+     {
+      "date": "04/12/2026",
+      "price": 45168.2680973817,
+      "ge1k": 28358.80655439943,
+      "exch": 27521.53699057,
+      "ge1k_ex": 837.2695638294317,
+      "ge1y": -41978.79117843136,
+      "ge5y": -13947.010831735097,
+      "ge10y": -7975.622677782085,
+      "lth": -53631.38682508096,
+      "cdd_x": 10.61277903899864
+     }
+    ],
+    "age_resolution_btc": 2012.115734250791,
+    "news": [
+     {
+      "date": "2026-12-02",
+      "item": "Glassnode: accumulation addresses +~85,000 BTC in 30D, the largest since 12/2022; 1K-10K BTC wallets ~84,000 BTC of it (mid-to-late Nov); a weekly close below $54,000 could start a deeper downtrend",
+      "tier": "S",
+      "url": "https://beincrypto.com/bitcoin-accumulation-addresses-biggest-inflow-2022/"
+     },
+     {
+      "date": "2026-12-03",
+      "item": "Santiment: wallets holding 10-10,000 BTC cut balances 1.04% in 30D to 13.58M BTC; 75,009 transactions >= $100k in the last week of Nov (10-month high)",
+      "tier": "S",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-whale-transactions-hit-10-113217871.html"
+     },
+     {
+      "date": "2026-12-03/04",
+      "item": "Arkham: 3,400 BTC (~$183M) moved from 68 addresses linked to a 2009 miner after > 16 years dormant; not Satoshi-tagged",
+      "tier": "S",
+      "url": "https://cryptobriefing.com/arkham-3400-bitcoin-moves-after-16-years"
+     },
+     {
+      "date": "2026-12-03",
+      "item": "Whale Alert: four ~17-year-dormant wallets moved 50 BTC each (200 BTC) from P2PK-format to P2WSH addresses; no exchange deposit established",
+      "tier": "S",
+      "url": "https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years"
+     },
+     {
+      "date": "2026-12-03",
+      "item": "Glassnode: ~$4bn realized losses on 03/12, the largest single day on record",
+      "tier": "S",
+      "url": "https://cryptonews.net/news/bitcoin/33853985/"
+     },
+     {
+      "date": "2026-12-01",
+      "item": "K33: little evidence of widespread long-term-holder selling; LTHs hold 80% of supply vs a record 84% in July",
+      "tier": "S",
+      "url": "https://www.fxstreet.com/cryptocurrencies/news/bitcoins-long-term-holders-show-little-panic-despite-50-price-decline-202612012111"
+     },
+     {
+      "date": "2026-12-04",
+      "item": "LTHs hold 46% of their supply at a loss, the highest share since 03/2019",
+      "tier": "S",
+      "url": "https://cryptobriefing.com/bitcoin-long-term-holders-46-percent-loss/"
+     },
+     {
+      "date": "2026-12-04",
+      "item": "Trump Media-linked wallet moved > 1,000 BTC (Arkham); a transfer is not proof of a sale",
+      "tier": "L",
+      "url": "https://thedefiant.io/converge/tradfi-and-fintech/trump-media-linked-wallet-moves-more-than-1-000-bitcoin"
+     },
+     {
+      "date": "2026-06-02",
+      "item": "Mt. Gox last moved coins on 02/06/2026 (10,422.65 BTC to a new wallet); no December move found",
+      "tier": "S",
+      "url": "https://www.coindesk.com/markets/2026/06/02/mt-gox-moves-10-422-bitcoin-worth-usd739-million-to-a-new-wallet-as-deadline-nears"
+     }
+    ],
+    "sub": {
+     "name": ">=1K whales ex-exch ex-ETF 30D (approx.)",
+     "value": 121870.57472331962,
+     "pct": 97.80915287244402,
+     "score": 2.0,
+     "unit": " BTC",
+     "note": "address-based; exchange (CM) and ETF (BGeo) stripped in code",
+     "tier": "S",
+     "asof": "02/12/2026"
+    },
+    "asof": "04/12/2026",
+    "asof_ts": "04/12/2026",
+    "resid_asof": "02/12/2026"
+   }
+  },
+  "M5": {
+   "etf": {
+    "asof": "02/12/2026",
+    "d1_btc": 5215.18835784,
+    "f5_btc": -23623.045323040005,
+    "f20_btc": -95420.79422365001,
+    "f60_btc": -87730.3761901,
+    "f5_usd": -1417371795.9993465,
+    "f20_usd": -6173658458.000446,
+    "f60_usd": -5279915632.206074,
+    "pct20": 0.5035971223021583,
+    "pct5": 2.887323943661972,
+    "med_20d_btc": 17288.868494719994,
+    "p05_20d_btc": -52790.38027677999,
+    "p95_20d_btc": 91574.6189090769,
+    "cum_net_since_launch_btc": 572330.7327712,
+    "issuance_same_window_btc": 12762.5,
+    "price_chg_same_window_pct": -26.80455608636072,
+    "divergence": "CONFIRMING (flows and price same sign)"
+   },
+   "etf_lead_days": [
+    {
+     "date": "02/12/2026",
+     "usd_m": 190.2,
+     "ibit_usd_m": null
+    },
+    {
+     "date": "03/12/2026",
+     "usd_m": -715.6,
+     "ibit_usd_m": null
+    },
+    {
+     "date": "04/12/2026",
+     "usd_m": -535.7,
+     "ibit_usd_m": -528.4
+    }
+   ],
+   "etf_nov_lead": {
+    "usd_b": -5.78,
+    "ibit_share_pct": 83
+   },
+   "ibit": {
+    "btc": 720403.42,
+    "pct_supply": 3.5803279490195004,
+    "asof": "04/12/2026",
+    "nav": 27.29,
+    "fee_pct": 0.25,
+    "prem_0312_pct": 0.5,
+    "btc_per_share": 0.00056575,
+    "net_assets": 34751894461,
+    "nav_implied_btc_px": 48236.85373398144,
+    "ibkr_last": 24.9,
+    "ibkr_ts_myt": "05/12/2026 08:59 MYT",
+    "btc_at_ibkr_ts": 43927.23,
+    "prem_vs_spot_at_ts_pct": 0.19382728265078253
+   },
+   "etf_total_lead": {
+    "btc": 1244309,
+    "asof": "20/11/2026",
+    "pct_supply": 6.184082649019775
+   },
+   "ibit_10q": 801033,
+   "strategy": {
+    "holdings": 852500,
+    "asof": "29/11/2026",
+    "avg_cost": 75424,
+    "shares_floor": 428672815,
+    "mstr_px": 61.06,
+    "mstr_ts_myt": "05/12/2026 08:59 MYT",
+    "btc_px_same_time": 43927.23,
+    "mcap": 26174762083.9,
+    "btc_nav": 37447963575.0,
+    "debt": 6753419000.0,
+    "pref": 13242842600.0,
+    "cash_reserve": 4520600000.0,
+    "ev": 41650423683.9,
+    "mnav_basic": 0.6989635639726506,
+    "mnav_ev": 1.112221325479646,
+    "leverage_claims_to_nav": 0.5339746061211554,
+    "btc_vs_avg_cost_pct": -39.768349596945264,
+    "pref_div_weekly_avg_m": 18.675,
+    "reserve_years": 4.655133353928535,
+    "btc_bought_4w": 3173,
+    "btc_bought_4w_avgpx": 68211.85092971951,
+    "mstr_shares_sold_4w": 6318208,
+    "strc_repurchased_4w_usd_m": 855.3,
+    "btc_sold_q3": 5552,
+    "notes": "No bitcoin sales reported in the four November 8-Ks. ATM sales between 26/10 and 01/11 not captured (8-K of 02/11 not read) -> share count is a floor."
+   },
+   "absorption": {
+    "window": "02/11/2026-29/11/2026",
+    "etf_btc": -92695.97991847001,
+    "strategy_btc": 3173.0,
+    "issuance_btc": 12306.25,
+    "ratio": -7.2745946099315395
+   },
+   "stablecoins": {
+    "total_usd": 240852906961.75,
+    "asof": "05/12/2026",
+    "chg30_pct": -3.1878675967077053,
+    "chg30_usd": -7930898314.25,
+    "pct": 4.760964045831687,
+    "usdt": 172332991209.55,
+    "usdc": 68519915752.2
+   },
+   "premia": {
+    "coinbase_bps": 2.960980022670423,
+    "usdt_usd": 0.99841,
+    "kimchi_vs_usdt_pct": 0.11926448522134869,
+    "kimchi_vs_fx_pct": 4.288695209915949,
+    "usdkrw_yahoo": 1322.7,
+    "asof_myt": "05/12/2026 17:12 MYT"
+   },
+   "sbr": "March-2025 EO: forfeited coins only, no-sale clause; zero confirmed open-market purchases; implementation stalled (custody/agency friction)",
+   "other_treasuries": [
+    {
+     "date": "2026-12-04",
+     "item": "Revised capital-allocation policy: may sell up to ~15% of BTC held (guideline, staged, mNAV-dependent); withdrew 100,000 BTC end-2026 target; no sale decided",
+     "tier": "S",
+     "url": "https://www.theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130",
+     "who": "Metaplanet"
+    },
+    {
+     "date": "2026-12-05",
+     "item": "Reported margin call on BTC-backed loan facility (unverified)",
+     "tier": "L",
+     "url": "https://finance.biggo.com/news/bc02c51e-5382-4468-bfd7-e0b6eb0f83ac",
+     "who": "Trump Media"
+    },
+    {
+     "date": "2026-11-12",
+     "item": "MSCI to exclude Strategy from its indexes; mNAV ~1.08x at the time",
+     "tier": "S",
+     "url": "https://www.coindesk.com/markets/2026/11/12/msci-is-dropping-strategy-from-its-index-and-the-exclusion-could-hit-its-bitcoin-buying-machine",
+     "who": "MSCI / Strategy"
+    }
+   ],
+   "subs": [
+    {
+     "name": "ETF net flow 20D",
+     "value": -95420.79422365001,
+     "pct": 0.5035971223021583,
+     "score": -2.0,
+     "unit": " BTC",
+     "note": "",
+     "tier": "S",
+     "asof": "02/12/2026"
+    },
+    {
+     "name": "ETF net flow 5D",
+     "value": -23623.045323040005,
+     "pct": 2.887323943661972,
+     "score": -2.0,
+     "unit": " BTC",
+     "note": "",
+     "tier": "S",
+     "asof": "02/12/2026"
+    },
+    {
+     "name": "Strategy basic mNAV",
+     "value": 0.6989635639726506,
+     "pct": null,
+     "score": -1.0,
+     "unit": "x",
+     "note": "structural buyer impaired below 1.0x",
+     "tier": "P",
+     "asof": "29/11/2026"
+    },
+    {
+     "name": "Absorption ratio 28D (ETF+Strategy)/issuance",
+     "value": -7.2745946099315395,
+     "pct": null,
+     "score": -2.0,
+     "unit": "x",
+     "note": "",
+     "tier": "P/S",
+     "asof": "29/11/2026"
+    },
+    {
+     "name": "Stablecoin supply 30D change (USDT+USDC)",
+     "value": -3.1878675967077053,
+     "pct": 4.760964045831687,
+     "score": -2.0,
+     "unit": "%",
+     "note": "",
+     "tier": "S",
+     "asof": "05/12/2026"
+    },
+    {
+     "name": "Coinbase premium",
+     "value": 2.960980022670423,
+     "pct": null,
+     "score": 0.0,
+     "unit": " bp",
+     "note": "vs OKX USDT x USDT/USD",
+     "tier": "P",
+     "asof": "05/12/2026"
+    },
+    {
+     "name": "Korea premium (vs USDT)",
+     "value": 0.11926448522134869,
+     "pct": null,
+     "score": 0.0,
+     "unit": "%",
+     "note": "Upbit",
+     "tier": "P",
+     "asof": "05/12/2026"
+    }
+   ],
+   "score": -1.2857142857142858
+  },
+  "M6": {
+   "venues": [
+    {
+     "venue": "OKX BTC-USDT-SWAP",
+     "margin": "stable",
+     "rate": -2.91387877945e-05,
+     "r24": 1.240761777506667e-05,
+     "per_h": 8,
+     "oi": 1516159928.0854046,
+     "ann_pct": -3.19069726349775,
+     "ann24_pct": 1.3586341463698004
+    },
+    {
+     "venue": "OKX BTC-USD-SWAP",
+     "margin": "coin",
+     "rate": 4.615590121e-07,
+     "r24": 6.621728838300001e-05,
+     "per_h": 8,
+     "oi": 637708070.0,
+     "ann_pct": 0.05054071182495,
+     "ann24_pct": 7.2507930779385
+    },
+    {
+     "venue": "Deribit BTC-PERPETUAL",
+     "margin": "coin",
+     "rate": -0.0001010023018110753,
+     "r24": -5.971971290592998e-05,
+     "per_h": 1,
+     "oi": 1012671900.0,
+     "ann_pct": -88.47801638650196,
+     "ann24_pct": -52.31446850559466
+    },
+    {
+     "venue": "Kraken PF_XBTUSD",
+     "margin": "stable",
+     "rate": 1.0235216666667e-05,
+     "r24": 1.0891643229166626e-05,
+     "per_h": 1,
+     "oi": 102636648.38539551,
+     "ann_pct": 8.966049800000292,
+     "ann24_pct": 9.541079468749963
+    },
+    {
+     "venue": "Hyperliquid BTC",
+     "margin": "stable",
+     "rate": 1.25e-05,
+     "r24": 1.25e-05,
+     "per_h": 1,
+     "oi": 2360317647.1755404,
+     "note": "current only",
+     "ann_pct": 10.950000000000001,
+     "ann24_pct": 10.950000000000001
+    }
+   ],
+   "funding_ow_ann_pct": -3.458366415306846,
+   "funding_ow_now_pct": -12.015085585337637,
+   "funding_hist": {
+    "okx_7d": 4.1643245127099995,
+    "okx_30d": 3.5438449501178915,
+    "okx_min_hist": -7.029858785251199,
+    "okx_hist_from": "02/09/2026",
+    "okx_pct_now": 3.368794326241135,
+    "kraken_7d": 7.183404362755114,
+    "deribit_7d": -13.393684994989712
+   },
+   "cg_lead": {
+    "oi_usd": 30373131604.89,
+    "funding_ow_ann_pct_assumed_8h": -0.33372340617919677,
+    "tickers": 33
+   },
+   "oi_perp_5v": 5629494193.64634,
+   "oi_known_total": 10399479742.17434,
+   "oi_known_pct_mcap": 1.137691024532809,
+   "okx_fut_oi": 129034640.0,
+   "deribit_fut_oi": 822660630.0,
+   "cme_oi_usd": 3818290278.528,
+   "coin_margined": 2602075240.0,
+   "stable_margined": 3979114223.6463404,
+   "okx_oi_mcap_pct": 0.31422643296316205,
+   "okx_oi_mcap_pctile_180d": 99.72222222222223,
+   "cme_basis": [
+    {
+     "contract": "MBTZ6",
+     "fut": 44915.0,
+     "spot": 44791.6,
+     "days": 19.34769675925926,
+     "basis_pct": 0.27549808446227786,
+     "ann_pct": 5.197352536580757,
+     "oi": 19115,
+     "stale": false,
+     "ts_myt": "05/12/2026 15:39 MYT"
+    },
+    {
+     "contract": "MBTF7",
+     "fut": 45490.0,
+     "spot": 44964.91,
+     "days": 55.34974537037037,
+     "basis_pct": 1.1677772734338676,
+     "ann_pct": 7.700825034536369,
+     "oi": 656,
+     "stale": false,
+     "ts_myt": "05/12/2026 15:36 MYT"
+    }
+   ],
+   "cme_ann_used": 7.700825034536369,
+   "cot": {
+    "date": "01/12/2026",
+    "oi_btc": 84049.4,
+    "lev_net_btc": -4516.1,
+    "lev_net_chg_1w": 459.7999999999993,
+    "am_net_btc": 4612.7,
+    "dealer_net_btc": 6075.2,
+    "lev_net_pct_3y": 99.68152866242038,
+    "basis_trade_signature": true
+   },
+   "tenors": {
+    "7D": {
+     "exp": "11/12/2026",
+     "days": 5.9495481018518515,
+     "F": 44885.66,
+     "atm_iv": 113.193058,
+     "c25": 106.0457675356838,
+     "p25": 131.73037487597458,
+     "skew": 25.68460734029079,
+     "oi_c": 13585.1,
+     "oi_p": 13739.499999999996,
+     "pc": 1.0113653929672948,
+     "max_pain": 57000.0
+    },
+    "30D": {
+     "exp": "25/12/2026",
+     "days": 19.949548101851853,
+     "F": 44947.52,
+     "atm_iv": 95.04172480000001,
+     "c25": 84.65831351216463,
+     "p25": 109.13717788469783,
+     "skew": 24.478864372533206,
+     "oi_c": 114091.09999999998,
+     "oi_p": 85952.4,
+     "pc": 0.7533663887893097,
+     "max_pain": 65000.0
+    },
+    "90D": {
+     "exp": "26/02/2027",
+     "days": 82.94954810185186,
+     "F": 44996.66,
+     "atm_iv": 81.1830728,
+     "c25": 72.24683609385914,
+     "p25": 90.1977959307783,
+     "skew": 17.950959836919157,
+     "oi_c": 4750.8,
+     "oi_p": 4072.5,
+     "pc": 0.8572240464763828,
+     "max_pain": 54000.0
+    },
+    "180D": {
+     "exp": "25/06/2027",
+     "days": 201.94954810185186,
+     "F": 45509.05,
+     "atm_iv": 77.69565599999999,
+     "c25": 70.65555152103128,
+     "p25": 83.20901104879529,
+     "skew": 12.553459527764,
+     "oi_c": 14328.3,
+     "oi_p": 12318.7,
+     "pc": 0.8597460968851853,
+     "max_pain": 65000.0
+    }
+   },
+   "next_expiry": {
+    "exp": "25/12/2026",
+    "days": 19.949548101851853,
+    "F": 44947.52,
+    "atm_iv": 95.04172480000001,
+    "c25": 84.65831351216463,
+    "p25": 109.13717788469783,
+    "skew": 24.478864372533206,
+    "oi_c": 114091.09999999998,
+    "oi_p": 85952.4,
+    "pc": 0.7533663887893097,
+    "max_pain": 65000.0
+   },
+   "pc_all": 0.8057052390012927,
+   "oi_walls": {
+    "puts": [
+     {
+      "strike": 50000.0,
+      "oi_btc": 11285.699999999999,
+      "share_pct": 10.127289940191227
+     },
+     {
+      "strike": 40000.0,
+      "oi_btc": 9593.7,
+      "share_pct": 8.60896368849186
+     },
+     {
+      "strike": 45000.0,
+      "oi_btc": 8795.7,
+      "share_pct": 7.892873647796768
+     },
+     {
+      "strike": 60000.0,
+      "oi_btc": 7581.9,
+      "share_pct": 6.803663006950023
+     }
+    ],
+    "calls": [
+     {
+      "strike": 60000.0,
+      "oi_btc": 9921.5,
+      "share_pct": 6.943705698576756
+     },
+     {
+      "strike": 80000.0,
+      "oi_btc": 8343.7,
+      "share_pct": 5.839459480644548
+     },
+     {
+      "strike": 62000.0,
+      "oi_btc": 6590.0,
+      "share_pct": 4.612107096066202
+     },
+     {
+      "strike": 100000.0,
+      "oi_btc": 6407.6,
+      "share_pct": 4.48445181012956
+     }
+    ],
+    "window": "Deribit expiries <= 35 days"
+   },
+   "term": [
+    {
+     "inst": "BTC-7DEC26",
+     "days": 1.949525300925926,
+     "mark": 44932.47,
+     "basis_pct": -0.23639543914666383,
+     "ann_pct": -44.259151316246886,
+     "oi_usd": 20124410
+    },
+    {
+     "inst": "BTC-8DEC26",
+     "days": 2.949525300925926,
+     "mark": 44913.82,
+     "basis_pct": -0.27780405133869257,
+     "ann_pct": -34.37789759145019,
+     "oi_usd": 2346960
+    },
+    {
+     "inst": "BTC-9DEC26",
+     "days": 3.9495253009259255,
+     "mark": 44904.81,
+     "basis_pct": -0.2978089626443303,
+     "ann_pct": -27.522363596378764,
+     "oi_usd": 0
+    },
+    {
+     "inst": "BTC-11DEC26",
+     "days": 5.9495253009259255,
+     "mark": 44886.5,
+     "basis_pct": -0.3384626725229323,
+     "ann_pct": -20.764492833007015,
+     "oi_usd": 37472200
+    },
+    {
+     "inst": "BTC-18DEC26",
+     "days": 12.949525300925925,
+     "mark": 44913.5,
+     "basis_pct": -0.2785145476336792,
+     "ann_pct": -7.850311692817351,
+     "oi_usd": 10250810
+    },
+    {
+     "inst": "BTC-25DEC26",
+     "days": 19.949525300925927,
+     "mark": 44948.36,
+     "basis_pct": -0.20111485749887414,
+     "ann_pct": -3.679632566679769,
+     "oi_usd": 312518020
+    },
+    {
+     "inst": "BTC-29JAN27",
+     "days": 54.94952530092592,
+     "mark": 44932.42,
+     "basis_pct": -0.23650645419276417,
+     "ann_pct": -1.5709845591496734,
+     "oi_usd": 43781780
+    },
+    {
+     "inst": "BTC-26FEB27",
+     "days": 82.94952530092593,
+     "mark": 44997.57,
+     "basis_pct": -0.09185384913589223,
+     "ann_pct": -0.4041813960112732,
+     "oi_usd": 8676570
+    },
+    {
+     "inst": "BTC-26MAR27",
+     "days": 110.94952530092593,
+     "mark": 45117.74,
+     "basis_pct": 0.17495971263976617,
+     "ann_pct": 0.5755797056391886,
+     "oi_usd": 168660270
+    },
+    {
+     "inst": "BTC-25JUN27",
+     "days": 201.94952530092596,
+     "mark": 45518.0,
+     "basis_pct": 1.0636573596092491,
+     "ann_pct": 1.9224354980724274,
+     "oi_usd": 90994920
+    },
+    {
+     "inst": "BTC-24SEP27",
+     "days": 292.9495253009259,
+     "mark": 45983.94,
+     "basis_pct": 2.09818437112419,
+     "ann_pct": 2.6142295150457744,
+     "oi_usd": 98372040
+    }
+   ],
+   "structure": "BACKWARDATION",
+   "dvol": {
+    "close": 132.15,
+    "date": "04/12/2026",
+    "high_completed_bar": 139.31,
+    "forming": 96.57,
+    "pct": 99.95833333333334,
+    "chg30": 94.09,
+    "hist_from": "23/08/2023"
+   },
+   "subs": [
+    {
+     "name": "Funding OI-weighted 24h (5 venues)",
+     "value": -3.458366415306846,
+     "pct": null,
+     "score": 1.0,
+     "unit": "% ann",
+     "note": "",
+     "tier": "P",
+     "asof": null
+    },
+    {
+     "name": "CME basis (annualised)",
+     "value": 7.700825034536369,
+     "pct": null,
+     "score": 0.0,
+     "unit": "%",
+     "note": "",
+     "tier": "P",
+     "asof": null
+    },
+    {
+     "name": "OI / mcap (OKX, 180D pct)",
+     "value": 0.31422643296316205,
+     "pct": 99.72222222222223,
+     "score": 1.0,
+     "unit": "%",
+     "note": "OKX-only history; high OI with negative funding = crowded short",
+     "tier": "P",
+     "asof": null
+    },
+    {
+     "name": "25d skew ~30D (put - call)",
+     "value": 24.478864372533206,
+     "pct": null,
+     "score": 2.0,
+     "unit": " vol",
+     "note": "",
+     "tier": "P",
+     "asof": null
+    },
+    {
+     "name": "DVOL percentile",
+     "value": 132.15,
+     "pct": 99.95833333333334,
+     "score": 1.0,
+     "unit": "",
+     "note": "",
+     "tier": "P",
+     "asof": null
+    },
+    {
+     "name": "Term structure (Deribit front)",
+     "value": -7.850311692817351,
+     "pct": null,
+     "score": 1.0,
+     "unit": "% ann",
+     "note": "BACKWARDATION",
+     "tier": "P",
+     "asof": null
+    }
+   ],
+   "liq_clusters": "N/A (CoinGlass is lead-only and was not pulled)",
+   "okx_ls_ratio": 2.5,
+   "okx_taker_buy_sell": 0.9745106353243226,
+   "score": 1.0
+  },
+  "M7": {
+   "net_liq_usd": 5774197000000.0,
+   "net_liq_date": "02/12/2026",
+   "net_liq_13w_pct": 0.09452664219455897,
+   "net_liq_13w_usd": 5453000000.0,
+   "m2_proxy_usd_bn": 42054.4718743,
+   "m2_proxy_date": "10/2026",
+   "m2_yoy": 3.2227964216609006,
+   "m2_leadlag": {
+    "0W": 0.48,
+    "1W": 0.48,
+    "2W": 0.479,
+    "3W": 0.477,
+    "4W": 0.474,
+    "5W": 0.471,
+    "6W": 0.468,
+    "7W": 0.464,
+    "8W": 0.459,
+    "9W": 0.453,
+    "10W": 0.447,
+    "11W": 0.439,
+    "12W": 0.43
+   },
+   "m2_best_lag_w": 1,
+   "m2_best_corr": 0.48028150787291096,
+   "dxy": 104.945,
+   "dxy_date": "04/12/2026",
+   "dxy_60d_pct": 5.9044947221829736,
+   "real10y": 2.95,
+   "real10y_date": "03/12/2026",
+   "real10y_60d_bp": 52.0,
+   "ust2y": 4.86,
+   "effr": 3.89,
+   "ust10y": 5.08,
+   "be10y": 2.11,
+   "rate_path_bp": 97.00000000000001,
+   "fedwatch_lead": {
+    "value": 94,
+    "move": "+25bp",
+    "asof": "2026-12-04",
+    "tier": "L",
+    "url": "https://www.bitrue.com/blog/fed-rate-hike-december-2026"
+   },
+   "fed_target": "3.75-4.00%",
+   "nfp": {
+    "value_k": -6,
+    "consensus_k": 85,
+    "ur_pct": 4.0,
+    "ahe_yoy_pct": 3.0,
+    "tier": "P",
+    "url": "https://www.bls.gov/news.release/empsit.htm"
+   },
+   "corr": {
+    "QQQ": {
+     "c60": 0.5230418573639047,
+     "c120": 0.4195551631392616,
+     "beta120": 0.6974320567662444
+    },
+    "SPX": {
+     "c60": 0.5311370415572602,
+     "c120": 0.45300951228855635,
+     "beta120": 1.2512638269628842
+    },
+    "SOX": {
+     "c60": 0.456720537140871,
+     "c120": 0.3256459122936145,
+     "beta120": 0.241072910131532
+    },
+    "GOLD": {
+     "c60": 0.13711747560301454,
+     "c120": 0.3283815726318765,
+     "beta120": 0.5907452494061105
+    },
+    "DXY": {
+     "c60": 0.018267846277957887,
+     "c120": -0.20087185312990957,
+     "beta120": -1.946359445869991
+    },
+    "ETH": {
+     "c60": 0.8616007167078398,
+     "c120": 0.8721641083656478,
+     "beta120": 0.754139634420652
+    }
+   },
+   "regime": "IDIOSYNCRATIC",
+   "calendar": [
+    {
+     "date": "09/12/2026",
+     "event": "FOMC decision (+SEP); +25bp hike ~94% priced",
+     "tier": "P/L"
+    },
+    {
+     "date": "10/12/2026",
+     "event": "US CPI (Nov)",
+     "tier": "P"
+    },
+    {
+     "date": "24/12/2026",
+     "event": "CME Dec BTC futures last trade (MBTZ6)",
+     "tier": "P"
+    },
+    {
+     "date": "25/12/2026",
+     "event": "Deribit quarterly expiry (BTC-25DEC26, 08:00 UTC)",
+     "tier": "P"
+    },
+    {
+     "date": "03/01/2027",
+     "event": "119th Congress ends - CLARITY Act lapses if not passed",
+     "tier": "S"
+    },
+    {
+     "date": "13/01/2027",
+     "event": "US CPI (Dec)",
+     "tier": "P"
+    },
+    {
+     "date": "18/01/2027",
+     "event": "GENIUS Act + OCC rule effective",
+     "tier": "P"
+    },
+    {
+     "date": "27/01/2027",
+     "event": "FOMC decision",
+     "tier": "P"
+    },
+    {
+     "date": "17/03/2027",
+     "event": "FOMC decision",
+     "tier": "P"
+    },
+    {
+     "date": "26/03/2027",
+     "event": "Deribit quarterly expiry (BTC-26MAR27)",
+     "tier": "P"
+    },
+    {
+     "date": "28/04/2027",
+     "event": "FOMC decision (federalreserve.gov calendar)",
+     "tier": "P"
+    },
+    {
+     "date": "09/06/2027",
+     "event": "FOMC decision (federalreserve.gov calendar)",
+     "tier": "P"
+    },
+    {
+     "date": "28/07/2027",
+     "event": "FOMC decision (federalreserve.gov calendar)",
+     "tier": "P"
+    },
+    {
+     "date": "15/09/2027",
+     "event": "FOMC decision (federalreserve.gov calendar)",
+     "tier": "P"
+    },
+    {
+     "date": "27/10/2027",
+     "event": "FOMC decision (federalreserve.gov calendar)",
+     "tier": "P"
+    },
+    {
+     "date": "17/11/2027",
+     "event": "FOMC decision (federalreserve.gov calendar)",
+     "tier": "P"
+    }
+   ],
+   "event_flag": [
+    "FOMC decision 09/12/2026 (3 US sessions)"
+   ],
+   "subs": [
+    {
+     "name": "Fed net liquidity 13W change",
+     "value": 0.09452664219455897,
+     "pct": 58.81226053639846,
+     "score": 0.4406130268199231,
+     "unit": "%",
+     "note": "WALCL - TGA - RRP",
+     "tier": "P",
+     "asof": "02/12/2026"
+    },
+    {
+     "name": "Global M2 proxy YoY (US+EZ, partial)",
+     "value": 3.2227964216609006,
+     "pct": 37.30769230769231,
+     "score": -0.6346153846153847,
+     "unit": "%",
+     "note": "CN/JP/UK missing",
+     "tier": "P",
+     "asof": "01/10/2026"
+    },
+    {
+     "name": "DXY 60D change",
+     "value": 5.9044947221829736,
+     "pct": 93.89580093312597,
+     "score": -2.0,
+     "unit": "%",
+     "note": "",
+     "tier": "P",
+     "asof": "04/12/2026"
+    },
+    {
+     "name": "10Y real yield 60D change",
+     "value": 52.0,
+     "pct": 83.69391025641025,
+     "score": -1.6846955128205123,
+     "unit": " bp",
+     "note": "",
+     "tier": "P",
+     "asof": "03/12/2026"
+    },
+    {
+     "name": "Rate path (2Y - EFFR)",
+     "value": 97.00000000000001,
+     "pct": null,
+     "score": -1.0,
+     "unit": " bp",
+     "note": "",
+     "tier": "P",
+     "asof": "03/12/2026"
+    }
+   ],
+   "score": -0.9757395741231948
+  },
+  "M8": {
+   "regulation": [
+    {
+     "item": "US market structure (CLARITY Act)",
+     "status": "STALLED: Senate cloture failed 49-50 on 15/09/2026; motion to reconsider pending; lapses with the 119th Congress (03/01/2027) if not passed",
+     "date": "2026-11-26",
+     "tier": "S",
+     "url": "https://www.americanbanker.com/news/crypto-market-structure-bill-fails-in-senate-vote-49-50"
+    },
+    {
+     "item": "Stablecoin law (GENIUS Act)",
+     "status": "OCC final rule issued 21/10/2026 (Bulletin 2026-50); Act + rule effective 18/01/2027; other agencies' rules pending",
+     "date": "2026-10-21",
+     "tier": "P",
+     "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-92.html"
+    },
+    {
+     "item": "US Strategic Bitcoin Reserve",
+     "status": "March-2025 EO: forfeited coins only, no-sale clause; zero confirmed open-market purchases; implementation stalled (custody/agency friction)",
+     "date": "2026",
+     "tier": "S",
+     "url": "https://www.bit.com/knowledge-hub/us-strategic-bitcoin-reserve"
+    },
+    {
+     "item": "Basel crypto standard (SCO60)",
+     "status": "In force 01/01/2026 (Group 2b = 1,250% RW; 2% Tier-1 cap); expedited targeted review announced 25/02/2026; update expected by end-2026; no amended text published",
+     "date": "2026-02-25",
+     "tier": "P",
+     "url": "https://www.bis.org/media-releases/20260225-basel-committee-discusses-recent-market-developments-and-targeted-review-cryptoasset-standard"
+    },
+    {
+     "item": "Post-quantum (NSA/CISA/ONCD, NIST)",
+     "status": "NSA advisory 02/12/2026 to accelerate PQC; joint statement: no immediate widespread threat; NIST stands by ML-KEM/ML-DSA",
+     "date": "2026-12-02",
+     "tier": "S",
+     "url": "https://cyberscoop.com/nsa-post-quantum-cryptography-advisory/"
+    },
+    {
+     "item": "Malaysia SC",
+     "status": "ETF Guidelines revision effective 02/03/2026 enables digital-currency ETFs; first spot BTC ETF (Halogen, Shariah) listed on Bursa 02/12/2026; Recognized Markets guidelines 14th revision 20/05/2026",
+     "date": "2026-12-02",
+     "tier": "S",
+     "url": "https://www.blockhead.co/2026/12/03/malaysia-lists-its-first-spot-bitcoin-etf-on-wednesday/"
+    }
+   ],
+   "tails": [
+    {
+     "tail": "Quantum risk to exposed public keys",
+     "prob": "L (event) / M (narrative)",
+     "impact": "H",
+     "trigger": "Credible large-scale CRQC demo or agency timeline pulled forward",
+     "warning": "Movement of P2PK / reused-address coins; BIP-360 progress",
+     "now": "6.04M BTC exposed (S, 05/2026); NSA PQC advisory 02/12; AI-break claims unverified (fact check below)"
+    },
+    {
+     "tail": "Treasury-company forced selling",
+     "prob": "H",
+     "impact": "H",
+     "trigger": "mNAV < 1 with debt/pref obligations, margin calls, index exclusion",
+     "warning": "Strategy mNAV, 8-K BTC sales, peers' sale policies",
+     "now": "Strategy basic mNAV 0.70x; Metaplanet 15% sale policy (S); Trump Media margin call (L)"
+    },
+    {
+     "tail": "ETF outflow cascade",
+     "prob": "H",
+     "impact": "M",
+     "trigger": "20D outflows below the 5th percentile while price breaks support",
+     "warning": "ETF 5D/20D flows, IBIT discount to NAV",
+     "now": "20D -95,421 BTC (pct 1), 5D -23,623 BTC"
+    },
+    {
+     "tail": "Stablecoin depeg",
+     "prob": "L",
+     "impact": "H",
+     "trigger": "USDT/USDC trades < 0.99 for > 24h or redemption halt",
+     "warning": "Kraken USDT/USD, supply 30D change",
+     "now": "USDT/USD 0.9984; supply 30D -3.19%"
+    },
+    {
+     "tail": "Exchange / custodian failure",
+     "prob": "L",
+     "impact": "H",
+     "trigger": "Withdrawal halts, proof-of-reserve gaps",
+     "warning": "Exchange net flows, Coinbase premium, stablecoin flight",
+     "now": "No primary-source event in window"
+    },
+    {
+     "tail": "Hashrate concentration / mining shock",
+     "prob": "L",
+     "impact": "M",
+     "trigger": "Top-2 pools > 51%, regional ban or grid event",
+     "warning": "Pool shares, hash ribbon",
+     "now": "Top-2 pools 46.5% of 1W blocks (Foundry USA, AntPool); ribbon CAPITULATION"
+    },
+    {
+     "tail": "Government / estate coin sales",
+     "prob": "L",
+     "impact": "M",
+     "trigger": "Transfers from seized-coin wallets or Mt Gox estate to exchanges",
+     "warning": "Known-wallet movements (news tier this run)",
+     "now": "Mt Gox 34,388 BTC left (L); US EO no-sale clause (S)"
+    }
+   ],
+   "quantum": {
+    "verdict": "NOT VALID as a present threat: no public evidence that ECDSA/Schnorr on secp256k1 or SHA-256 has been broken or weakened; the AI claims are rumours or unverified; the real items are policy (NSA PQC push) and a long-dated quantum risk to exposed public keys.",
+    "claims": [
+     {
+      "date": "2026-11-15/24",
+      "item": "X rumours that an AI lab 'cracked ECDSA' (first post 15/11), escalating to fast-factoring and 'P=NP' claims; no evidence or named witness (traced by Galaxy Research)",
+      "status": "UNSUPPORTED",
+      "tier": "L",
+      "url": "https://www.bitkub.com/en/blog/did-ai-break-bitcoin-security-the-viral-rumor-explained-BtYWpLvnrAoIEJNQKo3gDB"
+     },
+     {
+      "date": "2026-11-28",
+      "item": "Guardian (via explainer): no AI company announced an encryption breakthrough; neither Anthropic nor OpenAI reported breaking any digital-signature standard",
+      "status": "NO EVIDENCE",
+      "tier": "L",
+      "url": "https://www.bitkub.com/en/blog/did-ai-break-bitcoin-security-the-viral-rumor-explained-BtYWpLvnrAoIEJNQKo3gDB"
+     },
+     {
+      "date": "2026-11 (end)",
+      "item": "Anthropic published four papers on lattice cryptography (the maths behind post-quantum standards) describing an attack on paper only; the company said no real-world impact on systems currently in use",
+      "status": "THEORETICAL; lattice, not Bitcoin's curve",
+      "tier": "S",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/ai-encryption-rumor-faded-fast-005802555.html"
+     },
+     {
+      "date": "2026-12-02",
+      "item": "NSA advisory: national-security systems to accelerate post-quantum migration; joint NSA/CISA/ONCD statement: no immediate, widespread threat; NIST stands by ML-KEM/ML-DSA; Bitcoin not mentioned",
+      "status": "POLICY, not a break",
+      "tier": "S",
+      "url": "https://cyberscoop.com/nsa-post-quantum-cryptography-advisory/"
+     },
+     {
+      "date": "2026-12-04",
+      "item": "Martin Shkreli claimed 'OpenAI disclosed P=BQP to intelligence community' and a 'practical break' of P-256; no proof published, OpenAI did not comment; P-256 is a different curve from Bitcoin's secp256k1",
+      "status": "UNVERIFIED",
+      "tier": "S",
+      "url": "https://interestingengineering.com/ai-robotics/openai-p-bqp-unverified-claim-bitcoin-quantum-security"
+     },
+     {
+      "date": "2026-11",
+      "item": "Cloudflare CEO: its post-quantum encryption may turn out to be 'post-AI cryptography'",
+      "status": "COMMENTARY",
+      "tier": "L",
+      "url": "https://www.tikr.com/blog/cloudflares-ceo-says-its-post-quantum-encryption-may-really-be-post-ai-cryptography"
+     },
+     {
+      "date": "2026-11-19",
+      "item": "IOSCO final report: 'Practical quantum computers capable of compromising widely used cryptography do not yet exist'; cryptographically relevant quantum computer plausible 2030-2035; no binding deadlines",
+      "status": "REGULATOR VIEW",
+      "tier": "S",
+      "url": "https://www.tftc.io/iosco-quantum-risk-report-bitcoin-bip-360-post-quantum"
+     }
+    ],
+    "estimates": [
+     {
+      "source": "Webber et al. (2022)",
+      "date": "2022",
+      "physical": "13M (1-day attack) / 317M (1-hour)",
+      "logical": "N/A",
+      "runtime": "1 day / 1 hour",
+      "note": "older surface-code baseline",
+      "tier": "S",
+      "url": "https://coin360.com/news/bitcoin-moves-toward-post-quantum-defense-with-bip-360-as-coin-shares-says-only-10-230-btc-face-near-term-risk",
+      "phys_n": 13000000,
+      "gap_x": 123809.52380952382
+     },
+     {
+      "source": "Google Quantum AI",
+      "date": "03/2026",
+      "physical": "< 500,000",
+      "logical": "< 1,200 (secondhand)",
+      "runtime": "~9 min with precomputation (secondhand)",
+      "note": "superconducting; figures via press coverage, paper not read here",
+      "tier": "S/L",
+      "url": "https://www.tftc.io/iosco-quantum-risk-report-bitcoin-bip-360-post-quantum",
+      "phys_n": 500000,
+      "gap_x": 4761.9047619047615
+     },
+     {
+      "source": "IonQ (company claim)",
+      "date": "08/09/2026",
+      "physical": "19,397",
+      "logical": "1,457",
+      "runtime": "25.7 days per attempt",
+      "note": "trapped-ion, qLDPC; 39M logical Toffoli gates; circuits withheld",
+      "tier": "S",
+      "url": "https://thequantuminsider.com/2026/09/08/ionq-estimates-20000-qubit-machine-could-break-bitcoin-secp256k1-26-days/",
+      "phys_n": 19397,
+      "gap_x": 184.73333333333332
+     },
+     {
+      "source": "Alice & Bob et al.",
+      "date": "29/10/2026",
+      "physical": "~29,600 cat qubits",
+      "logical": "N/A",
+      "runtime": "~62 minutes",
+      "note": "assumes negligible bit-flip errors; theoretical",
+      "tier": "S",
+      "url": "https://incrypted.com/en/scientists-estimated-potential-break-of-bitcoins-cryptography-by-quantum-computer-in-62-minutes/",
+      "phys_n": 29600,
+      "qubit_type": "cat qubits (not like-for-like with surface-code qubits)",
+      "gap_x": 281.9047619047619
+     }
+    ],
+    "hardware": [
+     {
+      "item": "Google Willow: 105 physical qubits (largest named in sources)",
+      "tier": "S",
+      "url": "https://coin360.com/news/bitcoin-moves-toward-post-quantum-defense-with-bip-360-as-coin-shares-says-only-10-230-btc-face-near-term-risk",
+      "qubits": 105
+     },
+     {
+      "item": "IonQ roadmap: 10,000-physical-qubit fault-tolerant system in 2027 (company claim)",
+      "tier": "S",
+      "url": "https://thequantuminsider.com/2026/09/08/ionq-estimates-20000-qubit-machine-could-break-bitcoin-secp256k1-26-days/"
+     }
+    ],
+    "hw_max_qubits": 105,
+    "exposed": [
+     {
+      "item": "Glassnode: 6.04M BTC in addresses with exposed public keys (P2PK, reused addresses, Taproot key-path)",
+      "asof": "2026-05",
+      "tier": "S",
+      "url": "https://cryptobriefing.com/bitcoin-quantum-security-6-million-coins-exposed/",
+      "btc": 6040000,
+      "pct_lo": 30.01815401164778,
+      "pct_hi": 30.01815401164778,
+      "usd_lo": 274391884800.00003,
+      "usd_hi": 274391884800.00003,
+      "large_pct": null
+     },
+     {
+      "item": "BIP-361 text: 6.5-6.9M BTC (>34% of supply) with exposed keys",
+      "asof": "2026-03-01",
+      "tier": "S",
+      "url": "https://www.tftc.io/iosco-quantum-risk-report-bitcoin-bip-360-post-quantum",
+      "btc_lo": 6500000,
+      "btc_hi": 6900000,
+      "pct_lo": 32.30430481385936,
+      "pct_hi": 34.292262033173785,
+      "usd_lo": 295289280000.0,
+      "usd_hi": 313460928000.0,
+      "large_pct": null
+     },
+     {
+      "item": "CoinShares: 1.63M BTC in P2PK-type exposed addresses, of which only 10,230 BTC sit in addresses >= 100 BTC (~7,000 in 100-1,000 BTC; ~3,230 in 1,000-10,000 BTC)",
+      "asof": "2026-02-14",
+      "tier": "S",
+      "url": "https://coin360.com/news/bitcoin-moves-toward-post-quantum-defense-with-bip-360-as-coin-shares-says-only-10-230-btc-face-near-term-risk",
+      "btc": 1630000,
+      "btc_large": 10230,
+      "pct_lo": 8.100925668706271,
+      "pct_hi": 8.100925668706271,
+      "usd_lo": 74049465600.0,
+      "usd_hi": 74049465600.0,
+      "large_pct": 0.05084200588396636
+     }
+    ],
+    "sha256": {
+     "item": "Grover's algorithm gives at most a square-root speed-up on SHA-256 preimage search; fault-tolerance overhead erases it at Bitcoin scale, so mining and hash-based addresses are not the weak point",
+     "tier": "S",
+     "urls": [
+      "https://arxiv.org/abs/2603.25519",
+      "https://arxiv.org/pdf/1711.04235"
+     ],
+     "url": "https://arxiv.org/abs/2603.25519"
+    },
+    "mitigation": [
+     {
+      "item": "BIP-360 (P2MR: Taproot without the key-path spend)",
+      "status": "Draft; merged into the BIPs repo 11-13/02/2026; not activated",
+      "tier": "S",
+      "url": "https://www.tftc.io/iosco-quantum-risk-report-bitcoin-bip-360-post-quantum"
+     },
+     {
+      "item": "BIP-361 (post-quantum migration, legacy-signature sunset)",
+      "status": "Draft; published 14/04/2026; deployment pending a post-quantum signature scheme",
+      "tier": "S",
+      "url": "https://www.tftc.io/iosco-quantum-risk-report-bitcoin-bip-360-post-quantum"
+     },
+     {
+      "item": "Post-quantum signature proposals",
+      "status": "Contributors pledged drafts by end-01/2027; no scheme adopted",
+      "tier": "L",
+      "url": "https://spendnode.io/blog/bitcoin-s-post-quantum-push-targets-january-proposals"
+     },
+     {
+      "item": "Owner-side hygiene: four ~17-year-dormant wallets moved 50 BTC each from P2PK-format to new P2WSH addresses on 03/12/2026",
+      "status": "No exchange deposit established",
+      "tier": "S",
+      "url": "https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years"
+     }
+    ],
+    "threat": [
+     {
+      "what": "P2PK outputs (early-era coins; public key sits on-chain)",
+      "window": "At rest: any time once a large enough machine exists",
+      "exposure": "1.92M P2PK + 4.12M reused-address (Glassnode, S, 05/2026)"
+     },
+     {
+      "what": "Reused addresses / Taproot key-path (public key already revealed)",
+      "window": "At rest",
+      "exposure": "inside the exposed-supply estimates below"
+     },
+     {
+      "what": "Never-reused hashed addresses (P2PKH, P2WPKH, P2SH)",
+      "window": "Only while a spend waits in the mempool (minutes)",
+      "exposure": "needs a break inside one block interval; published estimates run from minutes (theory) to 25.7 days"
+     },
+     {
+      "what": "Mining / SHA-256 proof of work",
+      "window": "n/a",
+      "exposure": "Grover gives at most a square-root speed-up; not a practical attack (S)"
+     },
+     {
+      "what": "'Encryption'",
+      "window": "n/a",
+      "exposure": "Bitcoin does not encrypt coins: it uses signatures (ECDSA/Schnorr on secp256k1) and hashes (SHA-256)"
+     }
+    ],
+    "supply": 20121157.34250791
+   },
+   "drivers": [
+    {
+     "date": "2026-12-02",
+     "item": "NSA advisory: National Security Systems to accelerate post-quantum cryptography transition; joint NSA/CISA/ONCD statement: no immediate, widespread threat; NIST remains confident in its PQC standards",
+     "tier": "S",
+     "url": "https://www.cbsnews.com/news/bitcoin-cryptography-ai-nsa-warning/"
+    },
+    {
+     "date": "2026-12-03/04",
+     "item": "US spot ETF outflows -715.6m (03/12) and -535.7m (04/12)",
+     "tier": "L",
+     "url": "https://en.coin-turk.com/us-spot-bitcoin-etfs-see-535-7-million-outflow-528-4-million-pulled-from-ibit/"
+    },
+    {
+     "date": "2026-12-04",
+     "item": "Nov NFP -6k vs ~+80-90k consensus; UR 4.0%; AHE +3.0% y/y (BLS)",
+     "tier": "P",
+     "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+    },
+    {
+     "date": "2026-12-04/05",
+     "item": "24h liquidations ~$3.6-4.2bn across crypto (CoinGlass via news)",
+     "tier": "L",
+     "url": "https://www.cryptotimes.io/2026/12/05/bitcoin-price-crash-btc-plunges-17-to-43k-as-quantum-panic-3-79b-liquidations-hit/"
+    },
+    {
+     "date": "2026-12-04",
+     "item": "Treasury-company stress: Metaplanet 15% sale policy; Trump Media margin call (reported)",
+     "tier": "S/L",
+     "url": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target"
+    }
+   ],
+   "prob_note": "PM judgment, anchored to the live readings shown"
+  },
+  "M9": {
+   "phase": "STAGE 4 DECLINE",
+   "ind": {
+    "ema9": 55924.493398643965,
+    "ema20": 60205.59490731711,
+    "ema21": 60542.09879782636,
+    "ema50": 67392.25123590948,
+    "ema200": 73154.23488528405,
+    "sma200": 71024.28585,
+    "bb_u": 68327.54412139456,
+    "bb_l": 51381.63587860545,
+    "bb_mid": 59854.590000000004,
+    "rsi": 12.670596729773095,
+    "rsi_sig": 24.901356449049736,
+    "atr": 3823.7221095428304,
+    "atr_pct": 8.41689671634148,
+    "obv_vs_13": "below",
+    "vol": 68736.48197866,
+    "vma20": 18660.4449581765,
+    "vol_x": 3.6835392796216007,
+    "slope200_20d": -2986.20570608211
+   },
+   "pivots": [
+    {
+     "date": "01/07/2026",
+     "price": 57717.55,
+     "type": "L",
+     "i": 1342
+    },
+    {
+     "date": "21/07/2026",
+     "price": 66923.95,
+     "type": "H",
+     "i": 1362
+    },
+    {
+     "date": "14/08/2026",
+     "price": 62468.21,
+     "type": "L",
+     "i": 1386
+    },
+    {
+     "date": "03/09/2026",
+     "price": 82283.0,
+     "type": "H",
+     "i": 1406
+    },
+    {
+     "date": "15/09/2026",
+     "price": 74887.5,
+     "type": "L",
+     "i": 1418
+    },
+    {
+     "date": "21/09/2026",
+     "price": 87397.0,
+     "type": "H",
+     "i": 1424
+    },
+    {
+     "date": "21/11/2026",
+     "price": 55106.0,
+     "type": "L",
+     "i": 1485
+    },
+    {
+     "date": "23/11/2026",
+     "price": 64533.96,
+     "type": "H",
+     "i": 1487
+    }
+   ],
+   "last_extreme": {
+    "date": "04/12/2026",
+    "price": 41601.66,
+    "type": "L*",
+    "i": 1498
+   },
+   "tfib": {
+    "from": "H 23/11/2026 $64,534",
+    "to": "L* 04/12/2026 $41,602",
+    "levels": {
+     "0.236": 47013.6828,
+     "0.382": 50361.7986,
+     "0.500": 53067.81,
+     "0.618": 55773.8214,
+     "0.786": 59626.4478
+    }
+   },
+   "mfib": {
+    "from": "21/11/2022 $15,460",
+    "to": "06/10/2025 $126,296",
+    "levels": {
+     "0.236": 100138.704,
+     "0.382": 83956.648,
+     "0.500": 70878.0,
+     "0.618": 57799.352,
+     "0.786": 39178.903999999995
+    }
+   },
+   "full_ladder": [
+    {
+     "lo": 126296.0,
+     "hi": 126296.0,
+     "mid": 126296.0,
+     "members": [
+      "ATH intraday 06/10/2025",
+      "Swing H 06/10/2025"
+     ],
+     "strength": 2,
+     "kinds": 1,
+     "side": "resistance",
+     "dist_live_pct": 180.42826282400424,
+     "dist_close_pct": 178.0067058309736,
+     "dist_atr": 21.251327285840723,
+     "kinds_list": [
+      "SWING"
+     ]
+    },
+    {
+     "lo": 123231.07,
+     "hi": 124720.09,
+     "mid": 124161.38666666667,
+     "members": [
+      "ATH close 06/10/2025",
+      "Swing H 14/07/2025",
+      "Swing H 14/08/2025"
+     ],
+     "strength": 3,
+     "kinds": 1,
+     "side": "resistance",
+     "dist_live_pct": 175.68855682486236,
+     "dist_close_pct": 173.30792818937866,
+     "dist_atr": 20.69307193354773,
+     "kinds_list": [
+      "SWING"
+     ]
+    },
+    {
+     "lo": 118662.3522582689,
+     "hi": 118662.3522582689,
+     "mid": 118662.3522582689,
+     "members": [
+      "Valuation fair (median of lenses)"
+     ],
+     "strength": 1,
+     "kinds": 1,
+     "side": "resistance",
+     "dist_live_pct": 163.47847363650794,
+     "dist_close_pct": 161.20328163580737,
+     "dist_atr": 19.2549354134607,
+     "kinds_list": [
+      "VALUATION"
+     ]
+    },
+    {
+     "lo": 116410.06,
+     "hi": 117998.17,
+     "mid": 117204.11499999999,
+     "members": [
+      "Swing H 18/09/2025",
+      "Swing H 27/10/2025"
+     ],
+     "strength": 2,
+     "kinds": 1,
+     "side": "resistance",
+     "dist_live_pct": 160.2405964185312,
+     "dist_close_pct": 157.99336416818107,
+     "dist_atr": 18.873569504408472,
+     "kinds_list": [
+      "SWING"
+     ]
+    },
+    {
+     "lo": 111903.68,
+     "hi": 112000.0,
+     "mid": 111951.84,
+     "members": [
+      "Swing H 22/05/2025",
+      "Swing L 03/08/2025"
+     ],
+     "strength": 2,
+     "kinds": 1,
+     "side": "resistance",
+     "dist_live_pct": 148.5784190405941,
+     "dist_close_pct": 146.4318921431892,
+     "dist_atr": 17.499966807996003,
+     "kinds_list": [
+      "SWING"
+     ]
+    },
+    {
+     "lo": 109358.01,
+     "hi": 110651.12,
+     "mid": 110004.565,
+     "members": [
+      "Swing H 09/06/2025",
+      "Swing H 20/01/2025"
+     ],
+     "strength": 2,
+     "kinds": 1,
+     "side": "resistance",
+     "dist_live_pct": 144.25468000301086,
+     "dist_close_pct": 142.1454895010073,
+     "dist_atr": 16.99070516601104,
+     "kinds_list": [
+      "SWING"
+     ]
+    },
+    {
+     "lo": 107250.0,
+     "hi": 108623.7,
+     "mid": 108087.52666666667,
+     "members": [
+      "Swing H 17/12/2024",
+      "Swing L 01/09/2025",
+      "Swing L 25/09/2025"
+     ],
+     "strength": 3,
+     "kinds": 1,
+     "side": "resistance",
+     "dist_live_pct": 139.99807860958833,
+     "dist_close_pct": 137.925644755317,
+     "dist_atr": 16.489351176779188,
+     "kinds_list": [
+      "SWING"
+     ]
+    },
+    {
+     "lo": 102735.99,
+     "hi": 103516.75,
+     "mid": 103126.37,
+     "members": [
+      "Swing H 07/01/2025",
+      "Swing L 17/10/2025"
+     ],
+     "strength": 2,
+     "kinds": 1,
+     "side": "resistance",
+     "dist_live_pct": 128.98230181831178,
+     "dist_close_pct": 127.00499151205219,
+     "dist_atr": 15.19188328435961,
+     "kinds_list": [
+      "SWING"
+     ]
+    },
+    {
+     "lo": 100138.704,
+     "hi": 100377.01,
+     "mid": 100257.85699999999,
+     "members": [
+      "Macro Fib 0.236",
+      "Swing L 05/06/2025"
+     ],
+     "strength": 2,
+     "kinds": 2,
+     "side": "resistance",
+     "dist_live_pct": 122.61304137080691,
+     "dist_close_pct": 120.69073096727382,
+     "dist_atr": 14.441694615355374,
+     "kinds_list": [
+      "FIB",
+      "SWING"
+     ]
+    },
+    {
+     "lo": 97963.62,
+     "hi": 98225.01,
+     "mid": 98094.315,
+     "members": [
+      "Swing H 14/01/2026",
+      "Swing L 22/06/2025"
+     ],
+     "strength": 2,
+     "kinds": 1,
+     "side": "resistance",
+     "dist_live_pct": 117.8091020171713,
+     "dist_close_pct": 115.92827463970248,
+     "dist_atr": 13.875873685377107,
+     "kinds_list": [
+      "SWING"
+     ]
+    },
+    {
+     "lo": 95128.88,
+     "hi": 95128.88,
+     "mid": 95128.88,
+     "members": [
+      "Swing H 02/03/2025"
+     ],
+     "strength": 1,
+     "kinds": 1,
+     "side": "resistance",
+     "dist_live_pct": 111.22463548167131,
+     "dist_close_pct": 109.4006663567333,
+     "dist_atr": 13.100337463066603,
+     "kinds_list": [
+      "SWING"
+     ]
+    },
+    {
+     "lo": 91271.19,
+     "hi": 91271.19,
+     "mid": 91271.19,
+     "members": [
+      "Swing L 30/12/2024"
+     ],
+     "strength": 1,
+     "kinds": 1,
+     "side": "resistance",
+     "dist_live_pct": 102.65900153274555,
+     "dist_close_pct": 100.90899845737712,
+     "dist_atr": 12.091454000962388,
+     "kinds_list": [
+      "SWING"
+     ]
+    },
+    {
+     "lo": 87249.05,
+     "hi": 89028.64,
+     "mid": 88037.3232399613,
+     "members": [
+      "2Y MA",
+      "Minor swing H 02/10/2026 (1.5xATR)",
+      "Minor swing H 21/09/2026 (1.5xATR)",
+      "Swing H 21/09/2026",
+      "Swing H 24/03/2025",
+      "Swing L 13/01/2025"
+     ],
+     "strength": 6,
+     "kinds": 2,
+     "side": "resistance",
+     "dist_live_pct": 95.47850779009379,
+     "dist_close_pct": 93.79050978746957,
+     "dist_atr": 11.245716087119757,
+     "kinds_list": [
+      "SWING",
+      "VALUATION"
+     ]
+    },
+    {
+     "lo": 84261.99,
+     "hi": 84856.07,
+     "mid": 84559.03,
+     "members": [
+      "Minor swing H 12/10/2026 (1.5xATR)",
+      "Minor swing H 21/10/2026 (1.5xATR)"
+     ],
+     "strength": 2,
+     "kinds": 1,
+     "side": "resistance",
+     "dist_live_pct": 87.7552882829453,
+     "dist_close_pct": 86.13398190411787,
+     "dist_atr": 10.336054469378091,
+     "kinds_list": [
+      "SWING"
+     ]
+    },
+    {
+     "lo": 82283.0,
+     "hi": 83956.648,
+     "mid": 82769.44959999999,
+     "members": [
+      "Macro Fib 0.382",
+      "Minor swing H 03/09/2026 (1.5xATR)",
+      "Minor swing L 28/09/2026 (1.5xATR)",
+      "Swing H 03/09/2026",
+      "Swing H 06/05/2026"
+     ],
+     "strength": 5,
+     "kinds": 2,
+     "side": "resistance",
+     "dist_live_pct": 83.78169511486486,
+     "dist_close_pct": 82.19470154825801,
+     "dist_atr": 9.86803395200478,
+     "kinds_list": [
+      "FIB",
+      "SWING"
+     ]
+    },
+    {
+     "lo": 79500.0,
+     "hi": 81265.3,
+     "mid": 80359.09948621695,
+     "members": [
+      "AVWAP Halving 20/04/2024",
+      "Call OI wall $80,000 (8,344 BTC, <=35D)",
+      "Minor swing H 14/09/2026 (1.5xATR)",
+      "Minor swing H 21/08/2026 (1.5xATR)",
+      "Minor swing H 25/08/2026 (1.5xATR)",
+      "Minor swing L 08/10/2026 (1.5xATR)",
+      "Minor swing L 15/10/2026 (1.5xATR)",
+      "Prior month high (11/2026)",
+      "Swing L 21/11/2025"
+     ],
+     "strength": 9,
+     "kinds": 4,
+     "side": "resistance",
+     "dist_live_pct": 78.42974180513357,
+     "dist_close_pct": 76.88896348028959,
+     "dist_atr": 9.237666460662364,
+     "kinds_list": [
+      "AVWAP",
+      "HL",
+      "OPTIONS",
+      "SWING"
+     ]
+    },
+    {
+     "lo": 76555.0,
+     "hi": 78167.81,
+     "mid": 77217.69619693179,
+     "members": [
+      "AVWAP Cycle ATH 06/10/2025",
+      "AVWAP ETF launch 11/01/2024",
+      "Swing L 11/03/2025",
+      "Swing L 28/02/2025"
+     ],
+     "strength": 4,
+     "kinds": 2,
+     "side": "resistance",
+     "dist_live_pct": 71.45455441009456,
+     "dist_close_pct": 69.97400829452955,
+     "dist_atr": 8.416110082011002,
+     "kinds_list": [
+      "AVWAP",
+      "SWING"
+     ]
+    },
+    {
+     "lo": 74420.69,
+     "hi": 76219.18,
+     "mid": 75352.95899999999,
+     "members": [
+      "ETF cost basis (S)",
+      "Listed-miner cash cost (CoinShares, S)",
+      "Minor swing L 02/09/2026 (1.5xATR)",
+      "Minor swing L 11/09/2026 (1.5xATR)",
+      "Minor swing L 15/09/2026 (1.5xATR)",
+      "Minor swing L 23/08/2026 (1.5xATR)",
+      "Strategy avg cost",
+      "Swing H 17/03/2026",
+      "Swing L 07/04/2025",
+      "Swing L 15/09/2026"
+     ],
+     "strength": 10,
+     "kinds": 2,
+     "side": "resistance",
+     "dist_live_pct": 67.31408271852169,
+     "dist_close_pct": 65.869290446304,
+     "dist_atr": 7.928434162184612,
+     "kinds_list": [
+      "ONCHAIN",
+      "SWING"
+     ]
+    },
+    {
+     "lo": 71980.0,
+     "hi": 73841.19720000001,
+     "mid": 73252.18966119777,
+     "members": [
+      "20W SMA",
+      "21W EMA",
+      "50W SMA",
+      "EMA200",
+      "Power-law -1 sigma",
+      "Swing H 08/04/2024",
+      "Swing H 14/03/2024",
+      "Swing H 21/05/2024",
+      "Swing H 29/10/2024"
+     ],
+     "strength": 9,
+     "kinds": 4,
+     "side": "resistance",
+     "dist_live_pct": 62.64952409216584,
+     "dist_close_pct": 61.2450112641358,
+     "dist_atr": 7.379029870078932,
+     "kinds_list": [
+      "MA",
+      "SWING",
+      "VALUATION",
+      "WEEKLY"
+     ]
+    },
+    {
+     "lo": 70000.0,
+     "hi": 71873.78,
+     "mid": 70944.0164625,
+     "members": [
+      "Macro Fib 0.500",
+      "SMA200",
+      "STH cost basis (28/11/2026)",
+      "Swing H 29/07/2024"
+     ],
+     "strength": 4,
+     "kinds": 4,
+     "side": "resistance",
+     "dist_live_pct": 57.52444490986599,
+     "dist_close_pct": 56.16418821782152,
+     "dist_atr": 6.775384225188242,
+     "kinds_list": [
+      "FIB",
+      "MA",
+      "ONCHAIN",
+      "SWING"
+     ]
+    },
+    {
+     "lo": 66550.0,
+     "hi": 68338.5196632315,
+     "mid": 67390.22381608974,
+     "members": [
+      "200W SMA",
+      "2021 cycle peak close 08/11/2021",
+      "BB upper",
+      "EMA50",
+      "Swing H 15/06/2026",
+      "Swing H 21/07/2026",
+      "Swing H 27/09/2024",
+      "Swing L 04/11/2024"
+     ],
+     "strength": 8,
+     "kinds": 4,
+     "side": "resistance",
+     "dist_live_pct": 49.63358614735927,
+     "dist_close_pct": 48.34146867931788,
+     "dist_atr": 5.845977603943175,
+     "kinds_list": [
+      "BB",
+      "MA",
+      "SWING",
+      "WEEKLY"
+     ]
+    },
+    {
+     "lo": 64533.96,
+     "hi": 65426.0,
+     "mid": 64859.51714285715,
+     "members": [
+      "Max pain 25/12/2026",
+      "Minor swing H 09/08/2026 (1.5xATR)",
+      "Minor swing H 23/11/2026 (1.5xATR)",
+      "Prior week high (w/e 29/11/2026)",
+      "Swing H 23/11/2026",
+      "Swing H 25/08/2024",
+      "Swing L 29/03/2026"
+     ],
+     "strength": 7,
+     "kinds": 3,
+     "side": "resistance",
+     "dist_live_pct": 44.014392537967574,
+     "dist_close_pct": 42.7707979878482,
+     "dist_atr": 5.184133829544212,
+     "kinds_list": [
+      "HL",
+      "OPTIONS",
+      "SWING"
+     ]
+    },
+    {
+     "lo": 62000.0,
+     "hi": 62862.0,
+     "mid": 62387.73999999999,
+     "members": [
+      "Call OI wall $62,000 (6,590 BTC, <=35D)",
+      "Listed-miner cost (CryptoQuant, S)",
+      "Minor swing H 27/11/2026 (1.5xATR)",
+      "Minor swing L 14/08/2026 (1.5xATR)",
+      "Swing L 14/08/2026"
+     ],
+     "strength": 5,
+     "kinds": 3,
+     "side": "resistance",
+     "dist_live_pct": 38.526046349176866,
+     "dist_close_pct": 37.329844821999615,
+     "dist_atr": 4.537701617148765,
+     "kinds_list": [
+      "ONCHAIN",
+      "OPTIONS",
+      "SWING"
+     ]
+    },
+    {
+     "lo": 59854.590000000004,
+     "hi": 60771.14,
+     "mid": 60229.07061752392,
+     "members": [
+      "BB mid (20D SMA)",
+      "Call OI wall $60,000 (9,922 BTC, <=35D)",
+      "EMA20",
+      "EMA21",
+      "Swing L 06/02/2026",
+      "Swing L 20/03/2024"
+     ],
+     "strength": 6,
+     "kinds": 4,
+     "side": "resistance",
+     "dist_live_pct": 33.732926179582165,
+     "dist_close_pct": 32.578114252540914,
+     "dist_atr": 3.97315499983871,
+     "kinds_list": [
+      "BB",
+      "MA",
+      "OPTIONS",
+      "SWING"
+     ]
+    },
+    {
+     "lo": 57717.55,
+     "hi": 59626.4478,
+     "mid": 58577.94337132082,
+     "members": [
+      "AVWAP Cycle low 21/11/2022",
+      "Macro Fib 0.618",
+      "Swing L 01/07/2026",
+      "Swing L 05/06/2026",
+      "Swing L 10/10/2024",
+      "Tactical Fib 0.786",
+      "Valuation floor (median of lenses)"
+     ],
+     "strength": 7,
+     "kinds": 4,
+     "side": "resistance",
+     "dist_live_pct": 30.06675507872294,
+     "dist_close_pct": 28.94360130973441,
+     "dist_atr": 3.541343482447738,
+     "kinds_list": [
+      "AVWAP",
+      "FIB",
+      "SWING",
+      "VALUATION"
+     ]
+    },
+    {
+     "lo": 55773.8214,
+     "hi": 57208.17,
+     "mid": 56522.930959728794,
+     "members": [
+      "EMA9",
+      "Minor swing L 25/11/2026 (1.5xATR)",
+      "Prior week low (w/e 29/11/2026)",
+      "Swing L 01/05/2024",
+      "Tactical Fib 0.618"
+     ],
+     "strength": 5,
+     "kinds": 4,
+     "side": "resistance",
+     "dist_live_pct": 25.50379535977285,
+     "dist_close_pct": 24.42004370705131,
+     "dist_atr": 3.003905783598402,
+     "kinds_list": [
+      "FIB",
+      "HL",
+      "MA",
+      "SWING"
+     ]
+    },
+    {
+     "lo": 53499.9,
+     "hi": 55303.93088398939,
+     "mid": 54824.36617679788,
+     "members": [
+      "AVWAP Swing low 21/11/2026",
+      "Minor swing L 21/11/2026 (1.5xATR)",
+      "Prior month low (11/2026)",
+      "Swing L 05/07/2024",
+      "Swing L 21/11/2026"
+     ],
+     "strength": 5,
+     "kinds": 3,
+     "side": "resistance",
+     "dist_live_pct": 21.73229371782577,
+     "dist_close_pct": 20.681109774518802,
+     "dist_atr": 2.5596881510743694,
+     "kinds_list": [
+      "AVWAP",
+      "HL",
+      "SWING"
+     ]
+    },
+    {
+     "lo": 51381.63587860545,
+     "hi": 53067.81,
+     "mid": 52259.59103405952,
+     "members": [
+      "BB lower",
+      "Realized price",
+      "Swing L 06/09/2024",
+      "Tactical Fib 0.500"
+     ],
+     "strength": 4,
+     "kinds": 4,
+     "side": "resistance",
+     "dist_live_pct": 16.037454310304522,
+     "dist_close_pct": 15.035446502286455,
+     "dist_atr": 1.8889346106072242,
+     "kinds_list": [
+      "BB",
+      "FIB",
+      "ONCHAIN",
+      "SWING"
+     ]
+    },
+    {
+     "lo": 49050.01,
+     "hi": 50361.7986,
+     "mid": 49615.08372,
+     "members": [
+      "Production cost (S)",
+      "Put OI wall $50,000 (11,286 BTC, <=35D)",
+      "Swing H 11/01/2024",
+      "Swing L 05/08/2024",
+      "Tactical Fib 0.382"
+     ],
+     "strength": 5,
+     "kinds": 4,
+     "side": "resistance",
+     "dist_live_pct": 10.16557719537543,
+     "dist_close_pct": 9.21427428046151,
+     "dist_atr": 1.1973290916131412,
+     "kinds_list": [
+      "FIB",
+      "ONCHAIN",
+      "OPTIONS",
+      "SWING"
+     ]
+    },
+    {
+     "lo": 47013.6828,
+     "hi": 48121.24,
+     "mid": 47567.4614,
+     "members": [
+      "LTH cost basis (28/11/2026)",
+      "Tactical Fib 0.236"
+     ],
+     "strength": 2,
+     "kinds": 2,
+     "side": "resistance",
+     "dist_live_pct": 5.6190264723338545,
+     "dist_close_pct": 4.7069839785582435,
+     "dist_atr": 0.6618240885456408,
+     "kinds_list": [
+      "FIB",
+      "ONCHAIN"
+     ]
+    },
+    {
+     "lo": 45000.0,
+     "hi": 45925.82,
+     "mid": 45308.60666666667,
+     "members": [
+      "Put OI wall $45,000 (8,796 BTC, <=35D)",
+      "Swing H 02/01/2024",
+      "Swing H 05/12/2023"
+     ],
+     "strength": 3,
+     "kinds": 2,
+     "side": "at price",
+     "dist_live_pct": 0.6034542543661869,
+     "dist_close_pct": -0.2652777190782829,
+     "dist_atr": 0.07107646917865557,
+     "kinds_list": [
+      "OPTIONS",
+      "SWING"
+     ]
+    },
+    {
+     "lo": 40625.68,
+     "hi": 41601.66,
+     "mid": 41113.67,
+     "members": [
+      "Current extreme L 04/12/2026",
+      "Swing L 03/01/2024"
+     ],
+     "strength": 2,
+     "kinds": 1,
+     "side": "support",
+     "dist_live_pct": -8.711003860618083,
+     "dist_close_pct": -9.499303530422786,
+     "dist_atr": -1.0260055222655975,
+     "kinds_list": [
+      "SWING"
+     ]
+    },
+    {
+     "lo": 38501.0,
+     "hi": 40150.0,
+     "mid": 39457.475999999995,
+     "members": [
+      "Macro Fib 0.786",
+      "Put OI wall $40,000 (9,594 BTC, <=35D)",
+      "Swing L 11/12/2023",
+      "Swing L 23/01/2024"
+     ],
+     "strength": 4,
+     "kinds": 3,
+     "side": "support",
+     "dist_live_pct": -12.388425206658649,
+     "dist_close_pct": -13.144969570178787,
+     "dist_atr": -1.4591421238681705,
+     "kinds_list": [
+      "FIB",
+      "OPTIONS",
+      "SWING"
+     ]
+    },
+    {
+     "lo": 31050.0,
+     "hi": 32700.004615955513,
+     "mid": 31870.738205318503,
+     "members": [
+      "4Y-cycle drawdown trend (hypothesis, weight 0)",
+      "Swing H 13/07/2023",
+      "Swing H 14/04/2023"
+     ],
+     "strength": 2,
+     "kinds": 2,
+     "side": "support",
+     "dist_live_pct": -29.234055315797093,
+     "dist_close_pct": -29.845134122522076,
+     "dist_atr": -3.443265859154094,
+     "kinds_list": [
+      "HYPOTHESIS",
+      "SWING"
+     ]
+    },
+    {
+     "lo": 28473.93,
+     "hi": 28613.37,
+     "mid": 28543.65,
+     "members": [
+      "Swing H 02/10/2023",
+      "Swing H 29/05/2023"
+     ],
+     "strength": 2,
+     "kinds": 1,
+     "side": "support",
+     "dist_live_pct": -36.621538416447166,
+     "dist_close_pct": -37.16882475381429,
+     "dist_atr": -4.3133835376891305,
+     "kinds_list": [
+      "SWING"
+     ]
+    },
+    {
+     "lo": 26521.32,
+     "hi": 28184.89,
+     "mid": 27353.105,
+     "members": [
+      "Swing H 29/08/2023",
+      "Swing L 11/10/2023"
+     ],
+     "strength": 2,
+     "kinds": 1,
+     "side": "support",
+     "dist_live_pct": -39.26503042065794,
+     "dist_close_pct": -39.78948964893003,
+     "dist_atr": -4.62474115361754,
+     "kinds_list": [
+      "SWING"
+     ]
+    },
+    {
+     "lo": 24262.18,
+     "hi": 25810.0,
+     "mid": 25040.97,
+     "members": [
+      "Swing H 02/02/2023",
+      "Swing H 21/02/2023",
+      "Swing L 11/09/2023",
+      "Swing L 12/05/2023",
+      "Swing L 15/06/2023",
+      "Swing L 17/08/2023"
+     ],
+     "strength": 6,
+     "kinds": 1,
+     "side": "support",
+     "dist_live_pct": -44.39890640615691,
+     "dist_close_pct": -44.87903353619881,
+     "dist_atr": -5.229422909707927,
+     "kinds_list": [
+      "SWING"
+     ]
+    },
+    {
+     "lo": 20720.0,
+     "hi": 21478.8,
+     "mid": 21188.416666666668,
+     "members": [
+      "CME gap 13/03/2023",
+      "Swing H 05/11/2022",
+      "Swing L 13/02/2023"
+     ],
+     "strength": 3,
+     "kinds": 2,
+     "side": "support",
+     "dist_live_pct": -52.95313487501969,
+     "dist_close_pct": -53.35939444420965,
+     "dist_atr": -6.236963003617615,
+     "kinds_list": [
+      "CME",
+      "SWING"
+     ]
+    },
+    {
+     "lo": 18385.36,
+     "hi": 19568.52,
+     "mid": 18976.940000000002,
+     "members": [
+      "Swing H 14/12/2022",
+      "Swing L 10/03/2023"
+     ],
+     "strength": 2,
+     "kinds": 1,
+     "side": "support",
+     "dist_live_pct": -57.863508599517324,
+     "dist_close_pct": -58.227366059479024,
+     "dist_atr": -6.815320060776005,
+     "kinds_list": [
+      "SWING"
+     ]
+    },
+    {
+     "lo": 15460.0,
+     "hi": 16273.4,
+     "mid": 15731.133333333333,
+     "members": [
+      "Cycle low intraday 21/11/2022",
+      "Swing L 19/12/2022",
+      "Swing L 21/11/2022"
+     ],
+     "strength": 3,
+     "kinds": 1,
+     "side": "support",
+     "dist_live_pct": -65.07051376987827,
+     "dist_close_pct": -65.37213722534504,
+     "dist_atr": -7.664180562057242,
+     "kinds_list": [
+      "SWING"
+     ]
+    }
+   ],
+   "full_meta": {
+    "live": 45036.83,
+    "range": [
+     13628.736,
+     136287.36000000002
+    ],
+    "width": 1911.8610547714152,
+    "n_levels": 156,
+    "n_zones": 40
+   },
+   "avwap": {
+    "Cycle ATH 06/10/2025": 76698.99000542333,
+    "Cycle low 21/11/2022": 58715.92005094746,
+    "Halving 20/04/2024": 81229.26537595244,
+    "ETF launch 11/01/2024": 77448.98478230384,
+    "Swing low 21/11/2026": 55303.93088398939
+   },
+   "weekly": {
+    "last_week_end": "29/11/2026",
+    "weekly_close": 59938.8,
+    "w20": 73550.50749999999,
+    "w21e": 72912.87671128339,
+    "w50": 73841.19720000001,
+    "w200": 68338.5196632315,
+    "band_pos": "BELOW band",
+    "weekly_rsi": 34.4808814684649,
+    "monthly_rsi": 42.688749498670795,
+    "monthly_rsi_month": "11/2026",
+    "monthly_rsi_forming": 37.74590622975718,
+    "pi_ratio": 0.5131134526621824,
+    "pi_signal": false,
+    "ma2y": 88347.60943976785,
+    "ma2y_x5": 441738.04719883925,
+    "close_vs_2y": 0.514208820001767,
+    "dist_ath_pct": -64.0296446443276,
+    "dist_cyclelow_avwap_pct": -22.62895657501165
+   },
+   "gaps": [
+    {
+     "date": "13/03/2023",
+     "dir": "UP",
+     "lo": 20330.0,
+     "hi": 21110.0,
+     "roll_suspect": false,
+     "dist_pct": -53.53200766380684,
+     "side": "below"
+    }
+   ],
+   "rs": {
+    "QQQ": {
+     "rs20": -40.873048778439106,
+     "rs60": -35.72059916651289
+    },
+    "SPX": {
+     "rs20": -39.73616860480851,
+     "rs60": -38.2472975991081
+    },
+    "SOX": {
+     "rs20": -42.44458464723024,
+     "rs60": -26.36869302821071
+    },
+    "GOLD": {
+     "rs20": -35.59509313883888,
+     "rs60": -32.41668958356938
+    }
+   },
+   "zones": [
+    {
+     "lo": 20720.0,
+     "hi": 20720.0,
+     "mid": 20720.0,
+     "members": [
+      "CME gap 13/03/2023"
+     ],
+     "strength": 1,
+     "kinds": 1,
+     "dist_atr": -6.462059556664347,
+     "side": "support"
+    },
+    {
+     "lo": 25234.76,
+     "hi": 26521.32,
+     "mid": 25713.739999999998,
+     "members": [
+      "Swing H 21/02/2023",
+      "Swing L 11/10/2023",
+      "Swing L 12/05/2023",
+      "Swing L 17/08/2023"
+     ],
+     "strength": 4,
+     "kinds": 1,
+     "dist_atr": -5.156070298831732,
+     "side": "support"
+    },
+    {
+     "lo": 28184.89,
+     "hi": 28613.37,
+     "mid": 28424.063333333335,
+     "members": [
+      "Swing H 02/10/2023",
+      "Swing H 29/05/2023",
+      "Swing H 29/08/2023"
+     ],
+     "strength": 3,
+     "kinds": 1,
+     "dist_atr": -4.447252226888375,
+     "side": "support"
+    },
+    {
+     "lo": 31050.0,
+     "hi": 31862.21,
+     "mid": 31456.105,
+     "members": [
+      "Swing H 13/07/2023",
+      "Swing H 14/04/2023"
+     ],
+     "strength": 2,
+     "kinds": 1,
+     "dist_atr": -3.654296677346837,
+     "side": "support"
+    },
+    {
+     "lo": 38501.0,
+     "hi": 40150.0,
+     "mid": 39276.634666666665,
+     "members": [
+      "Macro Fib 0.786",
+      "Swing L 11/12/2023",
+      "Swing L 23/01/2024"
+     ],
+     "strength": 3,
+     "kinds": 2,
+     "dist_atr": -1.609030456993366,
+     "side": "support"
+    },
+    {
+     "lo": 40625.68,
+     "hi": 41601.66,
+     "mid": 41113.67,
+     "members": [
+      "Current extreme L 04/12/2026",
+      "Swing L 03/01/2024"
+     ],
+     "strength": 2,
+     "kinds": 1,
+     "dist_atr": -1.1285992748348457,
+     "side": "support"
+    },
+    {
+     "lo": 45000.0,
+     "hi": 45925.82,
+     "mid": 45462.91,
+     "members": [
+      "Swing H 02/01/2024",
+      "Swing H 05/12/2023"
+     ],
+     "strength": 2,
+     "kinds": 1,
+     "dist_atr": 0.008836939252377012,
+     "side": "at price"
+    },
+    {
+     "lo": 47013.6828,
+     "hi": 48121.24,
+     "mid": 47567.4614,
+     "members": [
+      "LTH cost basis (28/11/2026)",
+      "Tactical Fib 0.236"
+     ],
+     "strength": 2,
+     "kinds": 2,
+     "dist_atr": 0.5592303359763926,
+     "side": "resistance"
+    },
+    {
+     "lo": 49050.01,
+     "hi": 50361.7986,
+     "mid": 49518.85465,
+     "members": [
+      "Production cost (S)",
+      "Swing H 11/01/2024",
+      "Swing L 05/08/2024",
+      "Tactical Fib 0.382"
+     ],
+     "strength": 4,
+     "kinds": 3,
+     "dist_atr": 1.0695690044507373,
+     "side": "resistance"
+    },
+    {
+     "lo": 51381.63587860545,
+     "hi": 53067.81,
+     "mid": 52259.59103405952,
+     "members": [
+      "BB lower",
+      "Realized price",
+      "Swing L 06/09/2024",
+      "Tactical Fib 0.500"
+     ],
+     "strength": 4,
+     "kinds": 4,
+     "dist_atr": 1.786340858037976,
+     "side": "resistance"
+    },
+    {
+     "lo": 53499.9,
+     "hi": 55303.93088398939,
+     "mid": 54636.610294663136,
+     "members": [
+      "AVWAP Swing low 21/11/2026",
+      "Swing L 05/07/2024",
+      "Swing L 21/11/2026"
+     ],
+     "strength": 3,
+     "kinds": 2,
+     "dist_atr": 2.4079914886293854,
+     "side": "resistance"
+    },
+    {
+     "lo": 55773.8214,
+     "hi": 56500.0,
+     "mid": 56136.9107,
+     "members": [
+      "Swing L 01/05/2024",
+      "Tactical Fib 0.618"
+     ],
+     "strength": 2,
+     "kinds": 2,
+     "dist_atr": 2.8003579740475013,
+     "side": "resistance"
+    },
+    {
+     "lo": 57717.55,
+     "hi": 59626.4478,
+     "mid": 58632.69664182458,
+     "members": [
+      "AVWAP Cycle low 21/11/2022",
+      "Macro Fib 0.618",
+      "Swing L 01/07/2026",
+      "Swing L 05/06/2026",
+      "Swing L 10/10/2024",
+      "Tactical Fib 0.786"
+     ],
+     "strength": 6,
+     "kinds": 3,
+     "dist_atr": 3.4530690943446243,
+     "side": "resistance"
+    },
+    {
+     "lo": 60001.0,
+     "hi": 60771.14,
+     "mid": 60438.07959927545,
+     "members": [
+      "EMA21",
+      "Swing L 06/02/2026",
+      "Swing L 20/03/2024"
+     ],
+     "strength": 3,
+     "kinds": 2,
+     "dist_atr": 3.9252223799992465,
+     "side": "resistance"
+    },
+    {
+     "lo": 62468.21,
+     "hi": 62468.21,
+     "mid": 62468.21,
+     "members": [
+      "Swing L 14/08/2026"
+     ],
+     "strength": 1,
+     "kinds": 1,
+     "dist_atr": 4.4561528039591805,
+     "side": "resistance"
+    },
+    {
+     "lo": 64533.96,
+     "hi": 65050.08,
+     "mid": 64840.9,
+     "members": [
+      "Swing H 23/11/2026",
+      "Swing H 25/08/2024",
+      "Swing L 29/03/2026"
+     ],
+     "strength": 3,
+     "kinds": 1,
+     "dist_atr": 5.076671223453761,
+     "side": "resistance"
+    },
+    {
+     "lo": 66550.0,
+     "hi": 68338.5196632315,
+     "mid": 67390.22381608974,
+     "members": [
+      "200W SMA",
+      "2021 cycle peak close 08/11/2021",
+      "BB upper",
+      "EMA50",
+      "Swing H 15/06/2026",
+      "Swing H 21/07/2026",
+      "Swing H 27/09/2024",
+      "Swing L 04/11/2024"
+     ],
+     "strength": 8,
+     "kinds": 4,
+     "dist_atr": 5.743383851373927,
+     "side": "resistance"
+    },
+    {
+     "lo": 70000.0,
+     "hi": 71873.78,
+     "mid": 70944.0164625,
+     "members": [
+      "Macro Fib 0.500",
+      "SMA200",
+      "STH cost basis (28/11/2026)",
+      "Swing H 29/07/2024"
+     ],
+     "strength": 4,
+     "kinds": 4,
+     "dist_atr": 6.672790472618995,
+     "side": "resistance"
+    },
+    {
+     "lo": 71980.0,
+     "hi": 73841.19720000001,
+     "mid": 73209.54578707094,
+     "members": [
+      "20W SMA",
+      "21W EMA",
+      "50W SMA",
+      "EMA200",
+      "Swing H 08/04/2024",
+      "Swing H 14/03/2024",
+      "Swing H 21/05/2024",
+      "Swing H 29/10/2024"
+     ],
+     "strength": 8,
+     "kinds": 3,
+     "dist_atr": 7.265283666336412,
+     "side": "resistance"
+    },
+    {
+     "lo": 74420.69,
+     "hi": 76022.6,
+     "mid": 75070.95800000001,
+     "members": [
+      "ETF cost basis (S)",
+      "Strategy avg cost",
+      "Swing H 17/03/2026",
+      "Swing L 07/04/2025",
+      "Swing L 15/09/2026"
+     ],
+     "strength": 5,
+     "kinds": 2,
+     "dist_atr": 7.752090018786442,
+     "side": "resistance"
+    },
+    {
+     "lo": 76555.0,
+     "hi": 78167.81,
+     "mid": 77217.69619693179,
+     "members": [
+      "AVWAP Cycle ATH 06/10/2025",
+      "AVWAP ETF launch 11/01/2024",
+      "Swing L 11/03/2025",
+      "Swing L 28/02/2025"
+     ],
+     "strength": 4,
+     "kinds": 2,
+     "dist_atr": 8.313516329441754,
+     "side": "resistance"
+    },
+    {
+     "lo": 80524.65,
+     "hi": 81229.26537595244,
+     "mid": 80876.95768797622,
+     "members": [
+      "AVWAP Halving 20/04/2024",
+      "Swing L 21/11/2025"
+     ],
+     "strength": 2,
+     "kinds": 2,
+     "dist_atr": 9.270505719939571,
+     "side": "resistance"
+    },
+    {
+     "lo": 83956.648,
+     "hi": 83956.648,
+     "mid": 83956.648,
+     "members": [
+      "Macro Fib 0.382"
+     ],
+     "strength": 1,
+     "kinds": 1,
+     "dist_atr": 10.075922594857817,
+     "side": "resistance"
+    }
+   ],
+   "plans": {
+    "LONG ON SUPPORT": {
+     "trigger": "Test of $38,501-$40,150 then daily close back above $40,150 with OBV >= 13-EMA",
+     "zone": [
+      38501.0,
+      40150.0
+     ],
+     "members": [
+      "Macro Fib 0.786",
+      "Swing L 11/12/2023",
+      "Swing L 23/01/2024"
+     ],
+     "entry": 39276.634666666665,
+     "stop": 34677.27789045717,
+     "hard": 32377.59950235242,
+     "t1": 45000.0,
+     "t2": 47013.6828,
+     "rr": 1.2443838588338814,
+     "risk_usd": 4599.356776209497,
+     "risk_pct": 11.710160035968876,
+     "status": "WAIT (R/R < 1.5) \u00b7 counter-trend"
+    },
+    "BREAKOUT LADDER (rung 1)": {
+     "trigger": "Daily close >= $49,077 on volume >= 27,991 BTC (1.5x 20D); chase <= $51,945",
+     "entry": 49077.17052738571,
+     "stop": 44297.517890457166,
+     "hard": 41907.691571992895,
+     "t1": 51381.63587860545,
+     "t2": 53499.9,
+     "rr": 0.48214075922902533,
+     "risk_usd": 4779.652636928542,
+     "risk_pct": 9.739055013901897,
+     "status": "WAIT (R/R < 1.5)"
+    },
+    "FADE SHORT": {
+     "trigger": "Rally into $47,014-$48,121 that fails: daily close back below $47,014 with OBV < 13-EMA",
+     "zone": [
+      47013.6828,
+      48121.24
+     ],
+     "members": [
+      "LTH cost basis (28/11/2026)",
+      "Tactical Fib 0.236"
+     ],
+     "entry": 47567.4614,
+     "stop": 51944.96210954283,
+     "hard": 54133.712464314245,
+     "t1": 41601.66,
+     "t2": 40150.0,
+     "rr": 1.3628327659649981,
+     "risk_usd": 4377.50070954283,
+     "risk_pct": 9.202720895134483,
+     "status": "WAIT (R/R < 1.5) \u00b7 with-trend"
+    },
+    "EXIT LEVELS": {
+     "trigger": "Close below $34,677 = exit longs (closing basis); trims into $47,014, $49,050",
+     "entry": null,
+     "stop": 34677.27789045717,
+     "hard": null,
+     "t1": 47013.6828,
+     "t2": 49050.01,
+     "rr": null,
+     "risk_usd": null,
+     "risk_pct": null,
+     "status": "ACTIVE"
+    },
+    "TREND REPAIR": {
+     "trigger": "(1) daily close > EMA21 $60,542 with OBV > 13-EMA; (2) close > $67,392 (max of EMA50, realized price); (3) weekly close > $73,551 (20W/21W band)",
+     "entry": null,
+     "stop": null,
+     "hard": null,
+     "t1": null,
+     "t2": null,
+     "rr": null,
+     "risk_usd": null,
+     "risk_pct": null,
+     "status": "NOT STARTED"
+    }
+   },
+   "ladder": [
+    {
+     "level": 48121.24,
+     "zone": [
+      47013.6828,
+      48121.24
+     ],
+     "members": [
+      "LTH cost basis (28/11/2026)",
+      "Tactical Fib 0.236"
+     ],
+     "trigger": 49077.17052738571,
+     "vol_req": 27990.66743726475,
+     "chase": 51944.96210954283,
+     "stop": 44297.517890457166,
+     "hard": 41907.691571992895,
+     "t1": 51381.63587860545,
+     "t2": 53499.9,
+     "rr": 0.48214075922902533,
+     "risk_usd": 4779.652636928542,
+     "risk_pct": 9.739055013901897
+    },
+    {
+     "level": 50361.7986,
+     "zone": [
+      49050.01,
+      50361.7986
+     ],
+     "members": [
+      "Production cost (S)",
+      "Swing H 11/01/2024",
+      "Swing L 05/08/2024",
+      "Tactical Fib 0.382"
+     ],
+     "trigger": 51317.72912738571,
+     "vol_req": 27990.66743726475,
+     "chase": 54185.520709542834,
+     "stop": 46538.07649045717,
+     "hard": 44148.2501719929,
+     "t1": 53499.9,
+     "t2": 55773.8214,
+     "rr": 0.4565542809020065,
+     "risk_usd": 4779.652636928542,
+     "risk_pct": 9.313842834050659
+    },
+    {
+     "level": 53067.81,
+     "zone": [
+      51381.63587860545,
+      53067.81
+     ],
+     "members": [
+      "BB lower",
+      "Realized price",
+      "Swing L 06/09/2024",
+      "Tactical Fib 0.500"
+     ],
+     "trigger": 54023.74052738571,
+     "vol_req": 27990.66743726475,
+     "chase": 56891.53210954283,
+     "stop": 49244.087890457165,
+     "hard": 46854.261571992894,
+     "t1": 57717.55,
+     "t2": 60001.0,
+     "rr": 0.7728196488747304,
+     "risk_usd": 4779.652636928542,
+     "risk_pct": 8.847318956941978
+    }
+   ],
+   "ta_verdict": "AVOID",
+   "divergence": "none (RSI 12.7 at the new low vs 22.6 at 21/11/2026)",
+   "subs": [
+    {
+     "name": "Phase",
+     "value": "STAGE 4 DECLINE",
+     "pct": null,
+     "score": -2.0,
+     "unit": "",
+     "note": "",
+     "tier": "P",
+     "asof": null
+    },
+    {
+     "name": "Weekly close vs 20W/21W band",
+     "value": "BELOW band",
+     "pct": null,
+     "score": -1.0,
+     "unit": "",
+     "note": "",
+     "tier": "P",
+     "asof": null
+    },
+    {
+     "name": "OBV vs 13-EMA",
+     "value": "below",
+     "pct": null,
+     "score": -1.0,
+     "unit": "",
+     "note": "",
+     "tier": "P",
+     "asof": null
+    },
+    {
+     "name": "Weekly RSI",
+     "value": 34.4808814684649,
+     "pct": null,
+     "score": 0.0,
+     "unit": "",
+     "note": "",
+     "tier": "P",
+     "asof": null
+    }
+   ],
+   "score": -1.0,
+   "line": 34677.27789045717
+  },
+  "M10": {
+   "pillars": {
+    "Cycle & Valuation": 1.8637631895425173,
+    "On-chain Behaviour": 0.17790542175514093,
+    "Flows & Demand": -1.2857142857142858,
+    "Derivatives & Positioning": 1.0,
+    "Macro & Liquidity": -0.9757395741231948,
+    "Technical": -1.0
+   },
+   "weights_used": {
+    "Cycle & Valuation": 25.0,
+    "On-chain Behaviour": 15.0,
+    "Flows & Demand": 20.0,
+    "Derivatives & Positioning": 10.0,
+    "Macro & Liquidity": 15.0,
+    "Technical": 15.0
+   },
+   "composite": 0.03912281738756409,
+   "verdict": "NEUTRAL",
+   "confidence": "L",
+   "n_same_sign": 0,
+   "ta": "AVOID",
+   "conflicts": [
+    {
+     "a": "Cycle & Valuation",
+     "sa": 1.8637631895425173,
+     "b": "Flows & Demand",
+     "sb": -1.2857142857142858,
+     "winner": "Cycle & Valuation",
+     "why": "larger weight x conviction (25 x 1.86)",
+     "mag": 141.72648638655613,
+     "text": "Cycle & Valuation says +1.86 (MVRV-Z -0.22 p4 (+2.0)), Flows & Demand says -1.29 (ETF net flow 20D -95,421 BTC p1 (-2.0)), Cycle & Valuation wins because larger weight x conviction (25 x 1.86)."
+    },
+    {
+     "a": "Cycle & Valuation",
+     "sa": 1.8637631895425173,
+     "b": "Technical",
+     "sb": -1.0,
+     "winner": "Technical",
+     "why": "the chart sets timing (direction from fundamentals, entries wait for the chart)",
+     "mag": 114.55052758170069,
+     "text": "Cycle & Valuation says +1.86 (MVRV-Z -0.22 p4 (+2.0)), Technical says -1.00 (Phase STAGE 4 DECLINE (-2.0)), Technical wins because the chart sets timing (direction from fundamentals, entries wait for the chart)."
+    },
+    {
+     "a": "Cycle & Valuation",
+     "sa": 1.8637631895425173,
+     "b": "Macro & Liquidity",
+     "sb": -0.9757395741231948,
+     "winner": "Cycle & Valuation",
+     "why": "larger weight x conviction (25 x 1.86)",
+     "mag": 113.58011054662848,
+     "text": "Cycle & Valuation says +1.86 (MVRV-Z -0.22 p4 (+2.0)), Macro & Liquidity says -0.98 (DXY 60D change 5.90% p94 (-2.0)), Cycle & Valuation wins because larger weight x conviction (25 x 1.86)."
+    },
+    {
+     "a": "Flows & Demand",
+     "sa": -1.2857142857142858,
+     "b": "Derivatives & Positioning",
+     "sb": 1.0,
+     "winner": "Flows & Demand",
+     "why": "larger weight x conviction (20 x 1.29)",
+     "mag": 68.57142857142857,
+     "text": "Flows & Demand says -1.29 (ETF net flow 20D -95,421 BTC p1 (-2.0)), Derivatives & Positioning says +1.00 (25d skew ~30D (put - call) 24.48 vol (+2.0)), Flows & Demand wins because larger weight x conviction (20 x 1.29)."
+    },
+    {
+     "a": "On-chain Behaviour",
+     "sa": 0.17790542175514093,
+     "b": "Flows & Demand",
+     "sb": -1.2857142857142858,
+     "winner": "Flows & Demand",
+     "why": "larger weight x conviction (20 x 1.29)",
+     "mag": 51.22668976142994,
+     "text": "On-chain Behaviour says +0.18 (LTH supply 30D change -2.76% p8 (-2.0)), Flows & Demand says -1.29 (ETF net flow 20D -95,421 BTC p1 (-2.0)), Flows & Demand wins because larger weight x conviction (20 x 1.29)."
+    }
+   ],
+   "timing": "Direction NEUTRAL; TA AVOID. Act only on the listed triggers.",
+   "scenarios": {
+    "BULL": {
+     "prob": 0.4592859899823084,
+     "ret": 0.8261664438974297,
+     "target": 82961.1345197896,
+     "sample": "conditional",
+     "n_days": 263,
+     "n_episodes": 6,
+     "needs": [
+      "Weekly closes back above realized price $52,059 then STH cost basis $71,874",
+      "ETF 20D net flow back above 0 BTC with Strategy buying resumed",
+      "Fed hike priced out or liquidity turning up"
+     ],
+     "early": "STH-SOPR > 1 on retests, LTH supply rising, hash-ribbon recovery cross, funding back to 0-10%"
+    },
+    "BASE": {
+     "prob": 0.38451256844737636,
+     "ret": 0.18512436262504872,
+     "target": 53839.15688461686,
+     "sample": "conditional",
+     "n_days": 273,
+     "n_episodes": 7,
+     "needs": [
+      "Range holds above the floor $58,249 / LTH cost basis $48,121 on weekly closes",
+      "ETF flows mixed (20D within the 25-75th percentile)",
+      "No forced treasury-company selling"
+     ],
+     "early": "Supply in profit stabilises, exchange net outflows, DVOL mean-reverts below its median"
+    },
+    "BEAR": {
+     "prob": 0.1562014415703152,
+     "ret": -0.44060308424706296,
+     "target": 25412.90961337007,
+     "sample": "conditional",
+     "n_days": 31,
+     "n_episodes": 2,
+     "needs": [
+      "Weekly close below $39,179 (macro Fib 0.786)",
+      "ETF 20D outflows beyond the 5th percentile (-52,790 BTC)",
+      "Treasury-company BTC sales confirmed in filings / Fed hiking into weak payrolls"
+     ],
+     "early": "Strategy mNAV < 0.8x, USDT < 0.995, LTH supply falling, funding positive into the decline"
+    }
+   },
+   "exp_return": 0.38180648031101694,
+   "scen_method": {
+    "mvrv_now": 0.8676374694120607,
+    "cond_days": 567,
+    "episodes": 9,
+    "g_now": 1.357238944815184,
+    "g_then_med_cond": 2.1681603954029183,
+    "g_then_med_unc": 1.556664257684255,
+    "episode_starts": [
+     "09/09/2011",
+     "20/12/2011",
+     "14/02/2012",
+     "04/10/2014",
+     "18/12/2014",
+     "20/11/2018",
+     "12/03/2020",
+     "13/06/2022",
+     "19/08/2022"
+    ],
+    "w_cond": 0.5,
+    "p_cond": {
+     "BULL": 0.4638447971781305,
+     "BASE": 0.48148148148148145,
+     "BEAR": 0.054673721340388004
+    },
+    "p_uncond": {
+     "BULL": 0.4508149010477299,
+     "BASE": 0.28754365541327126,
+     "BEAR": 0.2616414435389988
+    },
+    "tilt_pp": 0.19561408693782048,
+    "cond_med_180d": 0.6043793148443644,
+    "cond_med_540d": 2.1744130379610414
+   },
+   "kill": [
+    "UP \u2192 HOLD/BUY DIPS if one pillar alone reaches: Flows & Demand >= +0.02, On-chain Behaviour >= +1.92, Macro & Liquidity >= +0.76. Most reachable = Flows: ETF 20D net flow back above its median (+17,289 BTC) with stablecoin supply growing and Strategy buying",
+    "DOWN \u2192 REDUCE: Cycle & Valuation alone <= +0.51, or a weekly close below $34,677 (structure lost, TA bear target opens)",
+    "Either way: a Strategy 8-K showing BTC sales \u2192 DOWN (basic mNAV is already 0.70x, under 0.8x, so a sale is the live trigger); buying resumed at mNAV > 1.0x \u2192 UP"
+   ],
+   "line": "$34,677 closing basis",
+   "line_px": 34677.27789045717,
+   "tailwind": [
+    "Cycle & Valuation",
+    {
+     "name": "MVRV-Z",
+     "value": -0.2229488858054418,
+     "pct": 4.443079457456879,
+     "score": 2.0,
+     "unit": "",
+     "note": "",
+     "tier": "P",
+     "asof": null
+    }
+   ],
+   "risk": [
+    "Flows & Demand",
+    {
+     "name": "ETF net flow 20D",
+     "value": -95420.79422365001,
+     "pct": 0.5035971223021583,
+     "score": -2.0,
+     "unit": " BTC",
+     "note": "",
+     "tier": "S",
+     "asof": "02/12/2026"
+    }
+   ],
+   "flip": {
+    "Cycle & Valuation": {
+     "now": 1.8637631895425173,
+     "up_to": 2.9072719199922608,
+     "up_ok": false,
+     "dn_to": 0.5072719199922611,
+     "dn_ok": true
+    },
+    "On-chain Behaviour": {
+     "now": 0.17790542175514093,
+     "up_to": 1.9170866391713803,
+     "up_ok": true,
+     "dn_to": -2.0829133608286194,
+     "dn_ok": false
+    },
+    "Flows & Demand": {
+     "now": -1.2857142857142858,
+     "up_to": 0.018671627347893738,
+     "up_ok": true,
+     "dn_to": -2.981328372652106,
+     "dn_ok": false
+    },
+    "Derivatives & Positioning": {
+     "now": 1.0,
+     "up_to": 3.608771826124359,
+     "up_ok": false,
+     "dn_to": -2.3912281738756405,
+     "dn_ok": false
+    },
+    "Macro & Liquidity": {
+     "now": -0.9757395741231948,
+     "up_to": 0.7634416432930445,
+     "up_ok": true,
+     "dn_to": -3.236558356706955,
+     "dn_ok": false
+    },
+    "Technical": {
+     "now": -1.0,
+     "up_to": 0.7391812174162393,
+     "up_ok": true,
+     "dn_to": -3.2608187825837605,
+     "dn_ok": false
+    }
+   },
+   "contrib": {
+    "Cycle & Valuation": 0.4659407973856293,
+    "On-chain Behaviour": 0.02668581326327114,
+    "Flows & Demand": -0.2571428571428572,
+    "Derivatives & Positioning": 0.1,
+    "Macro & Liquidity": -0.14636093611847922,
+    "Technical": -0.15
+   },
+   "repair": {
+    "trigger": "(1) daily close > EMA21 $60,542 with OBV > 13-EMA; (2) close > $67,392 (max of EMA50, realized price); (3) weekly close > $73,551 (20W/21W band)",
+    "entry": null,
+    "stop": null,
+    "hard": null,
+    "t1": null,
+    "t2": null,
+    "rr": null,
+    "risk_usd": null,
+    "risk_pct": null,
+    "status": "NOT STARTED"
+   }
+  },
+  "M11": {
+   "rows": [
+    {
+     "v": "Spot BTC (self / qualified custody)",
+     "purity": "100%",
+     "cost": "Coinbase top-of-book spread <0.01 bp + venue fees; custody fee if third-party",
+     "liq": "24/7, deepest",
+     "track": "Exact",
+     "risk": "Key management / exchange counterparty if left on venue"
+    },
+    {
+     "v": "IBIT (US spot ETF)",
+     "purity": "~100% (720,403 BTC held, 3.58% of supply)",
+     "cost": "0.25% sponsor fee (P)",
+     "liq": "Largest US BTC ETF; US hours only",
+     "track": "Premium +0.50% on 03/12 (P); after-hours +0.19% vs spot at the same time",
+     "risk": "US-situs estate tax for non-US persons; gap risk vs 24/7 BTC"
+    },
+    {
+     "v": "FBTC (US spot ETF)",
+     "purity": "~100%",
+     "cost": "0.25% (S; Fidelity fact sheet is the answer)",
+     "liq": "US hours only",
+     "track": "Not checked this run",
+     "risk": "Same US-situs issue as IBIT"
+    },
+    {
+     "v": "HK spot ETFs",
+     "purity": "~100%",
+     "cost": "N/A (not pulled)",
+     "liq": "HK hours",
+     "track": "N/A",
+     "risk": "Data not pulled this run"
+    },
+    {
+     "v": "MSTR (Strategy)",
+     "purity": "Levered BTC + equity/credit risk",
+     "cost": "Basic mNAV 0.70x \u00b7 EV mNAV 1.11x",
+     "liq": "Deep US equity + options",
+     "track": "Claims/BTC NAV 53%",
+     "risk": "Forced-selling optics, dilution, MSCI exclusion, preferred-dividend load"
+    },
+    {
+     "v": "Listed miners",
+     "purity": "Low (hashprice beta + AI/HPC)",
+     "cost": "Hashprice $19.97/PH/day",
+     "liq": "US equities",
+     "track": "Poor",
+     "risk": "Treasury sales (MARA+Riot ~60.8k BTC in 2026, L); AI/HPC execution"
+    },
+    {
+     "v": "Options overlay (Deribit 26/02/2027)",
+     "purity": "Hedge / income on spot",
+     "cost": "90/75 put spread 4.26% of spot; 125% call 6.34%; collar net -2.08%",
+     "liq": "Deribit; IBIT chain via IBKR (not pulled)",
+     "track": "Basis vs ETF NAV",
+     "risk": "ATM IV 81.2 \u00b7 25d skew +18.0 vol"
+    }
+   ],
+   "overlay": {
+    "expiry": "26/02/2027",
+    "put_spread_90_75_pct": 4.259546620551837,
+    "strikes_ps": [
+     40000.0,
+     34000.0
+    ],
+    "call_110_pct": 11.345905892341786,
+    "k110": 49000.0,
+    "call_125_pct": 6.34017579710494,
+    "k125": 56000.0,
+    "collar_net_pct": -2.080629176553103,
+    "atm_iv": 81.1830728,
+    "skew": 17.950959836919157
+   },
+   "estate_threshold": 60000,
+   "alts": [
+    {
+     "name": "iShares Bitcoin ETF (AU)",
+     "venue": "ASX: IBIT",
+     "conid": 831038535
+    },
+    {
+     "name": "iShares Bitcoin ETF (CA)",
+     "venue": "Cboe Canada: IBIT / IBIT.U",
+     "conid": 753752734
+    },
+    {
+     "name": "Fidelity Physical Bitcoin ETP",
+     "venue": "Xetra/LSE/SIX: FBTC",
+     "conid": 550570560
+    },
+    {
+     "name": "Halogen Shariah Bitcoin ETF (MY)",
+     "venue": "Bursa Malaysia",
+     "conid": null
+    }
+   ],
+   "sizing": "PORTFOLIO MODE OFF \u2014 no positions read, no sizing"
+  },
+  "M12": {
+   "head": [
+    "Date",
+    "Close",
+    "Cycle day",
+    "Composite",
+    "P1 Cycle&Val",
+    "P2 On-chain",
+    "P3 Flows",
+    "P4 Derivs",
+    "P5 Macro",
+    "P6 Technical",
+    "Verdict",
+    "Conf",
+    "TA verdict",
+    "Line in the sand",
+    "Trigger",
+    "Stop",
+    "T1",
+    "Bull/Base/Bear",
+    "Kill switch"
+   ],
+   "row": [
+    "04/12/2026",
+    "45429.12",
+    "958",
+    "+0.04",
+    "+1.86",
+    "+0.18",
+    "-1.29",
+    "+1.00",
+    "-0.98",
+    "-1.00",
+    "NEUTRAL",
+    "L",
+    "AVOID",
+    "$34,677 closing basis",
+    "LONG close>40150 / BO close>=49077",
+    "34677",
+    "45000",
+    "46%/38%/16%",
+    "(1) UP \u2192 HOLD/BUY DIPS if one pillar alone reaches: Flows & Demand >= +0.02, On-chain Behaviour >= +1.92, Macro & Liquidity >= +0.76. Most reachable = Flows: ETF 20D net flow back above its median (+17,289 BTC) with stablecoin supply growing and Strategy buying \u00b7 (2) DOWN \u2192 REDUCE: Cycle & Valuation alone <= +0.51, or a weekly close below $34,677 (structure lost, TA bear target opens) \u00b7 (3) Either way: a Strategy 8-K showing BTC sales \u2192 DOWN (basic mNAV is already 0.70x, under 0.8x, so a sale is the live trigger); buying resumed at mNAV > 1.0x \u2192 UP"
+   ]
+  }
+ },
+ "health": [
+  {
+   "metric": "TV COINBASE:BTCUSD 1D (1500 bars, checksum PASS)",
+   "source": "TradingView get-ohlcv",
+   "tier": "P",
+   "asof": "05/12/2026",
+   "status": "OK",
+   "note": ""
+  },
+  {
+   "metric": "TV NASDAQ:QQQ 1D (1500 bars, checksum PASS)",
+   "source": "TradingView get-ohlcv",
+   "tier": "P",
+   "asof": "04/12/2026",
+   "status": "OK",
+   "note": ""
+  },
+  {
+   "metric": "TV SP:SPX 1D (1500 bars, checksum PASS)",
+   "source": "TradingView get-ohlcv",
+   "tier": "P",
+   "asof": "04/12/2026",
+   "status": "OK",
+   "note": ""
+  },
+  {
+   "metric": "TV NASDAQ:SOX 1D (1500 bars, checksum PASS)",
+   "source": "TradingView get-ohlcv",
+   "tier": "P",
+   "asof": "04/12/2026",
+   "status": "OK",
+   "note": ""
+  },
+  {
+   "metric": "TV TVC:GOLD 1D (1500 bars, checksum PASS)",
+   "source": "TradingView get-ohlcv",
+   "tier": "P",
+   "asof": "04/12/2026",
+   "status": "OK",
+   "note": ""
+  },
+  {
+   "metric": "TV TVC:DXY 1D (1500 bars, checksum PASS)",
+   "source": "TradingView get-ohlcv",
+   "tier": "P",
+   "asof": "04/12/2026",
+   "status": "OK",
+   "note": ""
+  },
+  {
+   "metric": "TV COINBASE:ETHUSD 1D (1500 bars, checksum PASS)",
+   "source": "TradingView get-ohlcv",
+   "tier": "P",
+   "asof": "05/12/2026",
+   "status": "OK",
+   "note": ""
+  },
+  {
+   "metric": "TV CME:BTC11 1D (1500 bars, checksum PASS)",
+   "source": "TradingView get-ohlcv",
+   "tier": "P",
+   "asof": "05/12/2026",
+   "status": "OK",
+   "note": ""
+  },
+  {
+   "metric": "Coin Metrics core (price, mcap, MVRV, supply, hashrate, issuance, fees, exchange flows)",
+   "source": "community-api.coinmetrics.io v4",
+   "tier": "P",
+   "asof": "04/12/2026",
+   "status": "OK",
+   "note": "realized cap derived = CapMrktCurUSD / CapMVRVCur (CapRealUSD not in community catalog)"
+  },
+  {
+   "metric": "Exchange flows (FlowIn/Out, SplyEx) latest day",
+   "source": "Coin Metrics",
+   "tier": "P",
+   "asof": "04/12/2026",
+   "status": "OK (flash)",
+   "note": "latest value is a flash estimate; revised later"
+  },
+  {
+   "metric": "Block height / 2,016-block timing",
+   "source": "mempool.space API",
+   "tier": "P",
+   "asof": "05/12/2026",
+   "status": "OK",
+   "note": ""
+  },
+  {
+   "metric": "STH / LTH realized price",
+   "source": "bitcoin-data.com (BGeometrics)",
+   "tier": "S",
+   "asof": "28/11/2026",
+   "status": "STALE (7d)",
+   "note": "free tier: ~4y history, 7-day publication delay"
+  },
+  {
+   "metric": "Production cost (miningCost)",
+   "source": "bitcoin-data.com (BGeometrics)",
+   "tier": "S",
+   "asof": "28/11/2026",
+   "status": "STALE (7d)",
+   "note": "7-day delay"
+  },
+  {
+   "metric": "Gold price (TVC:GOLD) / above-ground stock 219,891 t",
+   "source": "TradingView / World Gold Council",
+   "tier": "P",
+   "asof": "04/12/2026",
+   "status": "OK",
+   "note": "stock as of 31/12/2025"
+  },
+  {
+   "metric": "Difficulty / pools (1W)",
+   "source": "mempool.space API",
+   "tier": "P",
+   "asof": "04/12/2026",
+   "status": "OK",
+   "note": ""
+  },
+  {
+   "metric": "Miner reserves / outflows",
+   "source": "-",
+   "tier": "-",
+   "asof": "N/A",
+   "status": "N/A",
+   "note": "no free primary source; weight dropped"
+  },
+  {
+   "metric": "LTH supply / supply in profit / Reserve Risk / >=5Y HODL",
+   "source": "bitcoin-data.com (BGeometrics)",
+   "tier": "S",
+   "asof": "04/12/2026",
+   "status": "OK",
+   "note": "free tier ~4y history; percentiles are vs 4y, not full history"
+  },
+  {
+   "metric": "STH-SOPR / aSOPR",
+   "source": "bitcoin-data.com (BGeometrics)",
+   "tier": "S",
+   "asof": "28/11/2026",
+   "status": "STALE (7d)",
+   "note": "free tier ~4y history; percentiles are vs 4y, not full history"
+  },
+  {
+   "metric": "Coin-days destroyed",
+   "source": "bitcoin-data.com (BGeometrics)",
+   "tier": "S",
+   "asof": "04/12/2026",
+   "status": "OK",
+   "note": "free tier ~4y history; percentiles are vs 4y, not full history"
+  },
+  {
+   "metric": "Whale cohorts (>= 1k BTC) / coin-age bands / LTH-SOPR",
+   "source": "bitcoin-data.com (BGeometrics)",
+   "tier": "S",
+   "asof": "04/12/2026",
+   "status": "OK",
+   "note": "address-based, not entity-adjusted; residual strips exchange (CM, P) + ETF (BGeo, S) in code"
+  },
+  {
+   "metric": "Named-wallet moves (dormant / Mt Gox / gov / treasuries)",
+   "source": "news citing Arkham, Whale Alert, Glassnode, Santiment",
+   "tier": "S/L",
+   "asof": "04/12/2026",
+   "status": "PARTIAL",
+   "note": "no free wallet-level primary feed; each item tiered in research file"
+  },
+  {
+   "metric": "US spot ETF daily net flow (BTC)",
+   "source": "bitcoin-data.com (BGeometrics)",
+   "tier": "S",
+   "asof": "02/12/2026",
+   "status": "OK",
+   "note": "issuer pages = answer; lead (Farside via news) used for 03-04/12 only"
+  },
+  {
+   "metric": "IBIT shares / basket / NAV / fee",
+   "source": "iShares product page",
+   "tier": "P",
+   "asof": "04/12/2026",
+   "status": "OK",
+   "note": ""
+  },
+  {
+   "metric": "Strategy holdings / capital stack / weekly 8-Ks",
+   "source": "SEC EDGAR 10-Q + 8-K",
+   "tier": "P",
+   "asof": "29/11/2026",
+   "status": "OK",
+   "note": "share count is a floor (late-Oct ATM not captured)"
+  },
+  {
+   "metric": "MSTR / IBIT / FBTC quotes",
+   "source": "IBKR get_price_snapshot",
+   "tier": "P",
+   "asof": "05/12/2026",
+   "status": "OK",
+   "note": "after-hours prints (FROZEN); market data only"
+  },
+  {
+   "metric": "Stablecoin supply USDT + USDC",
+   "source": "DefiLlama (on-chain circulating)",
+   "tier": "S",
+   "asof": "05/12/2026",
+   "status": "OK",
+   "note": "issuer attestation pages are the answer; on-chain supply used"
+  },
+  {
+   "metric": "Coinbase / Kraken / Upbit / OKX spot (premia)",
+   "source": "exchange public APIs",
+   "tier": "P",
+   "asof": "05/12/2026",
+   "status": "OK",
+   "note": ""
+  },
+  {
+   "metric": "HK spot ETF flows / holdings",
+   "source": "-",
+   "tier": "-",
+   "asof": "N/A",
+   "status": "N/A",
+   "note": "not pulled this run; weight dropped"
+  },
+  {
+   "metric": "Perp funding / OI (OKX, Deribit, Kraken, Hyperliquid)",
+   "source": "exchange public APIs",
+   "tier": "P",
+   "asof": "05/12/2026",
+   "status": "OK",
+   "note": ""
+  },
+  {
+   "metric": "Deribit options (skew, ATM IV, P/C, max pain), futures term, DVOL",
+   "source": "Deribit public API",
+   "tier": "P",
+   "asof": "05/12/2026",
+   "status": "OK",
+   "note": ""
+  },
+  {
+   "metric": "CME micro futures (MBTZ6/MBTF7)",
+   "source": "IBKR snapshot (delayed)",
+   "tier": "P",
+   "asof": "05/12/2026",
+   "status": "OK",
+   "note": "delayed quotes"
+  },
+  {
+   "metric": "CFTC COT (TFF, CME BTC + Micro)",
+   "source": "publicreporting.cftc.gov",
+   "tier": "P",
+   "asof": "01/12/2026",
+   "status": "OK",
+   "note": ""
+  },
+  {
+   "metric": "Binance / Bybit funding & OI",
+   "source": "CoinGecko derivatives (aggregator)",
+   "tier": "L",
+   "asof": "05/12/2026",
+   "status": "LEAD",
+   "note": "direct APIs not used; cross-check only"
+  },
+  {
+   "metric": "Liquidation clusters +/-10%",
+   "source": "-",
+   "tier": "-",
+   "asof": "N/A",
+   "status": "N/A",
+   "note": "CoinGlass lead-only; weight dropped"
+  },
+  {
+   "metric": "BitMEX funding",
+   "source": "bitmex.com API",
+   "tier": "P",
+   "asof": "N/A",
+   "status": "FAIL",
+   "note": "JSON decode error; venue dropped"
+  },
+  {
+   "metric": "Fed balance sheet / TGA / RRP",
+   "source": "FRED",
+   "tier": "P",
+   "asof": "02/12/2026",
+   "status": "OK",
+   "note": ""
+  },
+  {
+   "metric": "US M2 (M2SL)",
+   "source": "FRED",
+   "tier": "P",
+   "asof": "01/10/2026",
+   "status": "LAGGED (normal monthly release)",
+   "note": ""
+  },
+  {
+   "metric": "Euro-area M2",
+   "source": "ECB Data Portal (BSI)",
+   "tier": "P",
+   "asof": "01/10/2026",
+   "status": "LAGGED (normal monthly release)",
+   "note": ""
+  },
+  {
+   "metric": "China / Japan / UK M2",
+   "source": "-",
+   "tier": "-",
+   "asof": "N/A",
+   "status": "N/A",
+   "note": "FRED OECD series stale, TV quota exhausted; global M2 proxy = US + EZ only"
+  },
+  {
+   "metric": "UST 2Y/10Y, 10Y real, breakeven, EFFR",
+   "source": "FRED",
+   "tier": "P",
+   "asof": "03/12/2026",
+   "status": "OK",
+   "note": ""
+  },
+  {
+   "metric": "DXY",
+   "source": "TradingView TVC:DXY",
+   "tier": "P",
+   "asof": "04/12/2026",
+   "status": "OK",
+   "note": ""
+  },
+  {
+   "metric": "FedWatch hike probability",
+   "source": "news citing CME FedWatch",
+   "tier": "L",
+   "asof": "04/12/2026",
+   "status": "LEAD",
+   "note": "context only; not scored"
+  },
+  {
+   "metric": "FOMC calendar",
+   "source": "federalreserve.gov",
+   "tier": "P",
+   "asof": "05/12/2026",
+   "status": "OK",
+   "note": ""
+  },
+  {
+   "metric": "Quantum / AI-cryptanalysis claims",
+   "source": "web (papers, regulators, company releases via press) \u2014 research file",
+   "tier": "S/L",
+   "asof": "04/12/2026",
+   "status": "OK",
+   "note": "no primary-source demonstration of a break exists; company qubit claims are unverified"
+  },
+  {
+   "metric": "Regulation / policy statuses",
+   "source": "web (primary where available) \u2014 see research file",
+   "tier": "P/S",
+   "asof": "05/12/2026",
+   "status": "OK",
+   "note": "each item carries its own tier and URL"
+  }
+ ],
+ "rules": "\nSCORING RULES (fixed in code; change only via review)\n Scale: every sub-signal and pillar is scored -2..+2 (+ = bullish for the stated horizon). Pillar = mean of its\n available sub-signals; composite = weight-averaged pillars, weights re-normalised over pillars with data.\n Percentile maps: low-is-good  s = clip((50 - pct)/20, -2, +2)  (pct 10 -> +2, 30 -> +1, 50 -> 0, 70 -> -1, 90 -> -2)\n                  high-is-good s = clip((pct - 50)/20, -2, +2)\n P1 Cycle & Valuation: MVRV-Z, Mayer, power-law residual, Puell, thermocap multiple, price/200W SMA, STH-MVRV \u2014\n    each scored low-is-good on the mean of its two percentiles (full history; since 09/07/2016). Cycle-clock and\n    S2F are reported with weight 0 (hypotheses, n = 3 cycles).\n P2 On-chain Behaviour: LTH supply 30D change (high-good), supply in profit (low-good), STH-SOPR 7D (low-good,\n    loss realisation = capitulation), exchange net flow 30D (low-good), >=5Y supply 30D change (high-good),\n    CDD 30D (low-good), Reserve Risk (low-good), price/production cost (low-good), hash ribbon\n    (recovery cross <=30D = +2; capitulation ongoing = -1; else 0). Network activity: weight 0 (custody distortion).\n P3 Flows & Demand: ETF 20D and 5D net flow percentiles (high-good); absorption ratio (ETF + Strategy net buys)\n    / issuance over 28D, s = clip(ratio, -2, +2); stablecoin 30D change percentile (high-good); Coinbase premium\n    (> +10bp +1, < -10bp -1, else 0); Korea premium (> +3% -1 retail heat, < 0% +0.5, else 0); Strategy basic mNAV\n    (< 1.0 -1, > 1.5 +1, else 0).\n P4 Derivatives & Positioning (contrarian for CYCLE horizon): OI-weighted funding, trailing-24h average,\n    annualised (< -5% +2, -5..0 +1, 0..10 0, 10..30 -1, > 30 -2); CME basis ann. from time-matched quotes\n    (< 0 +2, 0..5 +1, 5..15 0, > 15 -2); OI/mcap percentile (> 90 with funding >= 0 -2 crowded long; > 90 with\n    funding < 0 +1 crowded short; < 20 +1 deleveraged; else 0); 25d skew ~30D (puts over calls > +10 vol +2, > +5 +1, < -5 -1, else 0);\n    DVOL percentile (> 90 +1, < 10 -1, else 0); term structure (backwardation +1, ann. basis > 15% -1, else 0).\n P5 Macro & Liquidity: Fed net liquidity 13W % change percentile (high-good); global-M2 proxy YoY percentile\n    (high-good; proxy = US + EZ only, flagged); DXY 60D change percentile (low-good); 10Y real yield 60D change\n    percentile (low-good); rate path 2Y - EFFR (> +25bp -1, < -25bp +1, else 0).\n P6 Technical: phase (STAGE 2 +2, REPAIR +1, BASE 0, STAGE 3 -1, STAGE 4 -2); weekly close vs 20W SMA/21W EMA band\n    (above both +1, below both -1, else 0); OBV vs its 13-EMA (above +1, below -1); weekly RSI (< 30 +1, > 70 -1).\n Verdict: >= +0.8 ACCUMULATE | +0.3..+0.8 HOLD / BUY DIPS | -0.3..+0.3 NEUTRAL | -0.8..-0.3 REDUCE | <= -0.8 AVOID.\n Sign dead-band: a pillar or composite with |score| < 0.10 has no sign (flat).\n Confidence: H if >= 4 of 6 pillars share the composite's sign AND the TA verdict agrees; M if >= 3 share it\n    (including >= 4 without TA agreement); else L. A flat composite has no sign \u2192 L.\n TA verdict: BUY = phase STAGE 2/REPAIR, OBV >= 13-EMA and a LONG plan with R/R >= 1.5 within 1 ATR of price;\n    AVOID = STAGE 4 with OBV < 13-EMA and close < EMA21; else WAIT. A TA WAIT/AVOID is never overridden into BUY.\n Scenarios (365D forward, centre of the CYCLE horizon): buckets BEAR r <= -25% | BASE -25%..+50% | BULL >= +50%.\n    Historical 365D returns are first de-trended for power-law growth decay: r_adj = (1 + r) x g_now / g_then - 1,\n    g(d) = ((d + 365) / d) ^ slope (slope fitted in M2). Amplitude compression beyond that is not modelled.\n    p = w * P(bucket | MVRV within +/-0.10 of today) + (1 - w) * P(bucket | all days since 09/07/2016),\n    w = min(0.5, n_episodes / 10); then tilt 5pp per composite point from BEAR to BULL (or reverse), floor 5%.\n    Target = today x (1 + median return of the bucket), conditional sample if the bucket holds >= 30 days from\n    >= 2 separate episodes, else unconditional. Expected return = sum(p x bucket median).\n Conflicts: any two non-flat pillars of opposite sign with |difference| >= 1.0 are named. Direction: the pillar with the\n    larger weight x |score| wins. Timing: Technical wins (the chart sets timing).\n"
+}
