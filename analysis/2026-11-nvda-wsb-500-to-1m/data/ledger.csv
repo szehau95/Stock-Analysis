@@ -1,0 +1,12 @@
+seq,date,time_et,event,leg,right,strike,expiry,contracts,amount_usd,nvda_ref,amount_status,timing_status,contract_status,sources,note
+0,2026-11-11,,START,,,,,,500,,reported,inferred,,lapaas;univest;ndtv,Starting stake of $500
+1,2026-11-11,16:00,BUY,A,P,,,,500,173.73,reported,inferred,unknown,lapaas,$500 of NVDA puts. Strike/expiry/size not reported. Timing inferred: the resignation news hit in the Nov 11 after-hours session
+2,2026-11-12,09:30,SELL,A,P,,,,20000,150.99,reported,inferred,unknown,lapaas;univest,Puts worth ~$20000 after the resignation gap-down (40x). Sale time inferred (NVDA opened -13.1% then rallied)
+3,2026-11-19,,CHECKPOINT,B,,,,,80000,,reported,unknown,,lapaas;ndtv,Peak ~$80000. Trades between Nov 12 and Nov 20 not itemised in any coverage
+4,2026-11-20,,CHECKPOINT,B,,,,,40000,,reported,unknown,,lapaas;ndtv,Drawdown to ~$40000 before the call bet
+5,2026-11-20,15:30,BUY,C,C,140,2026-11-25,145,19000,126.03,reported,inferred,strike inferred; expiry and contracts reported,bloomberg via notebookcheck/tyrian;lapaas;cnbctv18,145 'way out of the money' calls. Cost $19000 (Bloomberg) / ~$20000 (Lapaas). Entry time inferred (last hour of Friday's slide)
+6,2026-11-23,09:30,SELL,C,C,140,2026-11-25,145,395900,167.04,derived,reported,strike inferred,notebookcheck;tyrian;gsmgotech,'SOLD AT OPEN. THANK YOU JENSEN.' Proceeds = $19000 cost + $376900 reported profit (Tyrian/GSMGoTech: ~$395900)
+7,2026-11-23,,CHECKPOINT,D,,,,,660000,,reported,unknown,,lapaas,Account ~$660000 after the call trade. Not explained by the itemised trades
+8,2026-11-24,,BUY,E,P,135,,5000,360000,,reported,inferred,strike and contracts reported; expiry not reported,lapaas,5000 x $135 puts for ~$360000. Bought Nov 23 or Nov 24 (date not reported)
+9,2026-11-24,16:00,MARK,E,P,135,,5000,180000,155.38,reported,reported,,lapaas,Unrealised loss ~$180000 at the Nov 24 close
+10,2026-11-25,,SELL,E,P,135,,5000,740000,,reported,reported,,lapaas,Sold for ~$740000; profit 'around $381000' reported. Sale time not reported (NVDA 141.17-145.98 between 09:30 and 10:30)
