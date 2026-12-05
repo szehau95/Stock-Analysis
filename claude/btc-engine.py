@@ -2023,11 +2023,15 @@ def m10(ctx):
         ups = sorted([(k, v["up_to"]) for k, v in flip.items() if v["up_ok"]], key=lambda z: z[1] - avail[z[0]])
         up_txt = ", ".join(f"{k} >= {fn(t_, 2, True)}" for k, t_ in ups[:3]) or "no single pillar"
         dn_any = [k for k, v in flip.items() if v["dn_ok"]]
+        mn = ctx["res"].get("M5", {}).get("strategy", {}).get("mnav_basic", np.nan)
+        part3 = (f"Either way: a Strategy 8-K showing BTC sales → DOWN (basic mNAV is already {fn(mn, 2)}x, under 0.8x, so a sale is "
+                 "the live trigger); buying resumed at mNAV > 1.0x → UP") if ok(mn) and mn < 0.8 else \
+            "Either way: a Strategy 8-K showing BTC sales or basic mNAV < 0.8x → DOWN; buying resumed at mNAV > 1.0x → UP"
         kill = [f"UP → HOLD/BUY DIPS if one pillar alone reaches: {up_txt}. Most reachable = Flows: ETF 20D net flow back above its "
                 f"median ({fn(etf.get('med_20d_btc'), 0, True)} BTC) with stablecoin supply growing and Strategy buying",
                 ("DOWN → REDUCE: " + (", ".join(f"{k} alone <= {fn(flip[k]['dn_to'], 2, True)}" for k in dn_any) if dn_any else "no single pillar can do it; needs funding froth (> +10% ann.) "
                  "+ LTH supply still falling") + f", or a weekly close below {fu(line)} (structure lost, TA bear target opens)"),
-                "Either way: a Strategy 8-K showing BTC sales or basic mNAV < 0.8x → DOWN; buying resumed at mNAV > 1.0x → UP"]
+                part3]
         line_txt = f"{fu(line)} closing basis"
     # cover: tailwind / risk = strongest positive / negative sub-signal across pillars (weighted)
     allsubs = [(k, s) for k in avail for s in _subs_of(ctx, k) if ok(s["score"])]
