@@ -1,0 +1,62 @@
+
+<section class="part" id="stick">
+<div class="band"><div class="wrap">
+<h2>7 · What every drawdown has in common, and why to stick with the plan</h2>
+<p>Every big fall was built from the same three pieces, and none of them was v3 holding TQQQ through a full bear market.</p>
+</div></div>
+<div class="wrap">
+
+<div class="tw">
+<div class="scen" style="--c:var(--s-hedge)"><h4>1 · Crash before exit</h4><p>The first 20–35% of a sudden fall happens before two closes can confirm it (2010, 2011, 2015, 2020, 2026).</p></div>
+<div class="scen" style="--c:var(--s-qq)"><h4>2 · Whipsaw chop</h4><p>3–10 small losing re-entries while QQQ hovers near its 200-day (2004–05, 2008, 2015–16, 2022). This is usually the bigger cost.</p></div>
+<div class="scen" style="--c:var(--s-bounce)"><h4>3 · Bounce caught in a crash</h4><p>Rare, and capped at 10 days (9/11, Oct 2008).</p></div>
+</div>
+
+<h3>Why stick with it</h3>
+<ul>
+<li><b>It never held TQQQ through a real bear.</b> Even TQQQ 2-close, with the same exits, lost 85% in 2000–02, 53% in 2008 and 41% in 2022, because each exit comes after TQQQ has already fallen hard. v3 made 29% through 2000–02, lost 5% in 2008 and made 3% in 2022.</li>
+<li><b>Every fall ended at a new high.</b> Every plan fall of 10% or more was back at its old high within about 10 months of the bottom; for 100% v3 it took 4 to 44 months. What ended each v3 fall was always the next re-entry, often right after a loss.</li>
+<li><b>The losses are small and frequent; the wins are big and rare.</b> Losing trades averaged −8%; winning trades averaged +90%. Skipping trades after a loss removes the winners, not the losers. <a href="#trades">See every trade in the scorecard.</a></li>
+<li><b>Your gut is right sometimes, but not often enough.</b> In the dot-com drill it won twice and lost six times (<a href="#d2000-score">the discipline scorecard</a>).</li>
+</ul>
+
+<h3>Your rules for the bad weeks</h3>
+<p>Print this list and keep it next to wherever you place your orders.</p>
+<ul class="check">
+<li>I will act at the next open after every signal, even when it feels wrong.</li>
+<li>I will take the next re-entry, especially after a losing trade.</li>
+<li>I won’t drop the PSQ hedge because the market is rallying.</li>
+<li>I won’t sell a dip by hand while QQQ is above its 200-day.</li>
+<li>I’ll judge v3 over 2–3 years, not over one bad stretch.</li>
+<li>I’ll keep v3 at 20% of the plan and rebalance only when a sleeve drifts 5 points from target.</li>
+<li>I’ll judge the plan on its worst fall (−33% in the backtest), not on how far it trails 100% v3 in a good year.</li>
+</ul>
+
+<h3 id="notes">Data notes</h3>
+<ul>
+<li><b>Simulated funds:</b> TQQQ launched in 2010, PSQ in 2006 and VOO in 2010, so all three are modelled. TQQQ is 3× QQQ’s daily return less fees and borrowing costs, calibrated to the real fund. PSQ is −1× QQQ less fees. VOO is S&amp;P 500 total return.</li>
+<li><b>QQQ data:</b> dividend-adjusted, from github.com/nateGeorge/simulate_leveraged_ETFs. Prices quoted as percentages, not dollars, because adjusted prices differ from what traded at the time.</li>
+<li><b>Trades:</b> 0.1% cost per trade. Taxes and real-world slippage are not included.</li>
+<li><b>Why it starts on 31 May 2000:</b> the original’s price data begins with QQQ’s launch in Mar 1999, so the first 200-day average exists in Dec 1999. The true earlier breakout was probably in Oct 1998.</li>
+<li><b>Market events</b> (Fed moves, 9/11, Enron, WorldCom, the Iraq war) are added for context. The rules never used them.</li>
+<li><b>Gold:</b> GLD’s daily closes from its launch in Nov 2004 (so GLD’s 0.40% yearly fee is included), and monthly gold prices (datasets/gold-prices on GitHub) before that, spread evenly across trading days. Before Nov 2004, gold’s swings within a month therefore look a little calmer than they really were.</li>
+<li><b>Index sleeve:</b> 50% VOO, 25% RSP, 12.5% SPMO and 12.5% MOAT, built from each fund’s yearly total returns. Before a fund existed, its index stands in: equal-weight S&amp;P 500 for RSP, MSCI USA Momentum for SPMO, Morningstar Wide Moat Focus for MOAT from 2007, and VOO for MOAT in 2000–06. Within each year the sleeve follows VOO’s daily path.</li>
+</ul>
+<h4>About this edition</h4>
+<ul>
+<li><b>What is unchanged:</b> the rules, every result, every table and every action log are the original’s. Only the explanations, the layout and the charts are new.</li>
+<li><b>QQQ in the charts:</b> the price lines, the 200-day average and the indicator panels are drawn from QQQ’s dividend-adjusted daily closes (Yahoo Finance), shown as a % change from a stated day, for the same reason the original avoids dollar prices.</li>
+<li><b>Indicator readings:</b> drill 1 quotes the original’s own readings. Where a volatility, 2-day RSI or distance-from-the-200-day reading is quoted for a date the original gives no number for (the rule cards and examples in parts 1 and 2, and the “why it switched” lists from drill 2 on), it is computed for this edition from those closes. Such readings can differ by a rounding step from the original’s data, and a reading is left out where it would disagree with the logged action.</li>
+<li><b>Value lines:</b> they join the values in the action logs (each action, plus the highest and lowest value between actions), so smaller wiggles in between are not drawn. TQQQ 2-close is logged only at its trades.</li>
+<li><b>The growth chart</b> at the top is rebuilt from the year-by-year returns, which are rounded to whole percents, and scaled to the reported values on 13 Nov 2026.</li>
+<li><b>The trade chart</b> in the scorecard measures each trade on the 100% v3 values logged at the two signal closes.</li>
+</ul>
+
+<footer>
+<p>A plain-English edition of “20/30/50 across 26 years: every correction, action by action (2000–2026)”, dated 16 Nov 2026. Everything here is a backtest of one set of rules, written up for study. It is not a forecast, and it is not personal financial advice.</p>
+</footer>
+</div>
+</section>
+</main>
+</body>
+</html>
