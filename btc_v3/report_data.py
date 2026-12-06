@@ -114,7 +114,9 @@ for k in ORDER:
     seg[k] = {}
     for nm, a, b in SEGS:
         e = EQ[k].loc[a:b]
-        seg[k][nm] = dict(total=f(e.iloc[-1] / e.iloc[0] - 1), cagr=f(cagr(e)), maxdd=f(max_dd(e)[0]))
+        d_, p_, t_ = max_dd(e)
+        seg[k][nm] = dict(total=f(e.iloc[-1] / e.iloc[0] - 1), cagr=f(cagr(e)), maxdd=f(d_),
+                          dd_peak=str(p_.date()), dd_bottom=str(t_.date()))
 R["segments"] = seg
 R["yearly"] = {k: {str(y): f(v) for y, v in yearly(EQ[k]).items()} for k in ORDER}
 
@@ -164,7 +166,7 @@ ladder = [pack("1x 2-close on the 140-day", runp(L1), "trend only"),
           pack("+ cycle window", runp(L2), "no new buys Q4 post-halving year to end of midterm year"),
           pack("+ stretched: sell a third at 2.4x and 3.0x the 200-day", runp(L3), ""),
           pack("+ accumulation in a mature bear = BTC-v3", runp(BTC_V3), ""),
-          pack("+ 2x when calm (optional) = BTC-v3 + 2x", runp(BTC_V3_2X), "")]
+          pack("+ 2x tier: calm, early in the cycle = BTC-v3 + 2x", runp(BTC_V3_2X), "")]
 P1 = ONE_X_200
 P2 = replace(P1, use_lev=True, stretch_hi=9e9, stretch_lo=9e9)
 P3 = replace(P1, use_lev=True)
@@ -178,18 +180,25 @@ R["ladder"] = ladder
 R["literal_ladder"] = literal_ladder
 
 # ================================================================ 4. costs and execution
+R["cost_calibration"] = CAL = json.load(open(ROOT / "data" / "cost_calibration.json"))
+CM_BITX = CostModel(fee_lev=0.0185, c0=CAL["BITX"]["c0"])          # each fund's own fitted cost
+CM_BITU = CostModel(fee_lev=0.0095, c0=CAL["BITU"]["c0"])
+CM_PRICE_ONLY = CostModel(c0=CAL["calibrated"]["price_only_c0"])  # the first fit, distributions counted as losses
 cost_rows = []
 for nm, p, cm in [("BTC-v3, orders at the signal close", BTC_V3, CM), ("BTC-v3, orders one day later", replace(BTC_V3, lag=1), CM),
                   ("BTC-v3, orders two days later", replace(BTC_V3, lag=2), CM),
                   ("BTC-v3, 0.5% a trade", replace(BTC_V3, trade_cost=0.005), CM),
                   ("BTC-v3 + 2x, 2x fund cost by market state (base)", BTC_V3_2X, CM),
-                  ("BTC-v3 + 2x, flat 26%/yr fund drag", BTC_V3_2X, CostModel(kind="flat")),
+                  ("BTC-v3 + 2x, at BITU's own cost", BTC_V3_2X, CM_BITU),
+                  ("BTC-v3 + 2x, at BITX's own cost", BTC_V3_2X, CM_BITX),
+                  (f"BTC-v3 + 2x, flat {CM.flat:.0%}/yr fund drag", BTC_V3_2X, CostModel(kind="flat")),
                   ("BTC-v3 + 2x, fund drag x1.5", BTC_V3_2X, CostModel(stress=1.5)),
+                  ("BTC-v3 + 2x, fund drag x2", BTC_V3_2X, CostModel(stress=2.0)),
+                  ("BTC-v3 + 2x, cost fitted to fund prices without distributions", BTC_V3_2X, CM_PRICE_ONLY),
                   ("BTC-v3 + 2x, margin loan at T-bill + 1.5%", BTC_V3_2X, CostModel(kind="margin")),
                   ("BTC-v3 + 2x, orders one day later", replace(BTC_V3_2X, lag=1), CM)]:
     cost_rows.append(pack(nm, runp(p, cm=cm)))
 R["costs"] = cost_rows
-R["cost_calibration"] = json.load(open(ROOT / "data" / "cost_calibration.json"))
 
 # ================================================================ 5. parameter robustness
 mas = [100, 120, 130, 140, 150, 160, 180, 200, 220, 250, 290]

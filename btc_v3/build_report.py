@@ -98,6 +98,17 @@ def fig(name, cap, alt):
     return f'<figure><img src="data:image/png;base64,{b}" alt="{esc(alt)}"><figcaption>{cap}</figcaption></figure>'
 
 
+WORDS = "zero one two three four five six seven eight nine ten".split()
+
+
+def word(n):
+    return WORDS[n] if 0 <= n < len(WORDS) else str(n)
+
+
+def ordinal(n):
+    return f"{n}{'th' if 10 <= n % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(n % 10, 'th')}"
+
+
 def yrs(k):
     return {y: v for y, v in YR[k].items() if y != "2011"}
 
@@ -121,6 +132,10 @@ phase2 = {r["bucket"]: r for r in R["fwd_phase_730"]}
 lad = R["ladder"]; llad = R["literal_ladder"]
 wf = R["walk_forward"]
 cal = R["cost_calibration"]
+X2 = json.load(open(OUT / "study_2x.json"))          # the 2x study (study_2x.py)
+XV = {v["name"]: v for v in X2["variants"]}
+LV = "Since 2x ETFs (Jul 2023)"                     # the study window that starts with the first 2x fund
+DIST = json.load(open(ROOT / "data" / "etf_distributions.json"))
 acc_n = len(NOW["acc_buys"])
 acc_avg = eps[-1]["avg"] if eps and not eps[-1]["entry"] else None
 proj = R["proj140"]
@@ -148,21 +163,22 @@ A(f"""
 <header class="band hero">
   <p class="kicker">Backtest 2012–2026 · data to {dt(R['as_of'])} · written {dt('2026-12-06')}</p>
   <h1>BTC-v3: the v3 rules, rebuilt for Bitcoin's four-year cycle</h1>
-  <p class="dek">Copied as they are, the v3 rules lose to buying and holding Bitcoin. Rebuilt around a 20-week trend line and
+  <p class="dek">Copied as they are, the v3 rules only match buying and holding Bitcoin over 2012–26, and fall far behind it after 2020. Rebuilt around a 20-week trend line and
   Benjamin Cowen's halving cycle, they returned {pct(v3['cagr'])} a year from 2012 to 2026, against {pct(bh['cagr'])} for buy and hold. Their worst fall was
-  {pct(v3['max_dd'])}, against {pct(bh['max_dd'])}. Today the rules hold {pct(NOW['v3_weights'].get('cash'))} in T-bills and are buying Bitcoin every week.</p>
+  {pct(v3['max_dd'])}, against {pct(bh['max_dd'])}. A 2x tier, used only in calm stretches of the pre-halving and halving years, lifts the return to {pct(v3x['cagr'])} a year,
+  at the price of a deeper fall since 2020: {pct(S20['BTC-v3 + 2x']['maxdd'])} against {pct(S20['BTC-v3']['maxdd'])}. Today the rules hold {pct(NOW['v3_weights'].get('cash'))} in T-bills and are buying Bitcoin every week.</p>
   <div class="tiles">
-    <div class="tile"><b>{pct(v3['cagr'])}</b><span>a year, 2012–2026<br>buy &amp; hold {pct(bh['cagr'])}</span></div>
-    <div class="tile"><b>{pct(v3['max_dd'])}</b><span>worst fall<br>buy &amp; hold {pct(bh['max_dd'])}</span></div>
-    <div class="tile"><b>{pct(S20['BTC-v3']['cagr'])}</b><span>a year, 2020–2026<br>buy &amp; hold {pct(S20['Buy & hold']['cagr'])}, worst fall {pct(S20['BTC-v3']['maxdd'])} vs {pct(S20['Buy & hold']['maxdd'])}</span></div>
+    <div class="tile"><b>{pct(v3['cagr'])}</b><span>a year, 2012–2026<br>with the 2x tier {pct(v3x['cagr'])}; buy &amp; hold {pct(bh['cagr'])}</span></div>
+    <div class="tile"><b>{pct(v3['max_dd'])}</b><span>worst fall ({mon_yr(v3['dd_bottom'])})<br>since 2020 {pct(S20['BTC-v3']['maxdd'])}; with the 2x tier {pct(S20['BTC-v3 + 2x']['maxdd'])}</span></div>
+    <div class="tile"><b>{pct(S20['BTC-v3']['cagr'])}</b><span>a year, 2020–2026<br>with the 2x tier {pct(S20['BTC-v3 + 2x']['cagr'])}; buy &amp; hold {pct(S20['Buy & hold']['cagr'])}</span></div>
     <div class="tile accent"><b>{pct(NOW['v3_weights'].get('cash'))} cash</b><span>today; {acc_n} of 26 weekly buys made<br>since {dt(NOW['acc_buys'][0]['date']) if acc_n else '—'}</span></div>
   </div>
-  {fig('equity', f"Growth of $100,000 put to work on 1 Jan 2012. Log scale: each gridline is ten times the one below. The dollar values are far beyond what Bitcoin's market could have absorbed in 2012–2015; read them as multiples. BTC-v3 + 2x is the optional leveraged tier.", 'Line chart of four strategies from 2012 to 2026')}
+  {fig('equity', f"Growth of $100,000 put to work on 1 Jan 2012. Log scale: each gridline is ten times the one below. The dollar values are far beyond what Bitcoin's market could have absorbed in 2012–2015; read them as multiples. BTC-v3 + 2x adds the 2x tier.", 'Line chart of four strategies from 2012 to 2026')}
 </header>
 """)
 
 A("""<nav class="scroll toc"><a href="#answer">The answer</a><a href="#rules">The rules</a><a href="#translate">From v3 to BTC-v3</a>
-<a href="#score">Scorecard</a><a href="#pieces">What each rule adds</a><a href="#cycle">The cycle, tested</a><a href="#calendar">Cycle calendar</a>
+<a href="#score">Scorecard</a><a href="#pieces">What each rule adds</a><a href="#lev2x">The 2x tier</a><a href="#cycle">The cycle, tested</a><a href="#calendar">Cycle calendar</a>
 <a href="#drills">Drills</a><a href="#moves">Sharpest moves</a><a href="#robust">Robustness</a><a href="#now">Where we are now</a>
 <a href="#discipline">Discipline</a><a href="#notes">Data notes</a><a href="#sources">Sources</a></nav>""")
 
@@ -189,8 +205,8 @@ Each line gives the evidence from 2012–2026.</p>
   f"All {wt140['in_window']} trend entries made in this window since 2012 lost money ({pct(wt140['compound'])} compounded). From post-halving Q4, the next 12 months returned a median {pct(post_q4['median'], sign=True)}; from midterm Q1, {pct(mid_q1['median'], sign=True)}."],
  ["<b>Hold cash</b><br>through the midterm year", "After the exit, the money sits in T-bills until accumulation starts. No bounce trades, no inverse-fund hedge.",
   f"On Bitcoin, v3's bounce trades and its hedge both lowered returns, by {pts(llad[4]['cagr']-llad[3]['cagr'], 1).lstrip(MINUS)} and {pts(llad[5]['cagr']-llad[4]['cagr'], 1).lstrip(MINUS)} a year. T-bills paid {tb_yr[2023]:.1f}% in 2023 and {tb_yr[2026]:.1f}% in 2026."],
- ["<b>Leverage</b><br>optional, narrow", "2x only when calm (20-day volatility under 55%), not stretched, in the pre-halving year (except Jul–Sep) or the halving year, and never in the risk-off window.",
-  f"2x adds {pts(v3x['cagr']-v3['cagr']).lstrip('+')} a year over 2012–26 and {pts(S20['BTC-v3 + 2x']['cagr']-S20['BTC-v3']['cagr']).lstrip('+')} over 2020–26. But the 2020–26 worst fall deepens from {pct(S20['BTC-v3']['maxdd'])} to {pct(S20['BTC-v3 + 2x']['maxdd'])}."],
+ ["<b>Add 2x</b><br>when calm, early in the cycle", "Hold a 2x fund (BITU) instead of 1x in the pre-halving year (not Jul–Sep) and the halving year, while 20-day volatility is 60% or less and Bitcoin is under 2.0× its 200-day average. Never in the risk-off window. Take the full tier if a 50% fall in the sleeve is bearable, half of it (1.5x) if 40% is the limit, none if 30% is.",
+  f"The tier adds {pts(v3x['cagr']-v3['cagr']).lstrip('+')} a year over 2012–26, {pts(S20['BTC-v3 + 2x']['cagr']-S20['BTC-v3']['cagr']).lstrip('+')} over 2020–26 and {pts(XV['BTC-v3 + 2x']['windows'][LV]['cagr']-XV['BTC-v3 (1x)']['windows'][LV]['cagr']).lstrip('+')} since mid-2023, when the first 2x Bitcoin fund began trading. The 2020–26 worst fall deepens from {pct(S20['BTC-v3']['maxdd'])} to {pct(S20['BTC-v3 + 2x']['maxdd'])}. All {X2['walk_forward']['n']} versions of the tier tested beat 1x in 2020–26, and all fell further."],
 ], cls="stack", num_from=9)}
 <div class="callout">
 <h3>What the rules say on 6 December 2026</h3>
@@ -200,7 +216,8 @@ This is Q4 of the midterm year, so the risk-off window runs to <b>31 Dec 2026</b
 BTC-v3 holds <b>{pct(NOW['v3_weights'].get('cash'))} in T-bills and {pct(NOW['v3_weights'].get('acc'))} in Bitcoin</b>. Its first {acc_n} weekly accumulation buys
 averaged {usd(acc_avg)} and are {pct(eps[-1]['vs_entry'])} so far. <b>Do:</b> keep making the weekly buy, the same dollar amount (next due {next_buy.day} {MON[next_buy.month-1]}), for up to {26 - acc_n} more weeks.
 From 1 Jan 2027, go fully in at the second daily close above the 140-day average. That average is {usd(NOW['sma140'])} today; if Bitcoin stays where it is,
-it falls to about {usd(p_flat['2027-02-01'])} by 1 Feb and {usd(p_flat['2027-03-01'])} by 1 Mar. <b>Don't:</b> buy the whole position early, trade bounces, or add leverage.</p>
+it falls to about {usd(p_flat['2027-02-01'])} by 1 Feb and {usd(p_flat['2027-03-01'])} by 1 Mar. With the 2x tier, that entry is at 2x if 20-day volatility is 60% or less by then; it is {pct(NOW['vol20'])} today.
+<b>Don't:</b> buy the whole position early, trade bounces, or buy the 2x fund before 2027.</p>
 </div>
 </section>""")
 
@@ -230,10 +247,10 @@ cards = [
      "3-month T-bills (or a T-bill ETF / USD money-market fund).",
      f"Cash paid {tb_yr[2026]:.1f}–{tb_yr[2023]:.1f}% a year in 2023–26 and protects the gains made in the bull market.",
      "2022: Bitcoin fell 64% over the year. BTC-v3 sat in T-bills from 5 Dec 2021 until accumulation began on 8 Nov 2022."),
-    ("Optional: 2x", "Calm (20-day volatility under 55%; back to 1x above 60%), not stretched (under 2.0× the 200-day; back at 1.8×), pre-halving year except Jul–Sep, or halving year",
-     "Swaps the 1x holding for a 2x daily fund (BITX/BITU). Steps back to 1x when any condition fails.",
-     "2x pays only in calm early-cycle uptrends. 2x Bitcoin funds cost about 25–27% a year more than twice Bitcoin's return, because of futures carry.",
-     "13 Jan 2023, re-entry straight into 2x at $19,869 (volatility 33%)."),
+    ("2x tier", "Pre-halving year (not Jul–Sep) or halving year; 20-day volatility 60% or less; Bitcoin under 2.0× its 200-day average. Never in the risk-off window",
+     "Holds a 2x daily fund (BITU, or BITX) instead of 1x. Back to 1x when volatility goes above 60% or Bitcoin reaches 2.0× (2x again below 55% and 1.8×), and on 1 Jan of the post-halving year. The trend exit sells everything as usual.",
+     f"Calm early-cycle uptrends are where a daily 2x fund loses least to volatility. With their distributions added back, the funds returned {pct(cal['BITU']['flat_drag'])} (BITU) to {pct(cal['BITX']['flat_drag'])} (BITX) a year less than twice Bitcoin's daily return: fees and futures carry.",
+     "13 Jan 2023: re-entry straight into 2x at $19,869 (volatility 33%). Back to 1x on 13 Mar 2023, when volatility reached 66% during the US bank failures."),
 ]
 cards_html = "".join(f"""<div class="card"><h3>{n}</h3><p class="trig">{t}</p><dl><dt>Does</dt><dd>{d}</dd><dt>Why</dt><dd>{w}</dd>
 <dt>Real case</dt><dd>{c}</dd></dl></div>""" for n, t, d, w, c in cards)
@@ -241,9 +258,9 @@ A(f"""
 <section class="band" id="rules">
 <h2>The rules, one card each</h2>
 <p class="lead">BTC-v3 decides once a day, at Bitcoin's daily close (00:00 UTC, 08:00 in Malaysia). Orders go in at that close, or at the next
-US session for an ETF; the backtest tested both and found no material difference (see Robustness).</p>
+US session for an ETF. The backtest tested a full day's delay: it made little difference to 1x over 2012–26, but cost the 2x tier about {pts(S20['BTC-v3 + 2x']['cagr'] - next(r for r in X2['costs'] if r['name'] == 'Orders one day later')['cagr_b']).lstrip('+')} a year in 2020–26 (see The 2x tier).</p>
 <div class="cards">{cards_html}</div>
-<p><b>What BTC-v3 never does:</b> read the news; act on a trend buy signal inside the risk-off window; trade bounces or hedge with inverse funds; sell a dip by hand while Bitcoin is
+<p><b>What BTC-v3 never does:</b> read the news; act on a trend buy signal inside the risk-off window; hold the 2x fund in a post-halving or midterm year; trade bounces or hedge with inverse funds; sell a dip by hand while Bitcoin is
 above its 140-day average; skip a weekly accumulation buy because the last one lost.</p>
 </section>""")
 
@@ -257,14 +274,14 @@ first translated on the guide's own logic, then tested on Bitcoin. Rules that lo
 {table(["v3 rule (QQQ / TQQQ)", "BTC-v3", "Why", "Kept?"], [
  ["Second close above / below the 200-day average", "Second daily close above / below the 140-day (20-week) average",
   "140 days is the 20-week simple average in Cowen's 'bull market support band'. On Bitcoin, 120–150 days formed a plateau of best results, and the walk-forward test chose the same range from 2012–19 data alone. The 200-day version still beats buy and hold.", "Changed"],
- ["3x TQQQ while QQQ volatility is under 35% (back under 32%)", "Core: 1x only. Optional 2x when Bitcoin's 20-day volatility is under 55% (back to 1x above 60%)",
-  f"Same volatility-decay budget: 3x at 35% costs about as much as 2x at 60%. Real 2x Bitcoin ETFs lagged twice Bitcoin's return by {pct(cal['BITX']['flat_drag'])} (BITX) and {pct(cal['BITU']['flat_drag'])} (BITU) a year (futures carry). Copied literally, the 2x tier cut 2020–26 returns from {pct(llad[0]['cagr_b'])} to {pct(llad[1]['cagr_b'])} a year.", "Narrowed"],
+ ["3x TQQQ while QQQ volatility is under 35% (back under 32%)", "2x tier: 2x while Bitcoin's 20-day volatility is 60% or less (again below 55% after a step-down), in the pre-halving and halving years only",
+  f"Same volatility-decay budget: 3x at 35% costs about as much as 2x at 60%. With their distributions added back, real 2x Bitcoin ETFs returned {pct(cal['BITX']['flat_drag'])} (BITX) and {pct(cal['BITU']['flat_drag'])} (BITU) a year less than twice Bitcoin's daily return (fees and futures carry). Used in any year, as v3 uses TQQQ, 2x cut the 200-day rule's 2020–26 return from {pct(llad[0]['cagr_b'])} to {pct(llad[1]['cagr_b'])} a year. Limited to the early cycle in BTC-v3, it added {pts(S20['BTC-v3 + 2x']['cagr']-S20['BTC-v3']['cagr']).lstrip('+')}.", "Narrowed"],
  ["Stretched: TQQQ → QQQ at 25% above the 200-day", "Sell a third at 2.4× the 200-day; another third at 3.0×",
-  f"With no 3x to step down from, 'stretched' becomes a partial sale. It cut the worst fall from {pct(lad[1]['maxdd'])} to {pct(lad[2]['maxdd'])} and the worst 12 months from {pct(lad[1]['worst12'])} to {pct(lad[2]['worst12'])}, at a cost of {pts(lad[1]['cagr']-lad[2]['cagr']).lstrip(MINUS)} a year.", "Changed"],
+  f"With no 3x to step down from, 'stretched' becomes a partial sale. It cut the worst fall from {pct(lad[1]['maxdd'])} to {pct(lad[2]['maxdd'])} and the worst 12 months from {pct(lad[1]['worst12'])} to {pct(lad[2]['worst12'])}, at a cost of {pts(lad[1]['cagr']-lad[2]['cagr']).lstrip('+')} a year.", "Changed"],
  ["Bank two-thirds of TQQQ into VOO at +75%", "Dropped",
   f"Bitcoin's bull runs gain 10–100×, so banking at every +75% leaves the money mostly out of the market. Banking lowered returns ({pct(llad[2]['cagr'])} → {pct(llad[3]['cagr'])} a year) and barely changed the worst fall.", "Dropped"],
  ["Bounce trade: RSI(2) under 5 while out", "Dropped", f"Sharp drops in a Bitcoin bear market kept going more often than they bounced. Cost {pts(llad[4]['cagr']-llad[3]['cagr'],1).lstrip(MINUS)} a year.", "Dropped"],
- ["Hedge: half the cash in PSQ after 40 days out", "Dropped", f"The −1x fund (BITI) loses in Bitcoin's 30–50% bear-market rallies and lagged −1x Bitcoin by {pct(cal['BITI']['flat_drag'],1)} a year. Cost {pts(llad[5]['cagr']-llad[4]['cagr'],1).lstrip(MINUS)} a year.", "Dropped"],
+ ["Hedge: half the cash in PSQ after 40 days out", "Dropped", f"The −1x fund (BITI) tracked −1x Bitcoin closely ({pct(-cal['BITI']['flat_drag'],1)} a year better, with its distributions added back), but it loses in Bitcoin's 30–50% bear-market rallies. Cost {pts(llad[5]['cagr']-llad[4]['cagr'],1).lstrip(MINUS)} a year.", "Dropped"],
  ["—", "New: risk-off window", f"Cowen's cycle timing. All {wt140['in_window']} entries the plain 140-day rule made inside it lost money ({pct(wt140['compound'])} compounded); the 200-day rule's {wt200['in_window']} lost too.", "Added"],
  ["—", "New: accumulation", "Cowen's 'DCA in the second half of the midterm year', made mechanical: one year after the top, below the trend line, weekly.", "Added"],
  ["T-bills when out", "Same", "", "Kept"],
@@ -295,7 +312,7 @@ A(f"""
 <section class="band" id="score">
 <h2>Scorecard: BTC-v3 beat buy and hold with a much smaller worst fall</h2>
 <p class="lead">Each column starts with $100,000 in cash on 1 Jan 2012, pays 0.1% a trade, earns T-bill interest while out, and ends at the
-{dt(R['as_of'])} close. The 2x funds carry their measured cost. '2-close' means the plain rule the guide started from: buy at the second
+{dt(R['as_of'])} close. The 2x funds carry their measured cost, distributions included. '2-close' means the plain rule the guide started from: buy at the second
 close above the average, sell everything at the second close below, nothing else.</p>
 {table(["Strategy", "End value", "A year", "Worst fall", "Worst 12 months", "Worst 3 years", "Losing years", "Sharpe", "Time in Bitcoin"], rows, cls="firstwide")}
 <h3>By halving cycle: yearly return, with worst fall below</h3>
@@ -322,14 +339,181 @@ A(f"""
 {table(hd, ladrows, cls="firstwide")}
 <p>The cycle window does the most work. It removes the losing re-entries during the bear market and lifts returns in both eras.
 The stretched sales give up some return in exchange for a much smaller worst fall: worst 12 months {pct(lad[1]['worst12'])} → {pct(lad[2]['worst12'])}.
-That is the trade v3's banking rule makes on QQQ. Accumulation adds a little in both eras. The 2x tier adds return but deepens the 2020–26 worst fall.</p>
+That is the trade v3's banking rule makes on QQQ. Accumulation adds a little in both eras. The 2x tier adds more return than any other rule, and deepens the 2020–26 worst fall (see The 2x tier).</p>
 <h3>Copying the v3 rules to Bitcoin unchanged (200-day, 2x for 3x)</h3>
 {table(hd, lladrows, cls="firstwide")}
-<p>Copied literally, v3 earns <b>{pct(lit['cagr'])}</b> a year, less than buy and hold's {pct(bh['cagr'])}, and only {pct(S20['v3 copied literally']['cagr'])} a year in 2020–26. Its worst fall is <b>{pct(lit['max_dd'])}</b>, and it is happening now:
-from {dt(lit['dd_peak'])} to {dt(lit['dd_bottom'])}. Three things went wrong. The 2x tier deepened the worst fall from {pct(llad[0]['maxdd'])} to {pct(llad[1]['maxdd'])} and cut 2020–26 returns from
+<p>Copied literally, v3 earns <b>{pct(lit['cagr'])}</b> a year, the same as buy and hold's {pct(bh['cagr'])}, and only {pct(S20['v3 copied literally']['cagr'])} a year in 2020–26, against {pct(S20['Buy & hold']['cagr'])}.
+Its worst fall was <b>{pct(lit['max_dd'])}</b> ({mon_yr(lit['dd_peak'])} to {mon_yr(lit['dd_bottom'])}), and a {pct(SEG['v3 copied literally']['2020–26']['maxdd'])} fall that began on {dt(SEG['v3 copied literally']['2020–26']['dd_peak'])} is still running.
+Three things went wrong. Used in any calm market, 2x deepened the worst fall from {pct(llad[0]['maxdd'])} to {pct(llad[1]['maxdd'])} and cut 2020–26 returns from
 {pct(llad[0]['cagr_b'])} to {pct(llad[1]['cagr_b'])} a year: the funds cost about {pct(cc['flat'])} a year more than twice Bitcoin's return, and more in hot markets.
 Banking at +75% pulled money out of Bitcoin's bull runs, costing {pts(llad[2]['cagr']-llad[3]['cagr']).lstrip('+')} a year overall. Bounce trades and the hedge then cut 2020–26 returns from
 {pct(llad[3]['cagr_b'])} to {pct(llad[5]['cagr_b'])} a year. Without the calm filter, the plain 2x 2-close rule fell {pct(-two['max_dd'])} in 2013.</p>
+</section>""")
+
+# ---- 5b. the 2x tier (study_2x.py)
+x1, xx, x15 = XV["BTC-v3 (1x)"], XV["BTC-v3 + 2x"], XV["BTC-v3 + 1.5x"]
+xall, xnf = XV["2x in all four years"], XV["2x on every entry, no filters"]
+
+
+def _w(v, w):
+    return v["windows"][w] if w in v["windows"] else v["cycles"][w]
+
+
+def _cd(v, w):
+    s_ = _w(v, w)
+    return f"{pct(s_['cagr'])}<br><small>{pct(s_['maxdd'])}</small>"
+
+
+def _df(v, w):
+    d_ = (_w(v, w)["cagr"] - _w(x1, w)["cagr"]) * 100
+    return f"<b>{'+' if d_ >= 0 else MINUS}{abs(d_):.1f}</b>"
+
+
+plab = {"2012–26": "2012–26", "2012–19": "2012–19", "2020–26": "2020–26", LV: "Jul 2023 to Dec 2026<br><small>2x funds trading</small>",
+        "2012–15": "Cycle 2012–15", "2016–19": "Cycle 2016–19", "2020–23": "Cycle 2020–23", "2024–26": "Cycle 2024–26*"}
+diffrows = [[plab[w], _cd(x1, w), _cd(xx, w), _df(xx, w), _cd(x15, w), _df(x15, w)]
+            for w in ["2012–26", "2012–19", "2020–26", LV, "2012–15", "2016–19", "2020–23", "2024–26"]]
+vdesc = {"BTC-v3 (1x)": "No 2x", "BTC-v3 + 2x": "The 2x tier, as in the rules",
+         "BTC-v3 + 1.5x": "Half the money in the 2x fund and half in 1x, whenever the tier says 2x",
+         "2x in all four years": "The same filters, also in Jan–Sep of the post-halving year",
+         "2x on every entry, no filters": "The 2x fund for every trend position, in any year and any market"}
+varrows = [[(f"<b>{esc(k)}</b>" if k == "BTC-v3 + 2x" else esc(k)) + f"<br><small>{vdesc[k]}</small>"]
+           + [_cd(v, w) for w in ["2012–26", "2012–19", "2020–26", LV]]
+           + [f"{v['windows']['2012–26']['sharpe']:.2f}<br><small>{v['windows']['2020–26']['sharpe']:.2f}</small>", pct(v["windows"]["2012–26"]["in2x"])]
+           for k, v in XV.items()]
+PS, PER, YG = X2["periods_summary"], X2["periods"], X2["year_gain"]
+best_p, worst_p = max(PER, key=lambda r: r["gain"]), min(PER, key=lambda r: r["gain"])
+early_yrs = [y for y in YG if int(y) % 4 in (0, 3)]                 # halving (2012, 2016...) and pre-halving years
+early_g = {y: YG[y] for y in early_yrs if int(y) < 2026}
+eg_lo, eg_hi = min(early_g, key=early_g.get), max(early_g, key=early_g.get)
+post_g = {y: YG[y] for y in YG if int(y) % 4 == 1}
+chop = [r for r in PER if "2024-04-01" <= r["start"] <= "2024-09-30"]
+chop_txt = ", ".join(f"{dt(r['start'])} ({pct(r['ret_2x'], 0, True)})" for r in chop)
+xdd = xx["windows"]["2020–26"]
+dd1_live = x1["windows"][LV]
+chop_px = CLOSE[xdd["dd_peak"]:xdd["dd_bottom"]]
+n_stretch = sum(1 for r in PER if r["why"].startswith("stretched"))
+losers = [r for r in PER if r["gain"] < 0]
+WF2, RO = X2["walk_forward"], X2["rolling"]
+cst = {r["name"]: r for r in X2["costs"]}
+c_base, c_x2 = cst["Base: fund cost by market state (average of BITX and BITU)"], cst["Fund cost ×2"]
+c_po, c_lag = cst["Cost fitted to fund prices without their distributions"], cst["Orders one day later"]
+c_marg = cst["Margin loan at T-bill + 1.5% instead of a fund"]
+x1A, x1B = x1["windows"]["2012–26"], x1["windows"]["2020–26"]
+costrows = [[esc(r["name"]), pct(r["cagr"]), pts(r["cagr"] - x1A["cagr"], 1).replace(" points", ""), pct(r["cagr_b"]),
+             pts(r["cagr_b"] - x1B["cagr"], 1).replace(" points", ""), pct(r["dd_b"])] for r in X2["costs"]]
+sensrows = [[esc(r["group"]), esc(r["name"]), pct(r["cagr"]), pct(r["maxdd"]), pct(r["cagr_b"]), pct(r["dd_b"]), pct(r["in2x"])] for r in X2["sensitivity"]]
+sens2 = {r["name"]: r for r in X2["sensitivity"]}
+s_tight, s_none = sens2["1x above 55%, 2x again below 50%"], X2["sensitivity"][6]
+s_pre = sens2["pre-halving year only (not Jul–Sep)"]
+RF = X2["real_fund"]; RP = RF["replay"]; RBY = RF["by_year"]
+bu_rows = {r["signal"]: r for r in RP["BITU"]["rows"]}
+fundrows, gaps = [], []
+for r in RP["BITX"]["rows"]:
+    a_, b_ = r["signal"].split(" → ")
+    u = bu_rows.get(r["signal"])
+    gaps += [abs(r["fund"] - r["model"])] + ([abs(u["fund"] - u["model"])] if u else [])
+    fundrows.append([f"{dt(a_)} → {dt(b_)}", pct_small(r["fund"]), pct_small(u["fund"]) if u else "—", pct_small(r["model"]), pct_small(r["one"])])
+bx_on_bu = float(np.prod([1 + r["fund"] for r in RP["BITX"]["rows"] if r["signal"] in bu_rows]) - 1)
+fundrows.append([f"<b>All {RP['BITX']['used']} stretches</b>", f"<b>{pct_small(RP['BITX']['fund'])}</b>", "—", pct_small(RP["BITX"]["model"]), pct_small(RP["BITX"]["one"])])
+fundrows.append([f"<b>The {RP['BITU']['used']} since BITU's launch</b>", pct_small(bx_on_bu), f"<b>{pct_small(RP['BITU']['fund'])}</b>", pct_small(RP["BITU"]["model"]), pct_small(RP["BITU"]["one"])])
+both = [y for y in RBY["BITU"] if y in RBY["BITX"] and y != "life" and RBY["BITU"][y]["start"] == RBY["BITX"][y]["start"]]
+fund_gap = max(abs(RBY["BITX"][y]["fund"] - RBY["BITU"][y]["fund"]) for y in both)
+model_gap_late = max(abs(RBY[f][y]["fund"] - RBY[f][y]["model"]) for f in ("BITX", "BITU") for y in both)
+bx24 = RBY["BITX"]["2024"]
+in24 = [r for r in RP["BITX"]["rows"] if r["weeks"][:4] == "2024" and r["weeks"][-10:-6] == "2024"]
+in24_ratio = float(np.prod([(1 + r["fund"]) / (1 + r["model"]) for r in in24]))
+bitu_big = max(DIST["BITU"], key=lambda r: r[1])
+mixr = X2["mix_rebalance"]
+A(f"""
+<section class="band" id="lev2x">
+<h2>The 2x tier: what it adds, what it costs, and why it was optional</h2>
+<p class="lead">The 2x tier holds a 2x daily Bitcoin fund instead of 1x during calm stretches of the pre-halving and halving years. It is part of the rules, at a level
+chosen by the fall you can sit through: none, half or all of it. This section tests the tier on its own: the difference in yearly return in every period and cycle,
+wider and narrower uses of 2x, {WF2['n']} alternative settings, every monthly start date, higher costs, and the real funds' prices since 2023.</p>
+<h3>The difference in yearly return</h3>
+{table(["Period", "BTC-v3 (1x)", "BTC-v3 + 2x", "Difference (points)", "BTC-v3 + 1.5x", "Difference (points)"], diffrows, cls="firstwide", caption="Yearly return (CAGR) with the worst fall in the period below it. Each period starts with every version level.")}
+<p class="note">* to {dt(X2['as_of'])}. Sharpe ratio (return above T-bills ÷ volatility), 1x against the full tier: {x1A['sharpe']:.2f} and {xx['windows']['2012–26']['sharpe']:.2f} over 2012–26;
+{x1B['sharpe']:.2f} and {xdd['sharpe']:.2f} over 2020–26; {dd1_live['sharpe']:.2f} and {xx['windows'][LV]['sharpe']:.2f} since July 2023. Volatility over 2012–26: {pct(x1A['vol'])} and {pct(xx['windows']['2012–26']['vol'])}.</p>
+{fig('lev2x_years', f"Each bar compares the two versions over one calendar year, both starting it level. No bar: no 2x that year. The tier never holds 2x after the first close of a post-halving year, which explains the small bars for 2013, 2017 and 2025.", 'Bar chart of the 2x tier’s gain over 1x by calendar year')}
+<p>The tier held 2x on {pct(xx['windows']['2012–26']['in2x'])} of days, in {PS['n']} separate stretches. It finished ahead of 1x in every halving and pre-halving year,
+by {pct(early_g[eg_lo])} ({eg_lo}) to {pct(early_g[eg_hi])} ({eg_hi}). Its worst calendar year against 1x was {min(post_g, key=post_g.get)}, at {pct(min(post_g.values()), 1)}.
+Of the {PS['n']} stretches, {pct(PS['win'])} beat 1x. The median added {pct(PS['median'], 1)}; the best, {dt(best_p['start'])} to {dt(best_p['end'])}, added {pct(best_p['gain'])}
+(2x {pct(best_p['ret_2x'], 0, True)} against 1x {pct(best_p['ret_1x'], 0, True)}); the worst, {dt(worst_p['start'])} to {dt(worst_p['end'])}, cost {pct(-worst_p['gain'])}
+(2x {pct(worst_p['ret_2x'])} against 1x {pct(worst_p['ret_1x'])}).
+By December 2026 the tier had {X2['end_ratio']:.1f} times as much money as 1x. But {pct(X2['log_gain_share']['2012–19'])} of that extra growth came in 2012–19, before any 2x Bitcoin fund existed.</p>
+{fig('lev2x_dd', f"Fall from the previous peak since 2020. Where only one line shows, the two versions were identical (both at 1x or in cash).", 'Drawdown chart of BTC-v3 and BTC-v3 + 2x since 2020')}
+<p>The cost is depth. From its {dt(xdd['dd_peak'])} peak to {dt(xdd['dd_bottom'])}, the tier fell <b>{pct(xdd['maxdd'])}</b>; 1x fell {pct(dd1_live['maxdd'])} over almost the same months
+({dt(dd1_live['dd_peak'])} to {dt(dd1_live['dd_bottom'])}). Bitcoin moved sideways between {usd(chop_px.min())} and {usd(chop_px.max())} for seven months after its March 2024 high,
+and the tier went to 2x {word(len(chop))} times in that span: {chop_txt}. All {word(len(chop))} lost.</p>
+
+<h3>Wider and narrower uses of 2x</h3>
+{table(["Version", "2012–26", "2012–19", "2020–26", "Jul 2023 to Dec 2026", "Sharpe", "Time in 2x"], varrows, cls="firstwide", caption="Yearly return with the worst fall below. Sharpe over 2012–26, with 2020–26 below.")}
+<p>Using 2x more widely earned more in 2012–19 and less after 2020. Allowed in the post-halving year as well, 2x made {pct(xall['windows']['2012–19']['cagr'])} a year in 2012–19 but
+only {pct(xall['windows']['2020–26']['cagr'])} in 2020–26, against the tier's {pct(xdd['cagr'])}. With no filters at all, 2x on every entry earned the most over 2012–26 ({pct(xnf['windows']['2012–26']['cagr'])})
+and a little more than the tier in 2020–26 ({pct(xnf['windows']['2020–26']['cagr'])}), but it fell {pct(-xnf['windows']['2012–26']['maxdd'])} in 2013 and {pct(-xnf['windows']['2020–26']['maxdd'])} after 2020,
+and since mid-2023 it made {pct(xnf['windows'][LV]['cagr'])} a year against the tier's {pct(xx['windows'][LV]['cagr'])}. The cycle calendar and the calm filter are what make 2x pay.</p>
+
+<h3>Does it survive other settings, start dates and costs?</h3>
+<ul>
+<li><b>Settings chosen on 2012–19, judged on 2020–26.</b> {WF2['n']} versions of the tier were tested: six calm filters (step-down at 50–70% volatility, or none), six stretch
+filters (1.5–3.0× the 200-day, or none) and five sets of years. Every one beat 1x in 2020–26 (median {pct(WF2['median_cagrB'])} a year, 10th percentile {pct(WF2['p10_cagrB'])}, against {pct(WF2['one_x_B'])}),
+and every one had a deeper worst fall (median {pct(WF2['median_ddB'])}, against {pct(WF2['one_x_ddB'])}). The version that did best in 2012–19 (no calm filter, step-down at {WF2['pick']['stretch']},
+2x also in the post-halving year) made {pct(WF2['pick']['cagrB'])} a year in 2020–26 with a {pct(WF2['pick']['ddB'])} fall. The published settings ranked {ordinal(WF2['base_rank_B'])} of {WF2['n']} in 2020–26.</li>
+<li><b>Every monthly start since 2012.</b> Over any four years, the tier ended ahead of 1x from every start ({RO['4y']['n']} starts; median {pct(RO['4y']['median'], 0, True)} more money,
+worst {pct(RO['4y']['worst'], 0, True)}). Over two years it was ahead {pct(RO['2y']['ahead'])} of the time and behind {pct(RO['2y']['behind'])} (worst {pct(RO['2y']['worst'])}, from {mon_yr(RO['2y']['worst_start'])}).
+Over one year: ahead {pct(RO['1y']['ahead'])}, level {pct(RO['1y']['level'])} (no 2x in those 12 months), behind {pct(RO['1y']['behind'])} (worst {pct(RO['1y']['worst'])}, from {mon_yr(RO['1y']['worst_start'])}).</li>
+<li><b>Costs.</b> At twice the measured fund cost, the tier still added {pts(c_x2['cagr'] - x1A['cagr'], 1).lstrip('+')} a year over 2012–26 and {pts(c_x2['cagr_b'] - x1B['cagr'], 1).lstrip('+')} over 2020–26.
+A day's delay cost almost as much as doubling the fund cost in 2020–26 ({pct(c_lag['cagr_b'])} a year) and deepened the worst fall more than any cost case, to {pct(c_lag['dd_b'])},
+because a late step-down in a sharp drop is paid at 2x.</li>
+<li><b>The real funds.</b> Each 2x stretch since mid-2023 was replayed with the funds' own weekly closes, distributions added back, from the first Friday after the signal (table below).
+Over the {RP['BITX']['used']} stretches since October 2023, BITX returned {pct(RP['BITX']['fund'], 0, True)}, against {pct(RP['BITX']['model'], 0, True)} for the model's 2x and {pct(RP['BITX']['one'], 0, True)} for 1x.
+Over the {RP['BITU']['used']} since BITU's launch, all in the 2024 chop, BITU returned {pct(RP['BITU']['fund'], 0, True)}, against {pct(RP['BITU']['model'], 0, True)} and {pct(RP['BITU']['one'], 1, True)}.
+In every stretch the model was within {max(gaps) * 100:.0f} points of the fund. Over whole calendar years it ran ahead of BITX in the 2023–24 bull (2024: {pct(bx24['model'], 0, True)} against {pct(bx24['fund'], 0, True)}),
+but that gap built up in weeks when the tier was not at 2x: over its {word(len(in24))} 2x stretches inside 2024, BITX did {pct(in24_ratio - 1, 1)} {'better' if in24_ratio >= 1 else 'worse'} than the model.
+In 2025 and 2026 the model was within {model_gap_late * 100:.0f} points of both funds.</li>
+</ul>
+{table(["Change", "Setting", "2012–26", "Worst fall", "2020–26", "Worst fall", "Time in 2x"], sensrows, num_from=2, caption="One setting of the tier changed at a time")}
+<p>A tighter calm filter (1x above 55%) did better after 2020: {pct(s_tight['cagr_b'])} a year with a {pct(s_tight['dd_b'])} fall. No calm filter raised the worst fall to {pct(s_none['maxdd'])}.
+The stretch filter barely mattered: it ended {n_stretch} of the {PS['n']} stretches, because the calm filter usually stepped down first. Limiting 2x to the pre-halving year cut the
+2020–26 fall to {pct(s_pre['dd_b'])} and kept {pct(s_pre['cagr_b'])} a year, because it skipped 2024. But it gives up the halving-year gains of 2012 and 2016, and choosing it after
+seeing 2024 would be hindsight. Taking half of the tier (1.5x) lowers the risk without a new calendar bet.</p>
+{table(["Cost case", "2012–26", "vs 1x", "2020–26", "vs 1x", "2020–26 worst fall"], costrows, caption="The tier under other cost assumptions. 'vs 1x' is the difference from BTC-v3 (1x) in points a year.")}
+{table(["2x stretch (signal dates)", "BITX", "BITU", "Model 2x", "1x Bitcoin"], fundrows, caption="The tier's 2x stretches since mid-2023, replayed with the real funds: Friday close to Friday close, distributions added back. One stretch shorter than a week is left out.")}
+<p>In 2026 so far, with Bitcoin down {pct(-RBY['BITX']['2026']['btc'])} to {dt(RBY['BITX']['2026']['end'])}, BITX lost {pct(-RBY['BITX']['2026']['fund'])} and BITU {pct(-RBY['BITU']['2026']['fund'])}.
+The tier held no 2x in 2026. A 2x fund held through a bear market is close to a total loss, which is why the tier steps down on 1 January of every post-halving year.</p>
+
+<h3>Why the 2x tier was optional in the first version</h3>
+<p>The first version kept 2x out of the core rules for four reasons. Three still hold. The fourth was an error, now corrected, and correcting it made the case for 2x stronger.</p>
+<ol>
+<li><b>Deeper falls, no better trade-off.</b> Since 2020 the tier's worst fall was {pct(xdd['maxdd'])}, against {pct(x1B['maxdd'])}, and its Sharpe ratio was lower ({xdd['sharpe']:.2f} against {x1B['sharpe']:.2f}).
+Over 2012–26 the two were about equal ({xx['windows']['2012–26']['sharpe']:.2f} and {x1A['sharpe']:.2f}). 2x buys more return with more risk, at about the rate the rules already earn: it is a bigger bet, not a better rule.</li>
+<li><b>Most of the evidence is simulated.</b> {pct(X2['log_gain_share']['2012–19'])} of the extra growth came in 2012–19. The first 2x Bitcoin fund, BITX, began trading in June 2023.
+Since then the tier has added {pts(xx['windows'][LV]['cagr'] - dd1_live['cagr'], 1).lstrip('+')} a year over {PS['n_live']} stretches at 2x: one cycle of real evidence.</li>
+<li><b>Used more widely, 2x hurts.</b> Held in any calm market, as v3 holds TQQQ, 2x cut the 200-day rule's 2020–26 return from {pct(llad[0]['cagr_b'])} to {pct(llad[1]['cagr_b'])} a year.
+The tier pays because of its narrow calendar, and the calendar rests on three completed cycles.</li>
+<li><b>The funds' cost was overstated.</b> The first version fitted the 2x cost to the funds' prices alone. BITX and BITU pay out much of what they earn as cash
+(BITX {usd(RF['drag']['BITX_paid'], 2)} a share from May 2024 to November 2026; BITU {usd(RF['drag']['BITU_paid'], 2)}, including {usd(bitu_big[1], 2)} on {dt(bitu_big[0])}),
+and a price-only fit counts every payout as a loss. It put the cost at about {pct(cc['price_only_flat'])} a year above twice Bitcoin's return. With the payouts added back
+it is {pct(RF['drag']['BITX'])} for BITX and {pct(RF['drag']['BITU'])} for BITU. Corrected, the tier's gain over 1x rose from {pts(c_po['cagr'] - x1A['cagr'], 1).lstrip('+')} to
+{pts(c_base['cagr'] - x1A['cagr'], 1).lstrip('+')} a year over 2012–26, and from {pts(c_po['cagr_b'] - x1B['cagr'], 1).lstrip('+')} to {pts(c_base['cagr_b'] - x1B['cagr'], 1).lstrip('+')} over 2020–26. It does not change reason 1.</li>
+</ol>
+
+<h3>How to use the 2x tier</h3>
+<ul>
+<li><b>Choose the level by the fall you can sit through.</b> Since 2020: 1x made {pct(x1B['cagr'])} a year with a worst fall of {pct(x1B['maxdd'])}; half 2x and half 1x,
+{pct(x15['windows']['2020–26']['cagr'])} and {pct(x15['windows']['2020–26']['maxdd'])}; the full tier, {pct(xdd['cagr'])} and {pct(xdd['maxdd'])}. Size the whole sleeve so that a fall of that size would be bearable.</li>
+<li><b>Which fund.</b> BITU (ProShares Ultra Bitcoin ETF, 0.95% a year) or BITX (2x Bitcoin Strategy ETF, 1.85%). BITU's measured cost was lower ({pct(RF['drag']['BITU'])} a year against {pct(RF['drag']['BITX'])}),
+but over different periods; in {' and '.join(both)}, when both traded all year, their returns were within {fund_gap * 100:.0f} points of each other. Prefer BITU for the fee. The 1x part stays in spot Bitcoin or IBIT.</li>
+<li><b>Switching.</b> A step-up sells the 1x holding and buys the 2x fund with all of it; a step-down does the reverse. There were {PS['n']} step-ups in 2012–26, between
+{min(v['n'] for v in X2['periods_by_year'].values())} and {max(v['n'] for v in X2['periods_by_year'].values())} in each year with 2x. The signal comes at the 00:00 UTC close (08:00 in Malaysia); trade at that evening's US session (Monday's, for a weekend signal), not a day later.</li>
+<li><b>Half the tier (1.5x).</b> At each step-up, put half of the money in the 2x fund and leave the split alone until the step-down. Over all {PS['n']} stretches that ended
+{pct(mixr['gap'])} ahead of the daily-rebalanced mix in the tables, because the 2x half grows in rallies.</li>
+<li><b>Taxes and product risk.</b> The backtest has no taxes. BITU and BITX pay taxable distributions, and for a non-US investor part of each may be withheld as US tax,
+depending on how the fund classifies it; IBIT pays none. Both funds reset daily and hold futures or swaps. A one-day fall of 50% in Bitcoin would wipe one out.</li>
+<li><b>Next chance: 2027.</b> No 2x before the risk-off window ends on 31 Dec 2026. In 2027, the pre-halving year, the re-entry goes straight to 2x if 20-day volatility is 60% or less;
+it is {pct(NOW['vol20'])} today. No 2x from July to September 2027; allowed again from October 2027 to the end of 2028.</li>
+</ul>
 </section>""")
 
 # ---- 6. the cycle tested
@@ -369,7 +553,7 @@ cowen_rows = [
      "The trend line is the 140-day (20-week) average, checked every day with the second-close rule.",
      f"His weekly version (two weekly closes below both lines) returned {pct(sens_by[next(k for k in sens_by if k.startswith('Cowen'))]['cagr'])} a year with a worst fall of {pct(sens_by[next(k for k in sens_by if k.startswith('Cowen'))]['maxdd'])}: it exits later."],
     ["In pre-halving years Bitcoin tends to lose the band in Q3", "Video, 25 Jul 2023", "No 2x from July to September of the pre-halving year.",
-     "Applies to the optional 2x tier only."],
+     "Applies to the 2x tier only."],
     ["Scale out as risk rises: sell more in each higher band", "Videos, 7 Sep 2020 and 29 Aug 2021",
      "Sell a third at 2.4× the 200-day average, another third at 3.0×: a public stand-in for his unpublished metric.",
      f"Cut the worst fall from {pct(lad[1]['maxdd'])} to {pct(lad[2]['maxdd'])}, and the worst 12 months from {pct(lad[1]['worst12'])} to {pct(lad[2]['worst12'])}."],
@@ -429,11 +613,11 @@ His current work uses the classic timing: his October and November 2026 memos pu
 
 # ---- 7. calendar
 cal_rows = [
-    ["Pre-halving year (2027)", "Recovery from the low", "Accumulation finishes; get in at the second close above the 140-day. Optional 2x when calm, except Jul–Sep.",
+    ["Pre-halving year (2027)", "Recovery from the low", "Accumulation finishes; get in at the second close above the 140-day. 2x tier: 2x when calm, except Jul–Sep.",
      f"{pct(phase['Pre-halving year Q1']['median'],0,True)} to {pct(phase['Pre-halving year Q4']['median'],0,True)}"],
-    ["Halving year (2028; halving about Apr 2028)", "Uptrend, often a mid-year shakeout", "Hold; exits and re-entries on the 140-day. Optional 2x when calm and not stretched.",
+    ["Halving year (2028; halving about Apr 2028)", "Uptrend, often a mid-year shakeout", "Hold; exits and re-entries on the 140-day. 2x tier: 2x when calm and not stretched.",
      f"{pct(phase['Halving year Q1']['median'],0,True)} to {pct(phase['Halving year Q4']['median'],0,True)}"],
-    ["Post-halving year, Jan–Sep (2029)", "The final run, with violent corrections", "Hold 1x. Sell a third at 2.4× the 200-day, another at 3.0×.",
+    ["Post-halving year, Jan–Sep (2029)", "The final run, with violent corrections", "Hold 1x (the 2x tier steps down on 1 Jan). Sell a third at 2.4× the 200-day, another at 3.0×.",
      f"{pct(phase['Post-halving year Q1']['median'],0,True)} (Q1) to {pct(phase['Post-halving year Q3']['median'],0,True)} (Q3)"],
     ["Post-halving year, Oct–Dec (2029)", "The top forms", "Risk-off window opens: no trend entries until 31 Dec of the midterm year. Exit at the second close below the 140-day.",
      pct(phase['Post-halving year Q4']['median'], 0, True)],
@@ -551,8 +735,9 @@ December 2017; its highest readings since were {mayer_peaks_since}. With diminis
 </ul>
 <h3>Costs and execution</h3>
 {table(["Variant", "A year", "Worst fall", "2020–26 a year", "2020–26 worst"], costs)}
-<p>Acting a day late, as a US-listed ETF would after a weekend signal, made no material difference. Neither did 0.5% a trade. The 2x tier is the cost-sensitive part.
-With a broker margin loan at the T-bill rate plus 1.5% instead of a 2x ETF, it would have earned much more. But a margin loan can be liquidated in a 40% one-day crash, and a daily 2x fund cannot.</p>
+<p>For 1x, acting a day late, as a US-listed ETF would after a weekend signal, made little difference over 2012–26, and 0.5% a trade cost about {pts(v3['cagr'] - next(r for r in R['costs'] if r['name'].startswith('BTC-v3, 0.5%'))['cagr']).lstrip('+')} a year.
+The 2x tier is the sensitive part: a day's delay cost it {pts(S20['BTC-v3 + 2x']['cagr'] - c_lag['cagr_b']).lstrip('+')} a year in 2020–26, and double the fund cost {pts(v3x['cagr'] - c_x2['cagr']).lstrip('+')} over 2012–26 (see The 2x tier).
+A broker margin loan at the T-bill rate plus 1.5% instead of a 2x fund would have earned {pts(c_marg['cagr'] - v3x['cagr']).lstrip('+')} a year more. But a margin loan can be liquidated in a 40% one-day crash, and a daily 2x fund cannot.</p>
 <h3>Every start year, and the worst possible starts</h3>
 {table(["Start", "BTC-v3 (a year / worst fall)", "BTC-v3 + 2x", "1x 2-close (200-day)", "Buy & hold"], rsrows)}
 <p>BTC-v3 beat buy and hold in {beat_bh} of {len(rs)} starts, including a start on the very day of each cycle top.</p>
@@ -588,7 +773,7 @@ January 2023. Past cycles bottomed at {', '.join(f"{r['bottom_mvrv']:.2f}" for r
 <ul>
 <li><b>Holding:</b> {pct(nw['v3_weights'].get('cash'))} T-bills, {pct(nw['v3_weights'].get('acc'))} Bitcoin from {acc_n} accumulation buys (average {usd(acc_avg)}, {pct(eps[-1]['vs_entry'])} now). The portfolio is {pct(-nw['v3_dd'])} below its {dt(nw['v3_peak_date'])} peak, while Bitcoin is {pct(-nw['dd_ath'])} below its own.</li>
 <li><b>Every 7 days</b> (next due {next_buy.day} {MON[next_buy.month-1]}): buy the same amount again, 1/26 of the sleeve's value at the first buy, for up to {26 - acc_n} more weeks, while Bitcoin stays below its 140-day average.</li>
-<li><b>From 1 Jan 2027</b> the risk-off window ends. At the second daily close above the 140-day average, everything goes into Bitcoin. With the optional 2x tier, it goes in at 2x if 20-day volatility is under 55% (it is {pct(nw['vol20'])} today).</li>
+<li><b>From 1 Jan 2027</b> the risk-off window ends. At the second daily close above the 140-day average, everything goes into Bitcoin. With the 2x tier, it goes in at 2x if 20-day volatility is 60% or less (it is {pct(nw['vol20'])} today); otherwise at 1x, stepping up to 2x once volatility falls below 55%, except in Jul–Sep 2027.</li>
 <li><b>No action</b> on any rally before 1 Jan 2027, however strong.</li>
 </ul>
 <h3>Where the 140-day line will be</h3>
@@ -623,7 +808,7 @@ A(f"""
 <li>Are we inside the risk-off window (1 Oct of a post-halving year to 31 Dec of a midterm year)? If so, skip every buy except accumulation.</li>
 <li>If in: has Bitcoin closed at 2.4× or 3.0× its 200-day average for the first time this trade? Sell a third.</li>
 <li>If out: has it been 365 days since the last all-time high, with Bitcoin below the 140-day? Then it is accumulation day, every 7 days.</li>
-<li>Optional 2x: is 20-day volatility under 55%, Bitcoin under 2.0× its 200-day, and is it the pre-halving year (not Jul–Sep) or the halving year?</li>
+<li>2x tier: is it the pre-halving year (not Jul–Sep) or the halving year, is 20-day volatility 60% or less, and is Bitcoin under 2.0× its 200-day? Then hold the 2x fund. After a step-down, wait for volatility below 55% and Bitcoin below 1.8×.</li>
 </ol></div>
 <div><h3>Rules for bad weeks</h3>
 <ul>
@@ -631,10 +816,12 @@ A(f"""
 <li><b>A re-entry fails within days:</b> take the exit. BTC-v3's losing trades cost {pct(-v3['avg_loss'], 1)} on average and {pct(-v3['worst'], 1)} at worst; the three in 2024 cost {pct(-whip24)} together. The next re-entry follows the same rule.</li>
 <li><b>Bitcoin rips during the risk-off window:</b> don't chase it; only the scheduled accumulation buys go ahead. All {wt140['in_window']} trend entries the plain 140-day rule made in that window since 2012 lost money.</li>
 <li><b>Bitcoin is far above the 140-day line and you want to sell it all:</b> only the 2.4× and 3.0× sales and the trend exit decide.</li>
+<li><b>The 2x fund falls 20% in a week:</b> leave the step-down to the volatility, stretch and trend rules. Of the tier's {len(losers)} losing 2x stretches, {sum(1 for r in losers if r['days'] <= 31)} were over within a month.</li>
 <li><b>The cycle seems broken:</b> the calendar only blocks trend entries for 15 months every 4 years. The trend rule still decides everything else.</li>
 </ul></div>
 </div>
 <p><b>Sizing.</b> As with v3 in the guide's 20/30/50 plan, size the BTC-v3 sleeve so that its own worst fall ({pct(v3['max_dd'])} in the backtest) and Bitcoin's (−85%) would be bearable.
+With the 2x tier, plan for the sleeve to halve even in a normal cycle: it fell {pct(-S20['BTC-v3 + 2x']['maxdd'])} in 2024.
 The rules decide when the sleeve holds Bitcoin. They don't decide how much of your money the sleeve should be.</p>
 </section>""")
 
@@ -647,8 +834,10 @@ A(f"""
 over {VAL['bitstamp_overlap_days']:,} days (median gap {VAL['bitstamp_dev_median_abs_pct']:.2f}%; daily-return correlation {VAL['daily_return_corr_since_2014_03']:.3f} since March 2014; {sum(v for k, v in VAL['bitstamp_days_dev_gt5pct_by_year'].items() if k in ('2011', '2012'))} of the {VAL['bitstamp_days_dev_gt5pct']} days more than 5% apart fall in 2011–12, the Mt. Gox era)
 and Kraken (median gap {VAL['kraken_dev_median_abs_pct']:.2f}%, largest {VAL['kraken_dev_max_abs_pct']:.1f}%, over the last {VAL['kraken_overlap_days']} days). Realized price comes from CoinMetrics' free MVRV series.</li>
 <li><b>Cash.</b> 3-month T-bill rate (FRED DTB3), earned daily.</li>
-<li><b>Costs.</b> 0.1% a trade. 1x Bitcoin pays 0.25% a year (IBIT's fee). The 2x fund's cost was calibrated to BITX and BITU against twice Bitcoin's daily return over their lives:
-BITX lagged by {pct(cal['BITX']['flat_drag'])} a year and BITU by {pct(cal['BITU']['flat_drag'])}. The model charges the fund's fee, the T-bill rate and twice a carry cost that rises with
+<li><b>Costs.</b> 0.1% a trade. 1x Bitcoin pays 0.25% a year (IBIT's fee). The 2x fund's cost was calibrated to BITX and BITU against twice Bitcoin's daily return over their lives,
+after adding back each cash distribution in the week of its ex-date (issuer and data-vendor tables; a few early months had no record and count as none):
+BITX lagged by {pct(cal['BITX']['flat_drag'])} a year and BITU by {pct(cal['BITU']['flat_drag'])}. The first version of this report fitted the cost to prices alone, which counts every
+distribution as a loss and put the lag at about {pct(cc['price_only_flat'])}; results at that cost are shown in the 2x section. The model charges the fund's fee, the T-bill rate and twice a carry cost that rises with
 perpetual-futures funding (Deribit, 2019–26) as Bitcoin runs further above its 200-day. Before the funds existed (2012–23), the 2x results are a simulation. No taxes.</li>
 <li><b>Execution.</b> Orders fill at the signal close, which is possible in a 24/7 market. A one-day delay was tested too. Weekends matter only for US-listed ETFs.</li>
 <li><b>Sample size.</b> There have been four halving cycles, one of them unfinished. Every cycle statistic rests on three or four observations, and neighbouring days in the forward-return tables overlap heavily.
@@ -657,7 +846,7 @@ The placebo, walk-forward and one-change-at-a-time tests check the structure, bu
 <li><b>Scale.</b> Dollar values reach billions because of 2012–13's gains. Read them as multiples. 2012–2015 results also carry exchange risk that no backtest shows (Mt. Gox failed in Feb 2014).</li>
 <li><b>Not a forecast, and not personal financial advice.</b> This is a historical test of mechanical rules. Bitcoin can fall more than 80%, and leveraged funds can lose almost everything.</li>
 </ul>
-<p class="note">Code and data: <code>btc_v3/</code> in the repository (data_prep.py → calibrate_costs.py → report_data.py → build_report.py). Every number in this report is read from <code>output/results.json</code>.</p>
+<p class="note">Code and data: <code>btc_v3/</code> in the repository (data_prep.py → calibrate_costs.py → report_data.py → study_2x.py → build_report.py). Every number in this report is read from <code>output/results.json</code> and <code>output/study_2x.json</code>.</p>
 </section>""")
 
 src = [
@@ -679,12 +868,18 @@ src = [
     ("FRED, 3-Month Treasury Bill Secondary Market Rate (DTB3)", "https://fred.stlouisfed.org/series/DTB3"),
     ("Deribit public API, BTC-PERPETUAL funding history", "https://docs.deribit.com/"),
     ("Bitstamp and Kraken public OHLC APIs (cross-checks)", "https://www.bitstamp.net/api/"),
+    ("Volatility Shares, 2x Bitcoin Strategy ETF (BITX): distribution history", "https://www.volatilityshares.com/bitx"),
+    ("StockAnalysis, BITX distribution history", "https://stockanalysis.com/etf/bitx/dividend/"),
+    ("StockAnalysis, BITU distribution history", "https://stockanalysis.com/etf/bitu/dividend/"),
+    ("StockAnalysis, BITI distribution history", "https://stockanalysis.com/etf/biti/dividend/"),
+    ("Digrin, BITX distribution history (cross-check)", "https://www.digrin.com/stocks/detail/BITX/"),
+    ("Digrin, BITU distribution history (2024–early 2025)", "https://www.digrin.com/stocks/detail/BITU/"),
 ]
 A(f"""
 <section class="band" id="sources">
 <h2>Sources</h2>
 <ol class="src">{''.join(f'<li><a href="{u}">{esc(t)}</a></li>' for t, u in src)}</ol>
-<p class="note">The method follows “The leveraged ETF strategy: when to switch, and why” (v3 rules, 20/30/50 plan, backtest 2000–2026). ETF weekly closes for BITX, BITU, IBIT and BITI came from TradingView.
+<p class="note">The method follows “The leveraged ETF strategy: when to switch, and why” (v3 rules, 20/30/50 plan, backtest 2000–2026). ETF weekly closes for BITX, BITU, IBIT and BITI came from TradingView; their cash distributions from the issuer and data-vendor tables listed above.
 Video content was read from caption transcripts, which may contain transcription errors.</p>
 </section>""")
 

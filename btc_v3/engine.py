@@ -86,16 +86,28 @@ def expected_funding(dist: pd.Series) -> pd.Series:
     return pd.Series(np.interp(x, FUNDING_KNOTS_X, FUNDING_KNOTS_Y), index=dist.index)
 
 
+def _calibration() -> dict:
+    """Fund costs fitted by calibrate_costs.py on the funds' total returns (distributions added back)."""
+    try:
+        cal = json.load(open(DATA / "cost_calibration.json"))["calibrated"]
+        return dict(c0=cal["c0"], flat=cal["flat"], inv_drag=cal["inv_drag"])
+    except (OSError, KeyError, ValueError):
+        return dict(c0=0.0492, flat=0.26, inv_drag=0.047)   # price-only fit, before distributions were added
+
+
+_CAL = _calibration()
+
+
 @dataclass
 class CostModel:
     kind: str = "state"      # 'state' | 'flat' | 'margin' | 'zero'
     lev: float = 2.0
     fee_lev: float = 0.0140  # average of BITX 1.85% and BITU 0.95%
-    c0: float = 0.0492       # excess carry on top of funding (calibrated to BITX+BITU, calibrate_costs.py)
-    flat: float = 0.26       # flat annual drag for kind='flat' (BITX 27.2%, BITU 24.8% over their lives)
+    c0: float = _CAL["c0"]   # excess carry on top of funding (fitted to BITX+BITU total returns, calibrate_costs.py)
+    flat: float = _CAL["flat"]    # flat annual drag for kind='flat' (average of BITX and BITU over their lives)
     margin_spread: float = 0.015  # broker margin rate = T-bill + spread (kind='margin')
     fee_1x: float = 0.0025
-    inv_drag: float = 0.047  # BITI vs frictionless -1x, calendar-day basis (calibrate_costs.py)
+    inv_drag: float = _CAL["inv_drag"]  # BITI vs frictionless -1x, calendar-day basis (calibrate_costs.py)
     stress: float = 1.0      # multiply the leveraged drag (stress test)
 
     def lev_drag(self, df: pd.DataFrame) -> pd.Series:
@@ -438,9 +450,19 @@ def run(df: pd.DataFrame, p: Params, cm: CostModel, start: str, end: str | None 
                     todo.append(("BANK", "2x position up %.0f%%" % ((lev_idx[i] / lev_basis - 1) * 100)))
                     lev_basis = lev_idx[i]
                 if in_lev and not want:
-                    why = "volatility %.0f%% > %.0f%%" % (vol[i] * 100, p.vol_hi * 100) if not vol_ok else \
-                          ("stretched: %.0f%% above the %d-day" % (dist[i] * 100, p.ma_len) if not stretch_ok else
-                           "cycle window: no 2x")
+                    if not vol_ok:
+                        vv, nd = vol[i] * 100, 0   # add decimals until it no longer prints "60% > 60%"
+                        while nd < 3 and round(vv, nd) <= p.vol_hi * 100:
+                            nd += 1
+                        why = "volatility %.*f%% > %.0f%%" % (nd, vv, p.vol_hi * 100)
+                    elif not stretch_ok:
+                        why = "stretched: %.0f%% above the 200-day" % (dist[i] * 100)
+                    elif p.cycle_lev_block and riskoff:
+                        why = "risk-off window: no 2x"
+                    elif p.pre_q3_lev_block and M["preq3"][i]:
+                        why = "Jul-Sep of the pre-halving year: no 2x"
+                    else:
+                        why = "not a 2x year in the cycle"
                     todo.append(("DOWN", why)); in_lev = False
                 elif (not in_lev) and want:
                     todo.append(("UP", "calm (vol %.0f%%) and not stretched (%.0f%% above)" % (vol[i] * 100, dist[i] * 100)))
