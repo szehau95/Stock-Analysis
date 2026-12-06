@@ -17,7 +17,7 @@ LITERAL = Params(name="v3 copied literally")
 BTC_V3 = Params(
     ma_len=140,                 # 20 weeks: the SMA half of Cowen's bull market support band
     use_lev=False, use_bank=False, use_bounce=False, use_hedge=False,
-    cycle_entry_block=True,     # no new buys from 1 Oct of the post-halving year to 31 Dec of the midterm year
+    cycle_entry_block=True,     # no trend entries from 1 Oct of the post-halving year to 31 Dec of the midterm year (accumulation still runs)
     trim_metric="mayer", trim_levels=(2.4, 3.0), trim_frac=1 / 3, trim_post_only=False,  # stretched: sell a third
     accum="mature", accum_days=365, accum_weeks=26,   # mature bear: weekly buys over 26 weeks
     name="BTC-v3",

@@ -13,7 +13,7 @@ or [`report/BTC-v3-strategy-guide.pdf`](report/BTC-v3-strategy-guide.pdf) (A4, 3
 | Get in | 2nd daily close above the 140-day (20-week) average, outside the risk-off window | All cash and accumulated coins into Bitcoin (spot or a 1x ETF) |
 | Get out | 2nd daily close below the 140-day average | Sell everything; cash goes into T-bills |
 | Stretched | Close at 2.4× the 200-day average, then at 3.0× (once each per trade) | Sell a third of the Bitcoin each time |
-| Risk-off window | 1 Oct of the post-halving year (2025, 2029…) to 31 Dec of the midterm year (2026, 2030…) | No new buys |
+| Risk-off window | 1 Oct of the post-halving year (2025, 2029…) to 31 Dec of the midterm year (2026, 2030…) | Ignore the "get in" signal; sales and the weekly accumulation buys still happen |
 | Accumulate | 365+ days after the last all-time high, while below the 140-day average | Buy 1/26 of the sleeve every 7 days; hold until "get in" |
 | Optional 2x | 20-day vol < 55% (back to 1x above 60%), < 2.0× the 200-day, pre-halving year (not Jul–Sep) or halving year | Hold a 2x daily fund instead of 1x |
 

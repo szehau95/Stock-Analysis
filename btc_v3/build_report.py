@@ -185,7 +185,7 @@ Each line gives the evidence from 2012–2026.</p>
   f"Starting from any quarter of the pre-halving and halving years, Bitcoin's median return over the next 12 months was between {pct(min(r['median'] for r in pre_halv), sign=True)} and {pct(max(r['median'] for r in pre_halv), sign=True)}, and {pct(min(r['pct_positive'] for r in pre_halv))}–{pct(max(r['pct_positive'] for r in pre_halv))} of start days were up 12 months later."],
  ["<b>Reduce</b><br>into the stretch", "Sell a third when Bitcoin closes at 2.4× its 200-day average, and another third at 3.0×, once per trade. Sell the rest at the second close below the 140-day.",
   f"From 2.4–3.0× the 200-day, the next 12 months returned a median {pct(mayer['(2.4, 3.0]']['median'], sign=True)}; above 3.0×, {pct(mayer['(3.0, 20.0]']['median'], sign=True)}. These sales cut the worst fall from {pct(lad[1]['maxdd'])} to {pct(lad[2]['maxdd'])}."],
- ["<b>Stop buying</b><br>Q4 of the post-halving year", "From 1 Oct of the post-halving year (2013, 2017, 2021, 2025; next 2029) to 31 Dec of the midterm year, make no new buys. Sales still happen.",
+ ["<b>Ignore buy signals</b><br>from Q4 of the post-halving year", "From 1 Oct of the post-halving year (2013, 2017, 2021, 2025; next 2029) to 31 Dec of the midterm year, ignore the 140-day buy signal. Sales still happen. The only buys are the weekly accumulation slices, which start a year after the top.",
   f"All {wt140['in_window']} trend entries made in this window since 2012 lost money ({pct(wt140['compound'])} compounded). From post-halving Q4, the next 12 months returned a median {pct(post_q4['median'], sign=True)}; from midterm Q1, {pct(mid_q1['median'], sign=True)}."],
  ["<b>Hold cash</b><br>through the midterm year", "After the exit, the money sits in T-bills until accumulation starts. No bounce trades, no inverse-fund hedge.",
   f"On Bitcoin, v3's bounce trades and its hedge both lowered returns, by {pts(llad[4]['cagr']-llad[3]['cagr'], 1).lstrip(MINUS)} and {pts(llad[5]['cagr']-llad[4]['cagr'], 1).lstrip(MINUS)} a year. T-bills paid {tb_yr[2023]:.1f}% in 2023 and {tb_yr[2026]:.1f}% in 2026."],
@@ -219,7 +219,7 @@ cards = [
      "Bitcoin far above its 200-day has a long way to fall back. The ratio (the 'Mayer multiple') passed 2.4 in 2013, 2017, 2019 and early 2021; at the late-2021 and 2025 tops it stayed lower and the trend exit did the work.",
      "6 Dec 2017 at $13,992 (3.13×), ten days before the 2017 top; 3 Jan 2021 at $33,278 (2.43×)."),
     ("Risk-off window", "1 Oct of the post-halving year to 31 Dec of the midterm year",
-     "No new buys. Sales and T-bills as normal.",
+     "Ignores the 140-day buy signal, however strong the rally. Sales, T-bills and the weekly accumulation buys carry on as normal.",
      "Bitcoin topped in Q4 of the post-halving year in 2013, 2017, 2021 and 2025, and bottomed about a year later. Rallies inside this window failed.",
      "20 Aug 2026: the plain trend rule bought at $73,071 and sold on 13 Nov at $68,096. BTC-v3 stayed in cash."),
     ("Accumulate", "365+ days after the last all-time high, while Bitcoin is below its 140-day average",
@@ -243,7 +243,7 @@ A(f"""
 <p class="lead">BTC-v3 decides once a day, at Bitcoin's daily close (00:00 UTC, 08:00 in Malaysia). Orders go in at that close, or at the next
 US session for an ETF; the backtest tested both and found no material difference (see Robustness).</p>
 <div class="cards">{cards_html}</div>
-<p><b>What BTC-v3 never does:</b> read the news; buy inside the risk-off window; trade bounces or hedge with inverse funds; sell a dip by hand while Bitcoin is
+<p><b>What BTC-v3 never does:</b> read the news; act on a trend buy signal inside the risk-off window; trade bounces or hedge with inverse funds; sell a dip by hand while Bitcoin is
 above its 140-day average; skip a weekly accumulation buy because the last one lost.</p>
 </section>""")
 
@@ -356,7 +356,7 @@ mayer_tops = ", ".join(f"{r['top_mayer']:.1f}×" for r in past + [an_all[-1]])
 tops_txt = ", ".join(f"{dt(r['top'])}" for r in past + [an_all[-1]])
 cowen_rows = [
     ["Bitcoin tops in Q4 of the post-halving year", "Interview, Sep 2025; Cointelegraph, Mar 2026",
-     "The risk-off window opens on 1 Oct of the post-halving year: no new buys.",
+     "The risk-off window opens on 1 Oct of the post-halving year: no trend entries until it closes.",
      f"All four tops since the first halving came in Q4 of a post-halving year: {tops_txt}. Without the window, BTC-v3 earns {pct(sens_g[('Cycle window', 'none')]['cagr'])} a year instead of {pct(v3['cagr'])}."],
     ["Bear markets last about a year and end in the midterm year", "Memo, 30 Oct 2026; Cointelegraph, Mar 2026",
      "Accumulation starts 365 days after the last all-time high; the window ends on 31 Dec of the midterm year.",
@@ -380,7 +380,7 @@ cowen_rows = [
      "Context only, not a rule.",
      f"Starting accumulation below realized price instead of 365 days after the top: {pct(sens_by['trigger: price below realized price']['cagr'])} a year, close to the {pct(v3['cagr'])} of the rule used."],
     ["Midterm years: rallies 'bleed out', and buyers lose money chasing them", "Video, 26 Feb 2026",
-     "No new buys inside the risk-off window, however strong the rally.",
+     "No trend entries inside the risk-off window, however strong the rally.",
      f"All {wt140['in_window']} trend entries the plain 140-day rule made in the window lost money ({pct(wt140['compound'])} compounded)."],
 ]
 by = R["btc_yearly"]
@@ -435,7 +435,7 @@ cal_rows = [
      f"{pct(phase['Halving year Q1']['median'],0,True)} to {pct(phase['Halving year Q4']['median'],0,True)}"],
     ["Post-halving year, Jan–Sep (2029)", "The final run, with violent corrections", "Hold 1x. Sell a third at 2.4× the 200-day, another at 3.0×.",
      f"{pct(phase['Post-halving year Q1']['median'],0,True)} (Q1) to {pct(phase['Post-halving year Q3']['median'],0,True)} (Q3)"],
-    ["Post-halving year, Oct–Dec (2029)", "The top forms", "Risk-off window opens: no new buys. Exit at the second close below the 140-day.",
+    ["Post-halving year, Oct–Dec (2029)", "The top forms", "Risk-off window opens: no trend entries until 31 Dec of the midterm year. Exit at the second close below the 140-day.",
      pct(phase['Post-halving year Q4']['median'], 0, True)],
     ["Midterm year, Jan–Sep (2030)", "Bear market", "Cash in T-bills. No bounce trades, no hedge.",
      f"{pct(phase['Midterm year Q1']['median'],0,True)} (Q1) to {pct(phase['Midterm year Q3']['median'],0,True)} (Q3)"],
@@ -470,11 +470,11 @@ The exit came on 2 Feb 2018 at $8,786. BTC-v3 then sat in T-bills through all of
 the accumulation rule bought weekly again, because Bitcoin was still well below its 2017 high: 16 buys averaging {px(eps[4]['avg'])}, then re-entry at {px(eps[4]['entry_px'])} in January 2020.""",
     "2020–23": f"""Accumulation was already running when Covid hit. After a short-lived entry in January, eight weekly buys between 10 Mar and 28 Apr 2020 averaged {px(eps[5]['avg'])}; BTC-v3 then went fully in on 30 Apr at $8,652.
 It sold a third at 2.4× on 3 Jan 2021 ($33,278) and exited on 16 May 2021 at $46,023, after the first 2021 top. Re-entering on 10 Aug, it rode the second top and exited on 5 Dec 2021 at $49,327.
-That exit fell inside the risk-off window, so no buys followed. BTC-v3 stayed in T-bills through the 2022 bear (Luna, Celsius, FTX). It accumulated from 8 Nov 2022 (10 buys, average {px(eps[6]['avg'])})
+That exit fell inside the risk-off window, so no trend re-entry followed. BTC-v3 stayed in T-bills through the 2022 bear (Luna, Celsius, FTX). It accumulated from 8 Nov 2022 (10 buys, average {px(eps[6]['avg'])})
 and re-entered on 13 Jan 2023 at $19,869. Three quick exits and re-entries between $25,900 and $28,400 followed in 2023, each costing a few percent, before the October 2023 re-entry that lasted.""",
     "2024–26": f"""The halving year brought whipsaws: three round trips between July and October 2024 cost {pct(-whip24)}. That is the price of a trend rule in a sideways market.
 BTC-v3 held from 13 Oct 2024 to 26 Feb 2025 ($62,759 → $83,988) and from 23 Apr to 26 Sep 2025 ($93,696 → $109,669). A last re-entry on 29 Sep was sold on 16 Oct at $108,135,
-ten days after the {px(an_all[-1]['top_price'])} top and two weeks into the risk-off window. Since then the window has blocked every buy. The plain trend rule bought three failed rallies
+ten days after the {px(an_all[-1]['top_price'])} top and two weeks into the risk-off window. Since then the window has blocked every trend entry. The plain trend rule bought three failed rallies
 (October 2025, May 2026 and August 2026) and lost on each. Accumulation began on 12 Nov 2026. Its {acc_n} buys are underwater after the December crash, and this drill is still running.""",
 }
 for i, (nm, dr) in enumerate(R["drills"].items(), 1):
@@ -629,9 +629,9 @@ A(f"""
 <ul>
 <li><b>Accumulation buys are down 30%</b> (as now): keep buying the same amount. Every past bear's low was below realized price, and the slices exist so that you don't have to call the bottom.</li>
 <li><b>A re-entry fails within days:</b> take the exit. BTC-v3's losing trades cost {pct(-v3['avg_loss'], 1)} on average and {pct(-v3['worst'], 1)} at worst; the three in 2024 cost {pct(-whip24)} together. The next re-entry follows the same rule.</li>
-<li><b>Bitcoin rips during the risk-off window:</b> do nothing. Every buy in that window since 2012 has lost money.</li>
+<li><b>Bitcoin rips during the risk-off window:</b> don't chase it; only the scheduled accumulation buys go ahead. All {wt140['in_window']} trend entries the plain 140-day rule made in that window since 2012 lost money.</li>
 <li><b>Bitcoin is far above the 140-day line and you want to sell it all:</b> only the 2.4× and 3.0× sales and the trend exit decide.</li>
-<li><b>The cycle seems broken:</b> the calendar only blocks buys for 15 months every 4 years. The trend rule still decides everything else.</li>
+<li><b>The cycle seems broken:</b> the calendar only blocks trend entries for 15 months every 4 years. The trend rule still decides everything else.</li>
 </ul></div>
 </div>
 <p><b>Sizing.</b> As with v3 in the guide's 20/30/50 plan, size the BTC-v3 sleeve so that its own worst fall ({pct(v3['max_dd'])} in the backtest) and Bitcoin's (−85%) would be bearable.
