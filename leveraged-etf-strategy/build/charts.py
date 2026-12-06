@@ -12,6 +12,7 @@ FONT = "Inter, 'Helvetica Neue', Arial, sans-serif"
 INK, INK2, INK3 = '#191919', '#5c5c5c', '#8a8a8a'
 GRID, AXIS = '#ece9e4', '#c9c4bc'
 PLAN, V3, TQ, HELD = '#257de0', '#f47230', '#8c8c8c', '#b9b3aa'
+QQQH, QLDH, TQQQH = '#8db6e6', '#3a7dd0', '#173c6b'   # QQQ, QLD, TQQQ bought and held
 PRICE, MA = '#191919', '#c8371e'
 STATE = {'TQQQ': '#0f8a2c', 'QQQ': '#f2a600', 'BOUNCE': '#6a4ce2', 'HEDGE': '#dc3c3d', 'CASH': '#d9d5cf'}
 STATE_TINT = {'TQQQ': 0.10, 'QQQ': 0.16, 'BOUNCE': 0.20, 'HEDGE': 0.09, 'CASH': 0.0}
@@ -25,6 +26,8 @@ def D(s):
 
 
 def fmt_money(v, digits=None):
+    if v < 1e3:
+        return f"${v:,.0f}"
     if v >= 1e6:
         x = v / 1e6
         if digits is None:
@@ -40,6 +43,8 @@ def tick_money(v):
     if v >= 1e6:
         x = v / 1e6
         return f"${x:g}M"
+    if v < 1e3:
+        return f"${v:g}"
     return f"${v/1e3:g}k"
 
 
@@ -374,7 +379,8 @@ def ref_price(q, d):
 
 def drill_chart(drill, Q, callouts, d0=None, d1=None, extra_v3=(), held=None, phases=None,
                 show_tq=True, label='', price_hint=None, value_floor=None, W=680, ref_date=None, banks=(),
-                segs=None, seg_end=None):
+                segs=None, seg_end=None, values=None):
+    """values: optional [(name, [(d, v)], colour, width, dash)] drawn in the value panel instead of the plan lines"""
     rows = drill['rows']
     d0 = D(d0 or rows[0]['date']) - dt.timedelta(days=12)
     d1 = D(d1) if d1 else D(rows[-1]['date']) + dt.timedelta(days=12)
@@ -452,10 +458,10 @@ def drill_chart(drill, Q, callouts, d0=None, d1=None, extra_v3=(), held=None, ph
     out += draw_ribbon(xs, segs, rib_y, 15, L, W - R, avoid=[xs(b) for b in banks])
     out += draw_banks(xs, banks, rib_y, 15)
     # value panel
-    plan = value_series(rows, 'plan', 'plan_hl')
+    plan = value_series(rows, 'plan', 'plan_hl') if not values else []
     v3 = value_series(rows, 'v3', 'v3_hl', extra_v3)
-    tq = value_series(rows, 'tq') if show_tq else []
-    allv = [v for _, v in plan + v3 + tq] + ([v for _, v in held] if held else [])
+    tq = value_series(rows, 'tq') if show_tq and not values else []
+    allv = [v for _, v in plan + v3 + tq] + ([v for _, v in held] if held else []) + [v for s in (values or []) for _, v in s[1]]
     vlo, vhi = min(allv), max(allv)
     if value_floor:
         vlo = min(vlo, value_floor)
@@ -469,20 +475,23 @@ def drill_chart(drill, Q, callouts, d0=None, d1=None, extra_v3=(), held=None, ph
     out.append(f'<line x1="{L}" y1="{v_bot}" x2="{W-R}" y2="{v_bot}" stroke="{AXIS}" stroke-width="1"/>')
     out.append(text(L, v_top - 9, 'Value of the money in each strategy (log scale)', size=10, fill=INK2, weight=600))
     series = []
-    if held:
-        series.append(('QQQ held', held, HELD, 1.5, ''))
-    if tq:
-        series.append(('TQQQ 2-close', tq, TQ, 1.5, 'stroke-dasharray="4 3"'))
-    series.append(('100% v3', v3, V3, 1.8, ''))
-    series.append(('20/30/50', plan, PLAN, 2.4, ''))
+    if values:
+        series = list(values)
+    else:
+        if held:
+            series.append(('QQQ held', held, HELD, 1.5, ''))
+        if tq:
+            series.append(('TQQQ 2-close', tq, TQ, 1.5, 'stroke-dasharray="4 3"'))
+        series.append(('100% v3', v3, V3, 1.8, ''))
+        series.append(('20/30/50', plan, PLAN, 2.4, ''))
     ends = []
     for name, s, col, sw, dash in series:
         pts = [(xs(d), yv(v)) for d, v in s]
         out.append(f'<path d="{path(pts)}" fill="none" stroke="{col}" stroke-width="{sw}" {dash} stroke-linejoin="round" stroke-linecap="round"/>')
         ends.append({'y': pts[-1][1], 'x': pts[-1][0], 'txt': f"{name} {fmt_money(s[-1][1])}", 'c': col, 'dash': dash})
     # mark plan low
-    lowd, lowv = min(plan, key=lambda p: p[1])
-    if lowv < plan[0][1] * 0.985:
+    lowd, lowv = min(plan, key=lambda p: p[1]) if plan else (None, 0)
+    if plan and lowv < plan[0][1] * 0.985:
         x, y = xs(lowd), yv(lowv)
         out.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4" fill="{PLAN}" stroke="#fff" stroke-width="2"/>')
         out.append(text(x, y + 14, f"Plan low {fmt_money(lowv)}", size=9.5, fill=INK, anchor='middle'))
@@ -633,7 +642,7 @@ def hero_chart(series, events, W=680, H=330, label=''):
     d0, d1 = series[0][1][0][0], series[0][1][-1][0]
     xs = TimeScale(d0, d1, L, W - R)
     allv = [v for s in series for _, v in s[1]]
-    vlo, vhi = 50e3, max(allv) * 1.25
+    vlo, vhi = (50e3 if min(allv) > 52e3 else min(allv) * 0.6), max(allv) * 1.25
     ys = LogScale(vlo, vhi, H - B, T)
     out = [svg_open(W, H, label)]
     for a, b, name, row in events:
@@ -641,7 +650,8 @@ def hero_chart(series, events, W=680, H=330, label=''):
         out.append(f'<rect x="{xa:.1f}" y="{T}" width="{xb-xa:.1f}" height="{H-B-T}" fill="#c8371e" fill-opacity="0.07"/>')
         out.append(text(xa + 3, T - 8 - 11 * row, name, size=9.5, fill=INK2, weight=600))
         out.append(f'<line x1="{xa:.1f}" y1="{T - 5 - 11*row:.1f}" x2="{xa:.1f}" y2="{T}" stroke="{INK2}" stroke-width="0.8"/>')
-    for t in [1e5, 3e5, 1e6, 3e6, 1e7, 3e7, 1e8]:
+    span = math.log10(vhi / vlo)
+    for t in ([1e5, 3e5, 1e6, 3e6, 1e7, 3e7, 1e8] if span < 3.5 else [10 ** k for k in range(2, 9)]):
         if vlo <= t <= vhi:
             y = ys(t)
             out.append(f'<line x1="{L}" y1="{y:.1f}" x2="{W-R}" y2="{y:.1f}" stroke="{GRID}" stroke-width="1"/>')
@@ -656,7 +666,7 @@ def hero_chart(series, events, W=680, H=330, label=''):
         out.append(f'<path d="{path(pts)}" fill="none" stroke="{col}" stroke-width="{sw}" {dash} stroke-linejoin="round" stroke-linecap="round"/>')
         for (d, v), (x, y) in zip(s, pts):
             out.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="6" fill="transparent"><title>{escape(name)}: {fmt_money(v)} on {fmt_date(d)}</title></circle>')
-        ends.append({'y': pts[-1][1], 'x': pts[-1][0], 'txt1': name, 'txt2': fmt_money(s[-1][1], 2 if s[-1][1] < 1e7 else 1), 'c': col})
+        ends.append({'y': pts[-1][1], 'x': pts[-1][0], 'txt1': name, 'txt2': fmt_money(s[-1][1], (2 if s[-1][1] < 1e7 else 1) if s[-1][1] >= 1e6 else None), 'c': col})
     out.append(f'<circle cx="{xs(d0):.1f}" cy="{ys(1e5):.1f}" r="4" fill="{INK}" stroke="#fff" stroke-width="2"/>')
     out.append(text(xs(d0) + 7, ys(1e5) + 15, '$100k, 31 May 2000', size=9.5, fill=INK))
     ends = place_labels(ends, T + 6, H - B - 4, gap=33)
@@ -673,8 +683,9 @@ def hero_chart(series, events, W=680, H=330, label=''):
 # ----------------------------------------------------------------------------
 
 def dot_rows(rows, series, vmin, vmax, W=680, row_h=22, label_w=150, label='', zero=True, title_left='', value_fmt=None,
-             label_series=None, right_pad=40):
-    """rows: list of dicts with 'label', 'sub', and values per series key. series: [(key, name, color)]"""
+             label_series=None, right_pad=40, col_series=None):
+    """rows: list of dicts with 'label', 'sub', and values per series key. series: [(key, name, color)]
+    col_series: optional (key, heading): that series' value is also printed in a column at the right edge"""
     L, R, T = label_w, right_pad, 24
     H = T + row_h * len(rows) + 22
     xsc = LinScale(vmin, vmax, L, W - R)
@@ -685,6 +696,8 @@ def dot_rows(rows, series, vmin, vmax, W=680, row_h=22, label_w=150, label='', z
         out.append(text(x, H - 6, (f"{t:+.0f}%" if t else '0%').replace('-', '−'), size=10, fill=INK2, anchor='middle'))
     if title_left:
         out.append(text(8, 12, title_left, size=10, fill=INK2, weight=600))
+    if col_series:
+        out.append(text(W - 6, T - 10, col_series[1], size=9.5, fill=INK2, anchor='end', weight=600))
     for i, r in enumerate(rows):
         yc = T + row_h * i + row_h / 2
         if i % 2 == 0:
@@ -716,6 +729,9 @@ def dot_rows(rows, series, vmin, vmax, W=680, row_h=22, label_w=150, label='', z
                 anchor, dx = ('end', -9) if v < 0 else ('start', 9)
             lab = (value_fmt or (lambda z: f"{z:+.0f}%"))(v).replace('-', '−')
             out.append(text(x + dx, yc + 3.6, lab, size=9.5, fill=INK, anchor=anchor, weight=600))
+        if col_series and r.get(col_series[0]) is not None:
+            lab = (value_fmt or (lambda z: f"{z:+.0f}%"))(r[col_series[0]]).replace('-', '−')
+            out.append(text(W - 6, yc + 3.6, lab, size=10, fill=INK, anchor='end', weight=700))
     out.append('</svg>')
     return '\n'.join(out)
 
@@ -724,25 +740,26 @@ def dot_rows(rows, series, vmin, vmax, W=680, row_h=22, label_w=150, label='', z
 # Butterfly bars: deepest fall inside each drill vs result at the drill's end
 # ----------------------------------------------------------------------------
 
-def butterfly(rows, W=680, label=''):
-    """rows: dicts: label, sub, low: {plan,v3,tq}, res: {plan,v3,tq}"""
-    keys = [('plan', '20/30/50', PLAN), ('v3', '100% v3', V3), ('tq', 'TQQQ 2-close', TQ)]
+def butterfly(rows, W=680, label='', keys=None, low_range=(-70, 0), res_range=(-40, 320),
+              low_ticks=(-60, -40, -20, 0), res_ticks=(0, 100, 200, 300), low_w=140):
+    """rows: dicts: label, sub, low: {key: %}, res: {key: %}"""
+    keys = keys or [('plan', '20/30/50', PLAN), ('v3', '100% v3', V3), ('tq', 'TQQQ 2-close', TQ)]
     lab_w, mid_gap = 214, 8
     T, bar_h, gap, grp = 26, 6, 2, 12
-    rowh = 3 * bar_h + 2 * gap + grp
+    rowh = len(keys) * bar_h + (len(keys) - 1) * gap + grp
     H = T + rowh * len(rows) + 18
-    left0, left1 = lab_w, lab_w + 140           # lows: -70% .. 0
-    right0, right1 = left1 + mid_gap + 6, W - 56  # results: -40% .. +320%
-    xl = LinScale(-70, 0, left0, left1)
-    xr = LinScale(-40, 320, right0, right1)
+    left0, left1 = lab_w, lab_w + low_w
+    right0, right1 = left1 + mid_gap + 6, W - 56
+    xl = LinScale(low_range[0], low_range[1], left0, left1)
+    xr = LinScale(res_range[0], res_range[1], right0, right1)
     out = [svg_open(W, H, label)]
     out.append(text(left0, 12, 'Deepest fall inside the drill', size=10, fill=INK2, weight=600))
     out.append(text(right0 + 4, 12, 'Result at the drill’s end (next exit)', size=10, fill=INK2, weight=600))
-    for t in (-60, -40, -20, 0):
+    for t in low_ticks:
         x = xl(t)
         out.append(f'<line x1="{x:.1f}" y1="{T-6}" x2="{x:.1f}" y2="{H-16}" stroke="{GRID if t else AXIS}"/>')
         out.append(text(x, H - 4, f"{t}%".replace('-', '−'), size=9.5, fill=INK2, anchor='middle'))
-    for t in (0, 100, 200, 300):
+    for t in res_ticks:
         x = xr(t)
         out.append(f'<line x1="{x:.1f}" y1="{T-6}" x2="{x:.1f}" y2="{H-16}" stroke="{GRID if t else AXIS}"/>')
         out.append(text(x, H - 4, f"{t:+d}%" if t else '0%', size=9.5, fill=INK2, anchor='middle'))
