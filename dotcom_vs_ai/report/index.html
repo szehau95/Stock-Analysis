@@ -1,0 +1,314 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="freeform">
+<link rel="stylesheet" href="style.css">
+
+<article class="dva" id="report">
+
+<header class="dva-head" id="summary">
+  <p class="dva-kicker">Weekly closes, split-adjusted, price only · prices to <span class="dash-skeleton" data-draw="asof" data-source="index_paths" data-field="date">—</span></p>
+  <h1 class="dva-title">Dotcom bubble vs the AI rally: who is tracking whom</h1>
+  <p class="dva-lede">The Nasdaq's path since the end of 2022 still matches its run from the end of 1994 almost exactly: on that map it stands at <b class="dash-skeleton" data-draw="v" data-source="index_now" data-field="best_fit_end" data-where="index=IXIC" data-fmt="date">—</b>, <span class="dash-skeleton" data-draw="v" data-source="index_now" data-field="timing" data-where="index=IXIC">—</span>. The AI hardware leaders are further along. Micron, SK Hynix, Western Digital and Seagate all trace Sun Microsystems in the months before its 2000 peak, and the chip index's path looks like <span data-draw="v" data-source="index_now" data-field="best_fit_end" data-where="index=SOX" data-fmt="date">—</span>, after the 2000 top.</p>
+</header>
+
+<section class="dva-tiles" id="tiles" aria-label="Key readings">
+  <div class="dva-tile" id="tile-nasdaq-time">
+    <p class="dva-tile-label">Nasdaq in dotcom time</p>
+    <p class="dva-tile-value"><span class="dash-skeleton" data-draw="v" data-source="index_now" data-field="best_fit_end" data-where="index=IXIC" data-fmt="date">—</span></p>
+    <p class="dva-tile-note">End of the closest 1990s window (fit <span data-draw="v" data-source="index_now" data-field="best_fit_rmse" data-where="index=IXIC" data-fmt="rmse">—</span>), <span data-draw="v" data-source="index_now" data-field="timing" data-where="index=IXIC">—</span>.</p>
+  </div>
+  <div class="dva-tile" id="tile-nasdaq-multiple">
+    <p class="dva-tile-label">Nasdaq since Dec 30, 2022</p>
+    <p class="dva-tile-value"><span class="dash-skeleton" data-draw="v" data-source="index_now" data-field="multiple_now" data-where="index=IXIC" data-fmt="mult">—</span></p>
+    <p class="dva-tile-note">vs <span data-draw="v" data-source="index_now" data-field="dotcom_multiple_same_week" data-where="index=IXIC" data-fmt="mult">—</span> at the same point of the 1990s run (<span data-draw="v" data-source="index_now" data-field="same_week_date" data-where="index=IXIC" data-fmt="date">—</span>).</p>
+  </div>
+  <div class="dva-tile" id="tile-nvda-csco">
+    <p class="dva-tile-label">Nvidia vs Cisco, same week</p>
+    <p class="dva-tile-value"><span class="dash-skeleton" data-draw="v" data-source="analog_matrix" data-field="ai_multiple_now" data-where="ticker=NVDA&amp;dotcom=CSCO" data-fmt="mult">—</span> vs <span class="dash-skeleton" data-draw="v" data-source="analog_matrix" data-field="dotcom_multiple_same_week" data-where="ticker=NVDA&amp;dotcom=CSCO" data-fmt="mult">—</span></p>
+    <p class="dva-tile-note">Cisco went on to <span data-draw="v" data-source="dotcom_winners" data-field="peak_multiple" data-where="ticker=CSCO" data-fmt="mult">—</span> its 1994 price by <span data-draw="v" data-source="dotcom_winners" data-field="peak_date" data-where="ticker=CSCO" data-fmt="date">—</span>.</p>
+  </div>
+  <div class="dva-tile" id="tile-mu-sunw">
+    <p class="dva-tile-label">Micron in Sun Microsystems time</p>
+    <p class="dva-tile-value"><span class="dash-skeleton" data-draw="v" data-source="ai_names" data-field="you_are_here" data-where="ticker=MU" data-fmt="date">—</span></p>
+    <p class="dva-tile-note"><span data-draw="v" data-source="ai_names" data-field="timing" data-where="ticker=MU">—</span>. Sun's next 52 weeks: <span data-draw="v" data-source="ai_names" data-field="analog_next_52w_pct" data-where="ticker=MU" data-fmt="pct">—</span>.</p>
+  </div>
+  <div class="dva-tile" id="tile-sox">
+    <p class="dva-tile-label">Chip index (SOX) from its peak</p>
+    <p class="dva-tile-value"><span class="dash-skeleton" data-draw="v" data-source="episodes" data-field="now_drawdown_pct" data-where="index=SOX" data-fmt="pct">—</span></p>
+    <p class="dva-tile-note">Since <span data-draw="v" data-source="episodes" data-field="now_peak" data-where="index=SOX" data-fmt="date">—</span>. In 1998 it fell <span data-draw="v" data-source="episodes" data-field="y1998_drawdown_pct" data-where="index=SOX" data-fmt="pct">—</span>; in the two months after the 2000 top, <span data-draw="v" data-source="episodes" data-field="y2000_first_2m_drawdown_pct" data-where="index=SOX" data-fmt="pct">—</span>.</p>
+  </div>
+</section>
+
+<section class="dva-card" id="where-we-are">
+  <h2>Where we are</h2>
+  <ol class="dva-points">
+    <li><b>The market looks like late 1998.</b> The Nasdaq's closest 1990s window ends <span data-draw="v" data-source="index_now" data-field="best_fit_end" data-where="index=IXIC" data-fmt="date">—</span> (fit <span data-draw="v" data-source="index_now" data-field="best_fit_rmse" data-where="index=IXIC" data-fmt="rmse">—</span>, the best of any match on this page). Its worst drop this autumn, <span data-draw="v" data-source="episodes" data-field="now_max_drawdown_pct" data-where="index=IXIC" data-fmt="pct">—</span>, is smaller than the <span data-draw="v" data-source="episodes" data-field="y1998_drawdown_pct" data-where="index=IXIC" data-fmt="pct">—</span> of 1998. On this map the Nasdaq still had <span data-draw="v" data-source="index_fits" data-field="next_52w_pct" data-where="index=IXIC&amp;rank=1" data-fmt="pct">—</span> to go over the next 52 weeks. The catch is policy: in 1998 the Fed was cutting rates; today it is expected to start raising them, as it did in the run into the 2000 top.</li>
+    <li><b>The AI hardware leaders look like mid-2000.</b> The SOX's closest window ends <span data-draw="v" data-source="index_now" data-field="best_fit_end" data-where="index=SOX" data-fmt="date">—</span>, <span data-draw="v" data-source="index_now" data-field="timing" data-where="index=SOX">—</span>. Micron (fit <span data-draw="v" data-source="ai_names" data-field="fit_rmse" data-where="ticker=MU" data-fmt="rmse">—</span>), SK Hynix (<span data-draw="v" data-source="ai_names" data-field="fit_rmse" data-where="ticker=000660.KS" data-fmt="rmse">—</span>), Western Digital (<span data-draw="v" data-source="ai_names" data-field="fit_rmse" data-where="ticker=WDC" data-fmt="rmse">—</span>) and Seagate (<span data-draw="v" data-source="ai_names" data-field="fit_rmse" data-where="ticker=STX" data-fmt="rmse">—</span>) all match Sun Microsystems running into its <span data-draw="v" data-source="dotcom_winners" data-field="peak_date" data-where="ticker=SUNW" data-fmt="date">—</span> peak. SanDisk and Kioxia match Qualcomm and JDS Uniphase after their tops. Nvidia matches JDS Uniphase up to <span data-draw="v" data-source="ai_names" data-field="you_are_here" data-where="ticker=NVDA" data-fmt="date">—</span>, before its final run-up: it has not traced a top.</li>
+    <li><b>Valuations are nowhere near 2000.</b> Nvidia trades at <span data-draw="v" data-source="valuation_now" data-field="pe_fwd" data-where="ticker=NVDA" data-fmt="pe">—</span> forward earnings; Cisco was at <span data-draw="v" data-source="context" data-field="then_value" data-where="id=leader_pe" data-fmt="pe0">—</span> in March 2000. The S&amp;P 500 is on <span data-draw="v" data-source="context" data-field="now_value" data-where="id=spx_fwd_pe" data-fmt="pe">—</span> forward against about <span data-draw="v" data-source="context" data-field="then_value" data-where="id=spx_fwd_pe" data-fmt="pe0">—</span> then. The risk sits in earnings, not multiples: Micron at <span data-draw="v" data-source="valuation_now" data-field="pe_fwd" data-where="ticker=MU" data-fmt="pe">—</span> forward is how a memory cycle looks when the market prices peak earnings.</li>
+  </ol>
+</section>
+
+<section class="dva-section" id="dotcom-five">
+  <h2>1 · The dotcom five against the Nasdaq and S&amp;P 500</h2>
+  <p class="dva-note">Picked from the dotcom-era winners listed below to cover networking (Cisco, JDS Uniphase), the internet (Yahoo!), wireless (Qualcomm) and servers (Sun). Each line is the price as a multiple of its start: the last close of 1994, or Yahoo!'s first day of trading. Log scale.</p>
+  <ul class="dva-legend" aria-label="Series in the chart">
+    <li data-series="CSCO"><i class="dva-sw" data-swatch="0"></i>Cisco</li>
+    <li data-series="YHOO"><i class="dva-sw" data-swatch="1"></i>Yahoo!</li>
+    <li data-series="QCOM"><i class="dva-sw" data-swatch="2"></i>Qualcomm</li>
+    <li data-series="SUNW"><i class="dva-sw" data-swatch="3"></i>Sun Microsystems</li>
+    <li data-series="JDSU"><i class="dva-sw" data-swatch="4"></i>JDS Uniphase</li>
+    <li data-series="IXIC"><i class="dva-sw" data-swatch="--color-fg-muted"></i>Nasdaq Composite</li>
+    <li data-series="GSPC"><i class="dva-sw dashed" data-swatch="--color-fg-muted"></i>S&amp;P 500</li>
+  </ul>
+  <div class="dva-chart dva-chart-tall dash-skeleton" id="dotcom-chart" data-draw="dot_chart" data-source="dotcom_paths"></div>
+  <h3 id="five-table-title">Start to peak, against the benchmarks over the same window</h3>
+  <div class="dva-tablewrap dash-skeleton">
+    <table class="dva-table" id="five-table" data-source="dotcom_winners" data-row-key="ticker">
+      <thead><tr>
+        <th data-field="company">Company</th>
+        <th data-field="ticker">Ticker</th>
+        <th data-field="start">Start</th>
+        <th data-field="peak_date">Peak</th>
+        <th class="num" data-field="peak_multiple">Start to peak</th>
+        <th class="num" data-field="nasdaq_multiple">Nasdaq, same window</th>
+        <th class="num" data-field="spx_multiple">S&amp;P 500, same window</th>
+        <th class="num" data-field="vs_nasdaq">Times the Nasdaq</th>
+        <th class="num" data-field="vs_spx">Times the S&amp;P 500</th>
+        <th class="num" data-field="peak_to_trough_pct">Peak to trough</th>
+        <th data-field="trough_date">Trough</th>
+      </tr></thead>
+      <tbody data-draw="five_table"></tbody>
+    </table>
+  </div>
+  <p class="dva-note">The benchmarks themselves, from the end of 1994 to their 2000 peaks and then to the October 2002 low:</p>
+  <div class="dva-tablewrap dash-skeleton">
+    <table class="dva-table" id="bench-table" data-source="dotcom_benchmarks" data-row-key="index">
+      <thead><tr>
+        <th data-field="name">Index</th>
+        <th class="num" data-field="start_level">End of 1994</th>
+        <th data-field="peak_date">Peak</th>
+        <th class="num" data-field="peak_level">Peak level</th>
+        <th class="num" data-field="peak_multiple">Start to peak</th>
+        <th data-field="trough_date">Trough</th>
+        <th class="num" data-field="peak_to_trough_pct">Peak to trough</th>
+      </tr></thead>
+      <tbody data-draw="bench_table"></tbody>
+    </table>
+  </div>
+</section>
+
+<section class="dva-section" id="winners">
+  <h2>The wider list: dotcom-era winners</h2>
+  <p class="dva-note">Each name from its start (the end-1994 close, or its first close on record) to its highest close before 2002. "Times the Nasdaq" divides its gain by the Nasdaq's over the same window. The five above are marked ●.</p>
+  <div class="dva-tablewrap dva-tablewrap-tall dash-skeleton">
+    <table class="dva-table" id="winners-table" data-source="dotcom_winners" data-row-key="ticker">
+      <thead><tr>
+        <th data-field="company">Company</th>
+        <th data-field="ticker">Ticker</th>
+        <th data-field="start">Start</th>
+        <th data-field="peak_date">Peak</th>
+        <th class="num" data-field="months_to_peak">Months to peak</th>
+        <th class="num" data-field="peak_multiple">Start to peak</th>
+        <th class="num" data-field="vs_nasdaq">Times the Nasdaq</th>
+        <th class="num" data-field="vs_spx">Times the S&amp;P 500</th>
+        <th class="num" data-field="peak_to_trough_pct">Peak to trough</th>
+        <th class="num" data-field="end2003_multiple">End-2003 vs start</th>
+      </tr></thead>
+      <tbody data-draw="winners_table"></tbody>
+    </table>
+  </div>
+</section>
+
+<section class="dva-section" id="ai-match">
+  <h2>2 · Which AI names track the five</h2>
+  <p class="dva-note">Each AI-era name's path since the end of 2022 (or a later start) is slid along each of the five's 1995–2003 history. The window where the two log-price paths are closest gives the fit (RMSE in log points: 0.20 means the paths are typically within about 20% of each other), and that window's end is where the name stands in dotcom time.</p>
+  <h3 id="phase-title">Where each AI name stands on its closest twin's timeline</h3>
+  <ul class="dva-legend" aria-label="Groups in the chart">
+    <li><i class="dva-dot" data-swatch="1"></i>Nvidia and the memory names</li>
+    <li><i class="dva-dot" data-swatch="0"></i>Other AI names</li>
+  </ul>
+  <div class="dva-chart dva-chart-phase dash-skeleton" id="phase-chart" data-draw="phase" data-source="ai_names"></div>
+  <p class="dva-axis-note"><span>← still before its twin's peak</span><span>weeks</span><span>past its twin's peak →</span></p>
+  <h3 id="ai-table-title">Every AI name: return, closest twin and fit against each of the five</h3>
+  <p class="dva-note">Fit columns: darker is closer; the closest twin is outlined. Multiples are in US dollars from each name's start.</p>
+  <div class="dva-ramp"><span>Closer</span><i class="dva-ramp-bar" data-ramp="0"></i><span>Looser</span></div>
+  <div class="dva-tablewrap dva-tablewrap-tall dash-skeleton">
+    <table class="dva-table dva-heat" id="ai-table" data-source="ai_names" data-row-key="ticker">
+      <thead><tr>
+        <th data-field="short">Name</th>
+        <th data-field="bucket">Group</th>
+        <th class="num" data-field="multiple_now">Since start</th>
+        <th class="num" data-field="peak_multiple">At peak</th>
+        <th class="num" data-field="drawdown_pct">From peak</th>
+        <th class="num" data-field="vs_nasdaq">Times the Nasdaq</th>
+        <th class="num heat" data-field="fit_csco">CSCO</th>
+        <th class="num heat" data-field="fit_yhoo">YHOO</th>
+        <th class="num heat" data-field="fit_qcom">QCOM</th>
+        <th class="num heat" data-field="fit_sunw">SUNW</th>
+        <th class="num heat" data-field="fit_jdsu">JDSU</th>
+        <th data-field="you_are_here">You are here</th>
+        <th data-field="timing">On the twin's timeline</th>
+        <th class="num" data-field="analog_next_52w_pct">Twin's next 52 weeks</th>
+      </tr></thead>
+      <tbody data-draw="ai_table"></tbody>
+    </table>
+  </div>
+</section>
+
+<section class="dva-section" id="side-by-side">
+  <h2>3 · Side by side: Nvidia and the memory names against their dotcom twins</h2>
+  <p class="dva-note">Solid lines run from each AI name's start to now. The dashed line is what the dotcom twin did over the next 78 weeks, or to the end of 2003 if sooner.</p>
+  <div class="dva-controls" role="group" aria-label="Side-by-side options">
+    <label>Compare with <select class="dash-select" id="ctl-twin" aria-label="Dotcom name to compare with">
+      <option value="best" selected>Closest dotcom twin</option>
+      <option value="CSCO">Cisco</option>
+      <option value="YHOO">Yahoo!</option>
+      <option value="QCOM">Qualcomm</option>
+      <option value="SUNW">Sun Microsystems</option>
+      <option value="JDSU">JDS Uniphase</option>
+    </select></label>
+    <label>Line up by <select class="dash-select" id="ctl-align" aria-label="How to line up the two paths">
+      <option value="fit" selected>Closest window</option>
+      <option value="start">Same start: 1995 = 2023</option>
+    </select></label>
+  </div>
+  <ul class="dva-legend" aria-label="Lines in each panel">
+    <li><i class="dva-sw" data-swatch="0"></i>AI name</li>
+    <li><i class="dva-sw" data-swatch="1"></i>Dotcom twin, same weeks</li>
+    <li><i class="dva-sw dashed" data-swatch="1"></i>What the twin did next</li>
+    <li><i class="dva-dot" data-swatch="1"></i>Twin's peak</li>
+  </ul>
+  <div class="dva-panels">
+    <div class="dva-panel" id="panel-nvda"><h3>Nvidia <span class="dva-tk">NVDA</span></h3><div class="dva-chart dva-chart-panel dash-skeleton" data-draw="pair" data-ticker="NVDA" data-source="ai_paths dotcom_paths analog_matrix dotcom_winners"></div></div>
+    <div class="dva-panel" id="panel-mu"><h3>Micron <span class="dva-tk">MU</span></h3><div class="dva-chart dva-chart-panel dash-skeleton" data-draw="pair" data-ticker="MU" data-source="ai_paths dotcom_paths analog_matrix dotcom_winners"></div></div>
+    <div class="dva-panel" id="panel-hynix"><h3>SK Hynix <span class="dva-tk">000660.KS</span></h3><div class="dva-chart dva-chart-panel dash-skeleton" data-draw="pair" data-ticker="000660.KS" data-source="ai_paths dotcom_paths analog_matrix dotcom_winners"></div></div>
+    <div class="dva-panel" id="panel-sndk"><h3>SanDisk <span class="dva-tk">SNDK</span></h3><div class="dva-chart dva-chart-panel dash-skeleton" data-draw="pair" data-ticker="SNDK" data-source="ai_paths dotcom_paths analog_matrix dotcom_winners"></div></div>
+    <div class="dva-panel" id="panel-samsung"><h3>Samsung Electronics <span class="dva-tk">005930.KS</span></h3><div class="dva-chart dva-chart-panel dash-skeleton" data-draw="pair" data-ticker="005930.KS" data-source="ai_paths dotcom_paths analog_matrix dotcom_winners"></div></div>
+    <div class="dva-panel" id="panel-wdc"><h3>Western Digital <span class="dva-tk">WDC</span></h3><div class="dva-chart dva-chart-panel dash-skeleton" data-draw="pair" data-ticker="WDC" data-source="ai_paths dotcom_paths analog_matrix dotcom_winners"></div></div>
+    <div class="dva-panel" id="panel-stx"><h3>Seagate <span class="dva-tk">STX</span></h3><div class="dva-chart dva-chart-panel dash-skeleton" data-draw="pair" data-ticker="STX" data-source="ai_paths dotcom_paths analog_matrix dotcom_winners"></div></div>
+    <div class="dva-panel" id="panel-kioxia"><h3>Kioxia <span class="dva-tk">285A.T</span></h3><div class="dva-chart dva-chart-panel dash-skeleton" data-draw="pair" data-ticker="285A.T" data-source="ai_paths dotcom_paths analog_matrix dotcom_winners"></div></div>
+  </div>
+  <h3 id="focus-table-title">The same comparison in numbers</h3>
+  <div class="dva-tablewrap dash-skeleton">
+    <table class="dva-table" id="focus-table" data-source="analog_matrix" data-row-key="ticker,dotcom">
+      <thead><tr>
+        <th data-field="short">Name</th>
+        <th data-field="dotcom">Twin</th>
+        <th class="num" data-field="ai_multiple_now">AI name since start</th>
+        <th class="num" data-field="dotcom_multiple_same_week">Twin, same week</th>
+        <th class="num" data-field="same_start_rmse">Fit, same start</th>
+        <th class="num" data-field="fit_rmse">Fit, closest window</th>
+        <th class="num" data-field="fit_corr">Correlation</th>
+        <th data-field="you_are_here">You are here</th>
+        <th data-field="timing">On the twin's timeline</th>
+        <th class="num" data-field="next_26w_pct">Twin's next 26 weeks</th>
+        <th class="num" data-field="next_52w_pct">Twin's next 52 weeks</th>
+        <th class="num" data-field="to_low_pct">Twin to its 2001–03 low</th>
+      </tr></thead>
+      <tbody data-draw="focus_table"></tbody>
+    </table>
+  </div>
+</section>
+
+<section class="dva-section" id="market">
+  <h2>4 · Where the market is now, in dotcom time</h2>
+  <p class="dva-note">The grey line is the index from the end of 1994. The colored line is the same index since the end of 2022, laid over the 1990s window that matches it best (or started on the same date). Its end is where we are now.</p>
+  <div class="dva-controls" role="group" aria-label="Market chart options">
+    <label>Index <select class="dash-select" id="ctl-index" aria-label="Index">
+      <option value="IXIC" selected>Nasdaq Composite</option>
+      <option value="GSPC">S&amp;P 500</option>
+      <option value="SOX">PHLX Semiconductor (SOX)</option>
+      <option value="NDX">Nasdaq-100</option>
+    </select></label>
+    <label>Line up by <select class="dash-select" id="ctl-fit" aria-label="How to line up the two paths">
+      <option value="1" selected>Closest window</option>
+      <option value="2">Second-closest window</option>
+      <option value="3">Third-closest window</option>
+      <option value="cal">Same start: Dec 30, 1994 = Dec 30, 2022</option>
+    </select></label>
+  </div>
+  <ul class="dva-legend" aria-label="Lines in the chart">
+    <li><i class="dva-sw" data-swatch="--color-fg-muted"></i>1995–2003</li>
+    <li><i class="dva-sw" data-swatch="0"></i>Since Dec 30, 2022, laid over the matched window</li>
+    <li><i class="dva-sw dashed" data-swatch="--cds-chart-reference"></i>The 2000 top</li>
+  </ul>
+  <p class="dva-stats dash-skeleton" data-draw="market_stats" data-source="index_fits index_now">—</p>
+  <div class="dva-chart dva-chart-tall dash-skeleton" id="market-chart" data-draw="market_chart" data-source="index_paths index_fits index_now"></div>
+  <h3 id="fits-table-title">The three closest windows for each index, and what came next</h3>
+  <div class="dva-tablewrap dash-skeleton">
+    <table class="dva-table" id="fits-table" data-source="index_fits" data-row-key="index,rank">
+      <thead><tr>
+        <th data-field="name">Index</th>
+        <th class="num" data-field="rank">Rank</th>
+        <th data-field="window_start">Window from</th>
+        <th data-field="window_end">to (you are here)</th>
+        <th class="num" data-field="rmse">Fit</th>
+        <th data-field="timing">Against the 2000 top</th>
+        <th class="num" data-field="next_26w_pct">Next 26 weeks</th>
+        <th class="num" data-field="next_52w_pct">Next 52 weeks</th>
+        <th class="num" data-field="to_2002_low_pct">To the 2002 low</th>
+      </tr></thead>
+      <tbody data-draw="fits_table"></tbody>
+    </table>
+  </div>
+  <h3 id="episodes-title">Drawdowns: the 1998 correction, the 2000 top, and now</h3>
+  <div class="dva-tablewrap dash-skeleton">
+    <table class="dva-table" id="episodes-table" data-source="episodes" data-row-key="index">
+      <thead><tr>
+        <th data-field="name">Index</th>
+        <th class="num" data-field="y1998_drawdown_pct">1998: peak to trough</th>
+        <th class="num" data-field="y1998_then_to_2000_peak_pct">Then to the 2000 peak</th>
+        <th class="num" data-field="y2000_first_2m_drawdown_pct">2000: first two months</th>
+        <th class="num" data-field="y2000_to_2002_low_pct">2000 peak to 2002 low</th>
+        <th data-field="now_peak">Recent peak</th>
+        <th class="num" data-field="now_max_drawdown_pct">Worst drop since</th>
+        <th class="num" data-field="now_drawdown_pct">Now</th>
+      </tr></thead>
+      <tbody data-draw="episodes_table"></tbody>
+    </table>
+  </div>
+</section>
+
+<section class="dva-section" id="different">
+  <h2>5 · What's different this time</h2>
+  <div class="dva-tablewrap dash-skeleton">
+    <table class="dva-table dva-table-wrap" id="context-table" data-source="context" data-row-key="id">
+      <thead><tr>
+        <th data-field="measure">Measure</th>
+        <th data-field="dotcom">Dotcom era</th>
+        <th data-field="now">Now</th>
+        <th data-field="note">Note</th>
+        <th>Sources</th>
+      </tr></thead>
+      <tbody data-draw="context_table"></tbody>
+    </table>
+  </div>
+  <h3 id="valuation-title">Today's multiples</h3>
+  <p class="dva-note">Yahoo Finance quote data; — means Yahoo gives no figure. Left out: Yahoo's forward P/Es for SK Hynix and Samsung, which mix units in the won earnings estimates, and its price to sales for the TSMC ADR, which divides a US-dollar market value by Taiwan-dollar sales.</p>
+  <div class="dva-tablewrap dash-skeleton">
+    <table class="dva-table" id="valuation-table" data-source="valuation_now" data-row-key="ticker">
+      <thead><tr>
+        <th data-field="short">Name</th>
+        <th class="num" data-field="pe_ttm">P/E, trailing</th>
+        <th class="num" data-field="pe_fwd">P/E, forward</th>
+        <th class="num" data-field="ps_ttm">Price to sales</th>
+        <th class="num" data-field="revenue_growth_pct">Revenue growth, y/y</th>
+      </tr></thead>
+      <tbody data-draw="valuation_table"></tbody>
+    </table>
+  </div>
+</section>
+
+<details class="dva-method" id="method">
+  <summary>Method, data and caveats</summary>
+  <ul>
+    <li><b>Prices.</b> Yahoo Finance daily closes, split-adjusted and price only (no dividends). Yahoo!, Sun, EMC, Nortel, Lucent, Broadcom (1998–2003) and Juniper are delisted, so they come from the CMU stock archive's raw daily prices, split-adjusted from SEC filings. The same procedure reproduced Yahoo's own split-adjusted prices for the dotcom names still listed.</li>
+    <li><b>Starts.</b> Dotcom names start at the last close of 1994, AI names at the last close of 2022, or, if their prices start later, at their first close on record (Yahoo! Apr 1996, Kioxia Dec 2024). For the spin-offs SanDisk and GE Vernova the start is the first regular-way close (Feb 24, 2025 and Apr 2, 2024); their price history also holds when-issued trading before that, which is left out. Korean, Japanese and Taiwanese names are converted to US dollars.</li>
+    <li><b>Matching.</b> Weekly closes. The fit is the root-mean-square gap between the two log-price paths over the matched window; 0.10 is very close, 0.30 loose but the same shape, above 0.50 a different path. The match uses the whole path since the start, so a name that has crashed only matches windows that crash too. A name that starts later begins its weekly path at the end of its first week, so the path can miss its first few days.</li>
+    <li><b>What this is not.</b> A pattern match, not a forecast. The dotcom list is the winners by construction, chosen after the fact. Earnings, rates and valuations differ (section 5), and history rarely repeats on the same timetable.</li>
+    <li><b>Anchors.</b> Lining up the end of 1994 with the end of 2022 puts today at Dec 4, 1998. Lining up Netscape's IPO (Aug 9, 1995) with ChatGPT's launch (Nov 30, 2022) puts it at Aug 13, 1999.</li>
+  </ul>
+</details>
+
+</article>
+
+<script src="app.js"></script>
