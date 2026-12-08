@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+
+# Raw daily prices from Yahoo Finance and the CMU archive: third-party data,
+# rebuilt by dotcom_vs_ai/fetch_data.py rather than redistributed here.
+dotcom_vs_ai/data/*_daily*.csv
+# Intermediate analysis dump (1.7 MB), rebuilt by dotcom_vs_ai/analyze.py.
+dotcom_vs_ai/output/report_data.json
