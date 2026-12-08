@@ -3,13 +3,16 @@
 Reads output/report_data.json (analyze.py), data/index_daily.csv (fetch_data.py)
 and data/valuation_snapshot.csv (fetch_valuations.py); writes report/datasets/*.json,
 each {rows, meta}: the rows the page draws, and in meta the code that made them.
-Units: multiples are "x times the starting price" (2 dp), *_pct columns are
-percent (1 dp), rmse is in log points (3 dp), dates are YYYY-MM-DD.
+Units: multiples are "x times the starting price" and rmse is in log points, both
+stored as computed (the pages round them to 0-3 dp); *_pct columns are percent (1 dp);
+weekly path multiples 4 dp; dates are YYYY-MM-DD. Rounding is half up on the number
+as written (136.5 -> 137), as the pages round.
 """
 from __future__ import annotations
 
 import json
 import math
+from decimal import ROUND_HALF_UP, Decimal
 from pathlib import Path
 
 import pandas as pd
@@ -63,19 +66,27 @@ CONTEXT = [
 ]
 
 
-# Multiples are kept to 6 decimals: pages show them at 0 to 2, and rounding a value already rounded to 2
-# can land on a half (14.55) and flip the last digit shown (14.5474 shows as 14.5, not 14.6).
-MX = 6
+# Multiples and fits (rmse) are stored as computed and rounded only where shown (0 to 3 decimals): a value
+# rounded first can sit on a half (14.55, 1.1545) and flip the last digit shown (14.5474 showed as 14.6).
+MX = None
+
+
+def missing(x):
+    return x is None or (isinstance(x, float) and (math.isnan(x) or math.isinf(x)))
+
+
+def half_up(d, nd):
+    return float(d.quantize(Decimal(1).scaleb(-nd), rounding=ROUND_HALF_UP))
 
 
 def r(x, nd):
-    if x is None or (isinstance(x, float) and (math.isnan(x) or math.isinf(x))):
+    if missing(x):
         return None
-    return round(float(x), nd)
+    return float(x) if nd is None else half_up(Decimal(repr(float(x))), nd)
 
 
 def pct(x, nd=1):
-    return None if x is None or (isinstance(x, float) and math.isnan(x)) else r(100 * x, nd)
+    return None if missing(x) else half_up(Decimal(repr(float(x))) * 100, nd)
 
 
 def day(s):
@@ -161,12 +172,12 @@ def main() -> None:
                      "peak_multiple": r(x["multiple_at_peak"], MX), "drawdown_pct": pct(x["drawdown_from_peak"]),
                      "vs_nasdaq": r(x["vs_nasdaq"], MX), "vs_spx": r(x["vs_spx"], MX), "ytd_2026_pct": pct(x["ret_2026_ytd"]),
                      "best_analog": dlab(b["dotcom"]), "best_analog_name": DOT_NAMES[dlab(b["dotcom"])],
-                     "fit_rmse": r(b["fit_rmse"], 3), "fit_corr": r(b["fit_corr"], 2), "same_start_rmse": r(b["start_aligned_rmse"], 3),
+                     "fit_rmse": r(b["fit_rmse"], MX), "fit_corr": r(b["fit_corr"], 2), "same_start_rmse": r(b["start_aligned_rmse"], MX),
                      "window_start": day(b["fit_start"]), "you_are_here": day(b["you_are_here"]),
                      "weeks_to_analog_peak": int(round(wk)),
                      "phase": "Before its twin's peak" if wk > 0 else "After its twin's peak",
                      "timing": timing(wk, dlab(b["dotcom"]) + "'s"),
-                     **{f"fit_{j.lower()}": r(fits.get((t, j)), 3) for j in DOT_NAMES},
+                     **{f"fit_{j.lower()}": r(fits.get((t, j)), MX) for j in DOT_NAMES},
                      "analog_next_26w_pct": pct(b["analog_next_26w"]), "analog_next_52w_pct": pct(b["analog_next_52w"]),
                      "analog_to_low_pct": pct(b["analog_to_2002_low"])})
     files["ai_names"] = rows
@@ -176,9 +187,9 @@ def main() -> None:
     for x in d["matches"]:
         rows.append({"ticker": x["ai"], "short": short(x["ai"]), "dotcom": dlab(x["dotcom"]),
                      "best": best[x["ai"]]["dotcom"] == x["dotcom"],
-                     "same_start_rmse": r(x["start_aligned_rmse"], 3), "ai_multiple_now": r(x["ai_multiple_now"], MX),
+                     "same_start_rmse": r(x["start_aligned_rmse"], MX), "ai_multiple_now": r(x["ai_multiple_now"], MX),
                      "dotcom_multiple_same_week": r(x["dotcom_multiple_same_week"], MX),
-                     "fit_rmse": r(x["fit_rmse"], 3), "fit_corr": r(x["fit_corr"], 2),
+                     "fit_rmse": r(x["fit_rmse"], MX), "fit_corr": r(x["fit_corr"], 2),
                      "window_start": day(x["fit_start"]), "you_are_here": day(x["you_are_here"]),
                      "weeks_to_dotcom_peak": int(round(x["weeks_to_dotcom_peak"])),
                      "timing": timing(x["weeks_to_dotcom_peak"], dlab(x["dotcom"]) + "'s"),
@@ -216,8 +227,8 @@ def main() -> None:
                          "peak_multiple": r(peak_mult, MX), "peak_date": day(pk.date()),
                          "drawdown_pct": pct(ai_s.iloc[-1] / ai_s[pk] - 1),
                          "dotcom_multiple_same_week": r(m["dotcom_multiple_same_week"], MX), "same_week_date": m["same_week_date"],
-                         "same_start_rmse": r(m["start_aligned_rmse"], 3),
-                         "best_fit_end": top["end"], "best_fit_rmse": r(top["rmse"], 3),
+                         "same_start_rmse": r(m["start_aligned_rmse"], MX),
+                         "best_fit_end": top["end"], "best_fit_rmse": r(top["rmse"], MX),
                          "weeks_to_dotcom_peak": int(round((peak90 - pd.Timestamp(top["end"])).days / 7)),
                          "timing": timing((peak90 - pd.Timestamp(top["end"])).days / 7, "the 2000"),
                          "dotcom_peak_date": day(peak90.date()),
@@ -230,7 +241,7 @@ def main() -> None:
                 later = s.loc[end + pd.Timedelta(weeks=weeks):]
                 return later.iloc[0] / p0 - 1 if len(later) else None
 
-            fit_rows.append({"index": code, "name": name, "rank": rank, "rmse": r(f["rmse"], 3),
+            fit_rows.append({"index": code, "name": name, "rank": rank, "rmse": r(f["rmse"], MX),
                              "window_start": f["start"], "window_end": f["end"],
                              "weeks_to_dotcom_peak": int(round((peak90 - end).days / 7)),
                              "timing": timing((peak90 - end).days / 7, "the 2000"),

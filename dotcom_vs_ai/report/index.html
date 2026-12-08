@@ -98,7 +98,7 @@
 
 <section class="dva-section" id="winners">
   <h2>The wider list: dotcom-era winners</h2>
-  <p class="dva-note">Each name from its start (end of 1994, or its listing) to its highest close before 2002. "Times the Nasdaq" divides its gain by the Nasdaq's over the same window. The five above are marked ●.</p>
+  <p class="dva-note">Each name from its start (the end-1994 close, or its first close on record) to its highest close before 2002. "Times the Nasdaq" divides its gain by the Nasdaq's over the same window. The five above are marked ●.</p>
   <div class="dva-tablewrap dva-tablewrap-tall dash-skeleton">
     <table class="dva-table" id="winners-table" data-source="dotcom_winners" data-row-key="ticker">
       <thead><tr>
@@ -120,7 +120,7 @@
 
 <section class="dva-section" id="ai-match">
   <h2>2 · Which AI names track the five</h2>
-  <p class="dva-note">Each AI-era name's path since the end of 2022 (or its listing) is slid along each of the five's 1995–2003 history. The window where the two log-price paths are closest gives the fit (RMSE in log points: 0.20 means the paths are typically within about 20% of each other), and that window's end is where the name stands in dotcom time.</p>
+  <p class="dva-note">Each AI-era name's path since the end of 2022 (or a later start) is slid along each of the five's 1995–2003 history. The window where the two log-price paths are closest gives the fit (RMSE in log points: 0.20 means the paths are typically within about 20% of each other), and that window's end is where the name stands in dotcom time.</p>
   <h3 id="phase-title">Where each AI name stands on its closest twin's timeline</h3>
   <ul class="dva-legend" aria-label="Groups in the chart">
     <li><i class="dva-dot" data-swatch="1"></i>Nvidia and the memory names</li>
@@ -283,7 +283,7 @@
     </table>
   </div>
   <h3 id="valuation-title">Today's multiples</h3>
-  <p class="dva-note">Yahoo Finance quote data. Its forward P/Es for SK Hynix and Samsung are not credible and are left blank.</p>
+  <p class="dva-note">Yahoo Finance quote data; — means Yahoo gives no figure. Left out: Yahoo's forward P/Es for SK Hynix and Samsung, which mix units in the won earnings estimates, and its price to sales for the TSMC ADR, which divides a US-dollar market value by Taiwan-dollar sales.</p>
   <div class="dva-tablewrap dash-skeleton">
     <table class="dva-table" id="valuation-table" data-source="valuation_now" data-row-key="ticker">
       <thead><tr>
@@ -302,8 +302,8 @@
   <summary>Method, data and caveats</summary>
   <ul>
     <li><b>Prices.</b> Yahoo Finance daily closes, split-adjusted and price only (no dividends). Yahoo!, Sun, EMC, Nortel, Lucent, Broadcom (1998–2003) and Juniper are delisted, so they come from the CMU stock archive's raw daily prices, split-adjusted from SEC filings. The same procedure reproduced Yahoo's own split-adjusted prices for the dotcom names still listed.</li>
-    <li><b>Starts.</b> Dotcom names start at the last close of 1994, AI names at the last close of 2022, or each at its first regular trading day if it listed later (Yahoo! Apr 1996, SanDisk Feb 24, 2025 after its spin-off, Kioxia Dec 2024). Korean, Japanese and Taiwanese names are converted to US dollars.</li>
-    <li><b>Matching.</b> Weekly closes. The fit is the root-mean-square gap between the two log-price paths over the matched window; 0.10 is very close, 0.30 loose but the same shape, above 0.50 a different path. The match uses the whole path since the start, so a name that has crashed only matches windows that crash too.</li>
+    <li><b>Starts.</b> Dotcom names start at the last close of 1994, AI names at the last close of 2022, or, if their prices start later, at their first close on record (Yahoo! Apr 1996, Kioxia Dec 2024). For the spin-offs SanDisk and GE Vernova the start is the first regular-way close (Feb 24, 2025 and Apr 2, 2024); their price history also holds when-issued trading before that, which is left out. Korean, Japanese and Taiwanese names are converted to US dollars.</li>
+    <li><b>Matching.</b> Weekly closes. The fit is the root-mean-square gap between the two log-price paths over the matched window; 0.10 is very close, 0.30 loose but the same shape, above 0.50 a different path. The match uses the whole path since the start, so a name that has crashed only matches windows that crash too. A name that starts later begins its weekly path at the end of its first week, so the path can miss its first few days.</li>
     <li><b>What this is not.</b> A pattern match, not a forecast. The dotcom list is the winners by construction, chosen after the fact. Earnings, rates and valuations differ (section 5), and history rarely repeats on the same timetable.</li>
     <li><b>Anchors.</b> Lining up the end of 1994 with the end of 2022 puts today at Dec 4, 1998. Lining up Netscape's IPO (Aug 9, 1995) with ChatGPT's launch (Nov 30, 2022) puts it at Aug 13, 1999.</li>
   </ul>

@@ -4,11 +4,13 @@ Reads data/*.csv written by fetch_data.py and writes output/*.csv plus
 output/report_data.json (everything the report page needs).
 
 Method (all prices split-adjusted, price return, USD):
-* Weekly closes (last trading day of each week).
+* Weekly closes (last trading day of each week); a weekly path begins at the
+  first weekly close on or after the start.
 * Each stock is measured from its own start: the last close of 1994 (dotcom) or
-  of 2022 (AI), or its first regular trading day if it listed later.
+  of 2022 (AI), or, if its prices start later, its first close (for the spin-offs
+  SanDisk and GE Vernova, the first regular-way close after when-issued trading).
 * Start-aligned comparison: same number of weeks elapsed since each start.
-* Best-fit analog: slide the AI name's whole path (start -> now) across the
+* Best-fit analog: slide the AI name's whole weekly path (to now) across the
   dotcom name's 1995-2003 history; the window with the lowest RMSE between the
   two log-return paths is the closest analog, and its end date is "you are
   here" in dotcom time.  RMSE is in log points (0.25 ~ paths typically within
@@ -31,7 +33,8 @@ AS_OF = pd.Timestamp("2026-12-04")          # last close common to all US names
 DOT_T0, AI_T0 = pd.Timestamp("1994-12-30"), pd.Timestamp("2022-12-30")
 NASDAQ_PEAK_2000 = pd.Timestamp("2000-03-10")
 NETSCAPE_IPO, CHATGPT = pd.Timestamp("1995-08-09"), pd.Timestamp("2022-11-30")
-BASE_OVERRIDE = {"SNDK": pd.Timestamp("2025-02-24")}  # skip when-issued trading before the spin-off
+# spin-offs: skip the when-issued trading before the first regular-way close
+BASE_OVERRIDE = {"SNDK": pd.Timestamp("2025-02-24"), "GEV": pd.Timestamp("2024-04-02")}
 
 DOTCOM5 = ["CSCO", "YHOO", "QCOM", "SUNW", "VIAV"]
 LABEL = {"VIAV": "JDSU", "^IXIC": "Nasdaq", "^GSPC": "S&P 500", "^NDX": "Nasdaq-100", "^SOX": "SOX"}

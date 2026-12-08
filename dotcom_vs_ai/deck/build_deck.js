@@ -502,7 +502,7 @@ section('Opening');
     title: 'Dotcom vs AI: where are we now?',
     sub: 'The dotcom winners, the AI names that trace them, and where today’s market sits on the 1990s clock',
     source: `Weekly closes to ${asOf()} · valuations as of ${Dv('valuation_date', VAL_AT[0].slice(0, 10), 'date')} · price returns in US dollars`,
-    notes: `A pattern match on prices. Each path since ${aiT0()} is laid over the 1990s to find the closest stretch of history. On the right: the Nasdaq Composite from 1995 to 2003, with its own path since end-2022 laid over its closest 1990s window, which ends in ${Dv('hero_window_end', dotP[last].date, 'month')}.`,
+    notes: `A pattern match on prices. Each path since ${aiT0()} (or a later start) is laid over the 1990s to find the closest stretch of history. On the right: the Nasdaq Composite from 1995 to 2003, with its own path since end-2022 laid over its closest 1990s window, which ends in ${Dv('hero_window_end', dotP[last].date, 'month')}.`,
   });
   const lvl = dotP[s0].multiple;
   const ov = dotP.map((_, i) => (i >= s0 && i <= last ? lvl * aiP[i - s0].multiple : null));
@@ -586,14 +586,14 @@ section('Opening');
   const steps = [
     ['Rank the dotcom winners', `${Dv('n_dotcom_winners', nW, 'int')} dotcom-era tech stocks, each from its start (the end-1994 close, or its first close on record if later) to its highest close before 2002.`],
     ['Benchmark five leaders', 'Cisco, Yahoo!, Qualcomm, Sun Microsystems and JDS Uniphase, each against the Nasdaq Composite and the S&P 500 over its own window.'],
-    ['Collect the AI names', `${Dv('n_ai_names', nA, 'int')} AI-era stocks in ${Dv('n_ai_groups', nB, 'int')} groups, from the end-2022 close (or listing) to ${asOf()}, in US dollars.`],
+    ['Collect the AI names', `${Dv('n_ai_names', nA, 'int')} AI-era stocks in ${Dv('n_ai_groups', nB, 'int')} groups, from the end-2022 close (or a later start) to ${asOf()}, in US dollars.`],
     ['Slide and score', 'Each AI path is slid along each leader’s 1995–2003 weekly path. The closest window names the twin; its last week is “you are here”.'],
   ];
   header(s, {
     kicker: 'Method',
     title: 'How the matching works',
-    sub: 'Weekly closes, split-adjusted, price only (no dividends). Each path is a multiple of its own start: all begin at 1.0×.',
-    source: 'Fit: the root-mean-square gap between the two log price paths over the matched weeks. The whole path since the start is matched.',
+    sub: 'Weekly closes, split-adjusted, price only (no dividends). Each path is a multiple of its first weekly close: all begin at 1.0×.',
+    source: 'Fit: the root-mean-square gap between the two log price paths over the matched weeks. The whole weekly path is matched.',
     notes: 'The fit is a root-mean-square gap in log points: below 0.10 the paths are very close, 0.10 to 0.30 close, 0.30 to 0.50 loose but the same shape, above 0.50 a different path. A low fit with a low correlation means a flat path matched a flat stretch.',
   });
   const cw = (CW - 3 * 0.3) / 4;
@@ -792,7 +792,7 @@ section('02 AI names that trace them');
     kicker: '02 · AI names that trace them',
     title: 'Most AI names trace Qualcomm or Sun',
     sub: `Closest dotcom twin of each of the ${Dv('n_ai_names', DS.ai_names.length, 'int')} AI names, by group. Qualcomm and Sun together: ${Dv('n_qcom_plus_sunw', top2, 'int')}.`,
-    source: 'Twin: the dotcom leader whose 1995–2003 path has the window closest to the AI name’s path since end-2022 (lowest fit).',
+    source: 'Twin: the dotcom leader whose 1995–2003 path has the window closest to the AI name’s whole weekly path (lowest fit).',
     notes: `${Dv('n_twin:QCOM', tot('QCOM'), 'int')} names trace Qualcomm and ${Dv('n_twin:SUNW', tot('SUNW'), 'int')} trace Sun. Memory and networking lean to Sun; the hyperscalers to Qualcomm, most of them to the turn of 1999, before its surge that spring.`,
   });
   const rev = [...groups].reverse();
@@ -864,7 +864,7 @@ section('02 AI names that trace them');
     kicker: '02 · AI names that trace them',
     title: `All ${Dv('n_ai_names', DS.ai_names.length, 'int')} AI names, by closest twin`,
     sub: 'Sorted by fit within each twin (lower is closer). Bold: Nvidia and the memory names covered in section 03.',
-    source: 'Fit: root-mean-square gap between the log price paths over the matched window. Each name from the end-2022 close or its listing.',
+    source: 'Fit: root-mean-square gap between the log price paths over the matched window. Each name from the end-2022 close or a later start.',
     notes: `The closest match for each leader: ${order.map((J) => `${TWIN[J].head}, ${bestOf(J).name} (${AN(bestOf(J).ticker, 'fit_rmse', 'rmse')})`).join('; ')}.`,
   });
   const colW = (CW - 4 * 0.18) / 5;
@@ -932,7 +932,8 @@ section('03 Nvidia and memory');
     notes: `Nvidia’s path is closest to JDS Uniphase’s from ${AN('NVDA', 'window_start', 'date')} to ${AN('NVDA', 'you_are_here', 'date')}, ${AN('NVDA', 'weeks_to_analog_peak', 'weeks')} weeks before JDSU’s peak. JDSU then rose ${AN('NVDA', 'analog_next_52w_pct', 'up')} in a year, and its later low was ${AN('NVDA', 'analog_to_low_pct', 'fall')} below that week. The fit, ${AN('NVDA', 'fit_rmse', 'rmse')}, is loose, but the shape is the same (correlation ${AN('NVDA', 'fit_corr', 'num', 2)}).`,
   });
   const box = { x: MX - 0.05, y: CT - 0.1, w: 7.9, h: CB - CT + 0.1 };
-  pairChart(s, box, 'NVDA', 'JDSU', 'fit', { nowText: `Nvidia now ${AM('NVDA', 'JDSU', 'ai_multiple_now', 'mult', 1)}`, nowPos: 'b' });
+  // the legend wraps to two rows at this width: drop the plot below it, as on the five-leaders chart
+  pairChart(s, box, 'NVDA', 'JDSU', 'fit', { nowText: `Nvidia now ${AM('NVDA', 'JDSU', 'ai_multiple_now', 'mult', 1)}`, nowPos: 'b', padT: 0.62 });
   const x = MX + 8.1, w = CW - 8.1;
   const fits = Object.keys(TWIN).map((J) => ({ J, v: fv('ai_names', { ticker: 'NVDA' }, `fit_${J.toLowerCase()}`) })).sort((a, b) => a.v - b.v);
   for (const f of fits) check(Math.abs(f.v - fv('analog_matrix', { ticker: 'NVDA', dotcom: f.J }, 'fit_rmse')) < 1e-9, `NVDA fit vs ${f.J} agrees`);
@@ -1525,7 +1526,7 @@ section('Verdict');
     [{ text: 'Nasdaq forward P/E now: ', options: { bold: true } }, link(CQ('nasdaq_pe', 'now_source', 'Reuters, LSEG data (via KELO), Nov 30, 2026'), ctx('nasdaq_pe').now_url)],
     [{ text: 'Fed funds, 1998–2000: ', options: { bold: true } }, link(CQ('fed', 'dotcom_source', 'Federal Reserve, open market operations archive'), ctx('fed').dotcom_url)],
     [{ text: 'Fed funds now: ', options: { bold: true } }, link(CQ('fed', 'now_source', 'Forbes, Nov 30, 2026'), ctx('fed').now_url)],
-    [{ text: 'Method: ', options: { bold: true } }, { text: `weekly closes (the last close of each week to Friday); each path is a multiple of its own start (the end-1994 or end-2022 close, or the first close on record if later). Fit: the root-mean-square gap between log paths. Prices to ${asOf()}.` }],
+    [{ text: 'Method: ', options: { bold: true } }, { text: `weekly closes (the last close of each week to Friday); each path is a multiple of its first weekly close (the end-1994 or end-2022 close; for a later start, the close at the end of its first week). Fit: the root-mean-square gap between log paths. Prices to ${asOf()}.` }],
     [{ text: 'Left out: ', options: { bold: true } }, { text: `${PS_LEFT_OUT.TSM} ${FWD_NOTE}` }],
   ];
   const runs = items.flatMap((it, i) => it.map((r, k) => ({ text: r.text, options: { ...r.options, ...(k === it.length - 1 && i < items.length - 1 ? { breakLine: true } : {}) } })));
@@ -1573,9 +1574,9 @@ section('Appendix');
     header(s, {
       kicker: 'Appendix',
       title: `All AI names by gain, ${Dv(`ai_rank_first:${k}`, a, 'int')}–${Dv(`ai_rank_last:${k}`, b, 'int')} of ${Dv('n_ai_names', all.length, 'int')}`,
-      sub: `End-2022 close (or listing) to ${asOf()}, in US dollars, with each name’s twin. “From peak”: from its highest close.`,
+      sub: `End-2022 close (or a later start) to ${asOf()}, in US dollars, with each name’s twin. “From peak”: from its highest close.`,
       source: 'Yahoo Finance via yfinance. Twin’s clock: weeks from the end of the matched window to the twin’s peak. Bold: Nvidia and the memory names.',
-      notes: 'Since start: the latest close against the end-2022 close (or the first close after listing), in US dollars. From peak: against the highest close since the start. vs Nasdaq: the gain divided by the Nasdaq’s over the same dates. Twin: the dotcom leader whose weekly path through 2003 comes closest to the name’s whole path; Fit is the root-mean-square gap between the log paths (lower is closer), Corr. their correlation. Window ends: the dotcom-era week matched to today. Twin’s clock: weeks from there to the twin’s peak.',
+      notes: 'Since start: the latest close against the end-2022 close, or, for a later start, its first regular-way close (SanDisk and GE Vernova traded when-issued before that), in US dollars. From peak: against the highest close since the start. vs Nasdaq: the gain divided by the Nasdaq’s over the same dates. Twin: the dotcom leader whose weekly path through 2003 comes closest to the name’s whole path (a later start begins its weekly path at the end of its first week); Fit is the root-mean-square gap between the log paths (lower is closer), Corr. their correlation. Window ends: the dotcom-era week matched to today. Twin’s clock: weeks from there to the twin’s peak.',
     });
     table(s, MX, CT - 0.12, [2.05, 1.6, 0.95, 1.05, 1.05, 1.1, 0.75, 0.7, 1.35, 1.48],
       ['Name', 'Group', 'Since start', 'From peak', 'vs Nasdaq', 'Twin', 'Fit', 'Corr.', 'Window ends', 'Twin’s clock'],
@@ -1594,7 +1595,7 @@ section('Appendix');
     kicker: 'Appendix',
     title: 'Fit of each focus name to every leader',
     sub: 'Root-mean-square gap between log paths over each name’s closest window with each leader (lower is closer). Bold: the closest twin.',
-    source: 'Same matching as the rest of the deck: the whole path since the start, slid along each leader’s 1995–2003 weekly path.',
+    source: 'Same matching as the rest of the deck: each name’s whole weekly path, slid along each leader’s 1995–2003 path.',
     notes: 'Each cell is the closest fit of the name’s whole path anywhere on that leader’s path. The lowest in each row is the name’s twin, used throughout the deck.',
   });
   const tw = Object.keys(TWIN);

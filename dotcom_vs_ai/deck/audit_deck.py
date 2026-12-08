@@ -15,7 +15,9 @@ each number on a slide claims to be, and which chart is which.
   diagrams  the timeline dots, ticks and bands sit where their dates put them
   claims    statements made in words: before/after, more/less, all/most, ordering
   text      no leftovers (undefined, NaN, null), no ASCII hyphen as a minus sign, no straight quotes
-  raw       when the raw daily closes are present (they are not in git): the wording about lows
+  raw       when the raw daily closes are present (they are not in git): every price-derived dataset field
+            recomputed from them, stored and shown at every precision used (JS and Excel rounding), every
+            recorded number re-derived, the weekly paths, the valuation snapshot, dollar conversion, splits
 
 Exits with status 1 if anything fails.
 """
@@ -938,18 +940,22 @@ def chart_check(part, spec):
         ok(False, 'charts', f'{tag}: no check for kind {kind}')
 
 
+def excel_round(v, d):
+    """How Excel and PowerPoint round a number for display: its 15-significant-digit decimal, half away from zero."""
+    return str(Decimal(format(v, '.15g')).quantize(Decimal(1).scaleb(-d), rounding=ROUND_HALF_UP))
+
+
 def excel_fmt(code, v):
     """The few number formats the deck's bar labels use, as PowerPoint shows them."""
-    secs = code.split(';')
     if code == '[>=100]0"×";0.0"×"':
-        return (fixed(v, 0) if v >= 100 else fixed(v, 1)) + '×'
+        return excel_round(v, 0 if v >= 100 else 1) + '×'
     if code == '0.0"%";"−"0.0"%"':
-        return (MINUS + fixed(-v, 1) if v < 0 else fixed(v, 1)) + '%'
+        return (MINUS + excel_round(-v, 1) if v < 0 else excel_round(v, 1)) + '%'
     if code == '0.0"×"':
-        return fixed(v, 1) + '×'
+        return excel_round(v, 1) + '×'
     if code == '0.000':
-        return fixed(v, 3)
-    return None if secs else None
+        return excel_round(v, 3)
+    return None
 
 
 for part, spec in SPECS.items():
@@ -1113,6 +1119,9 @@ CLAIMS += [
     ('winners: start is the last close of 1994 or a later first close', all(r['start'] >= DOT_T0 for r in DS['dotcom_winners']) and DOT_T0 == '1994-12-30'),
     ('AI names start at the end-2022 close or later', all(r['start'] >= '2022-12-29' for r in DS['ai_names'])),
     ('AI names: “From peak” is never above the peak', all(r['drawdown_pct'] <= 0 for r in DS['ai_names'])),
+    ('each row’s lowest fit, as shown to 3 decimals, is the twin’s alone', all(
+        (lambda f: f.count(min(f)) == 1 and TWINS[f.index(min(f))] == r['best_analog'])([float(fixed(r[f'fit_{J.lower()}'], 3)) for J in TWINS])
+        for r in DS['ai_names'])),
 ]
 for msg, cond in CLAIMS:
     ok(cond, 'claims', msg)
@@ -1177,32 +1186,337 @@ for sl in SLIDES:
         ok(not re.search(r'\S {2,}\S', text) or re.search(r'^\S.* {3}now ', text), 'text', f'slide {sl.n}: doubled space in “{text[:60]}”')
 
 # ============================================================ 8. raw closes (optional: not in git)
-if (RAW_DIR / 'index_daily.csv').exists() and (RAW_DIR / 'dotcom_daily.csv').exists():
-    import csv
+RAW_FILES = ('index_daily.csv', 'dotcom_daily.csv', 'ai_daily_usd.csv', 'ai_daily_local.csv', 'fx_daily.csv')
 
-    def load(fn):
-        with open(RAW_DIR / fn) as fh:
-            rd = csv.reader(fh)
-            head = next(rd)
-            cols = {h: [] for h in head[1:]}
-            for row in rd:
-                for h, v in zip(head[1:], row[1:]):
-                    if v:
-                        cols[h].append((row[0][:10], float(v)))
-            return cols
 
-    idx, dot = load('index_daily.csv'), load('dotcom_daily.csv')
-    lowest = lambda s, a, b: min((v, d) for d, v in s if a <= d <= b)  # noqa: E731
-    code = {'IXIC': '^IXIC', 'NDX': '^NDX', 'GSPC': '^GSPC', 'SOX': '^SOX'}
+def raw_checks():
+    """Recompute every price-derived dataset field from the raw daily closes, written here apart from analyze.py
+    and build_datasets.py, then check the stored values, every precision they are shown at, and every recorded
+    number on the slides against these recomputed values."""
+    global DS, WIN, AI
+    import numpy as np
+    import pandas as pd
+    from numpy.lib.stride_tricks import sliding_window_view
+
+    TS = pd.Timestamp
+    LATER_START = {'SNDK': TS('2025-02-24'), 'GEV': TS('2024-04-02')}  # spin-offs: the first regular-way close, after when-issued trades
+    COL = {'JDSU': 'VIAV'}  # dataset ticker -> price column
+    ICOL = {'IXIC': '^IXIC', 'GSPC': '^GSPC', 'NDX': '^NDX', 'SOX': '^SOX'}
+    RUN_TO, LOW_BY, DOT_TO = '2001-12-31', '2003-06-30', '2003-12-31'
+    read = lambda fn: pd.read_csv(RAW_DIR / fn, index_col=0, parse_dates=True)  # noqa: E731
+    IDX_D, DOT_D, AI_D = read('index_daily.csv').loc[:AS_OF], read('dotcom_daily.csv'), read('ai_daily_usd.csv').loc[:AS_OF]
+    LOC, FX = read('ai_daily_local.csv'), read('fx_daily.csv')
+    iso = lambda ts: ts.date().isoformat()  # noqa: E731
+    dot_c = lambda t: DOT_D[COL.get(t, t)].dropna()  # noqa: E731
+    idx_c = lambda I: IDX_D[ICOL[I]].dropna()  # noqa: E731
+    ai_c = lambda t: AI_D[t].dropna()  # noqa: E731
+
+    def on(s, when):
+        """The last close on or before a date."""
+        return float(s.loc[:when].iloc[-1])
+
+    def first_from(s, when):
+        later = s.loc[when:]
+        return float(later.iloc[0]) if len(later) else None
+
+    def start(s, t0, t=''):
+        """The last close on or before t0, else the first close on record (SanDisk: its first regular-way close)."""
+        if t in LATER_START:
+            return s.loc[LATER_START[t]:].index[0]
+        pre = s.loc[:t0]
+        return pre.index[-1] if len(pre) else s.index[0]
+
+    def weekly(s):
+        return s.resample('W-FRI').last().dropna()
+
+    def windows(a, lead):
+        """RMSE of the log path a (from 0) against every window of the log levels lead, and the windows."""
+        seg = sliding_window_view(lead.values, len(a))
+        seg = seg - seg[:, :1]
+        return np.sqrt(np.mean((seg - a) ** 2, axis=1)), seg
+
+    def timing(w, whose):
+        n = int(round(w))
+        return f'at {whose} peak' if n == 0 else f'{abs(n)} week{"s" if abs(n) != 1 else ""} {"before" if n > 0 else "after"} {whose} peak'
+
+    up = lambda x, p0: None if x is None or math.isnan(x) else 100 * (x / p0 - 1)  # noqa: E731
+    TRUE = {}  # (dataset, key) -> {field: value recomputed from the raw closes}
+    NQ, SP = idx_c('IXIC'), idx_c('GSPC')
+
+    # the dotcom winners: gain from the start to the highest close before 2002, the indices over the same dates
+    ok(sorted(COL.get(t, t) for t in WIN) == sorted(DOT_D.columns), 'raw', 'the winners table holds every dotcom name in the raw closes')
+    for t in WIN:
+        s = dot_c(t).loc[:DOT_TO]
+        b = start(s, DOT_T0)
+        pk = s.loc[b:RUN_TO].idxmax()
+        tr = s.loc[pk:].idxmin()
+        g, nq, sp = s[pk] / s[b], on(NQ, pk) / on(NQ, b), on(SP, pk) / on(SP, b)
+        TRUE['dotcom_winners', t] = {
+            'start': iso(b), 'peak_date': iso(pk), 'months_to_peak': (pk - b).days / 30.44, 'peak_multiple': g,
+            'nasdaq_multiple': nq, 'spx_multiple': sp, 'vs_nasdaq': g / nq, 'vs_spx': g / sp, 'trough_date': iso(tr),
+            'peak_to_trough_pct': 100 * (s[tr] / s[pk] - 1), 'end2003_multiple': s.iloc[-1] / s[b]}
+    for I in ('IXIC', 'GSPC', 'SOX'):
+        s = idx_c(I)
+        p0 = on(s, DOT_T0)
+        pk = s.loc['1995':RUN_TO].idxmax()
+        tr = s.loc[pk:DOT_TO].idxmin()
+        TRUE['dotcom_benchmarks', I] = {'start_level': p0, 'peak_date': iso(pk), 'peak_level': float(s[pk]), 'peak_multiple': s[pk] / p0,
+                                        'trough_date': iso(tr), 'trough_level': float(s[tr]), 'peak_to_trough_pct': 100 * (s[tr] / s[pk] - 1)}
+
+    for t, d in LATER_START.items():
+        ok(ai_c(t).index[0] < d, 'raw', f'{t}: the prices hold when-issued trades before its regular-way start, which the start skips')
+    # the AI names: from the start to the latest close, in US dollars
+    ok(sorted(AI) == sorted(AI_D.columns), 'raw', 'the AI table holds every AI name in the raw closes')
+    for t in AI:
+        s = ai_c(t)
+        b = start(s, AI_T0, t)
+        s = s.loc[b:]
+        pk = s.idxmax()
+        g = s.iloc[-1] / s.iloc[0]
+        nq, sp = on(NQ, AS_OF) / on(NQ, b), on(SP, AS_OF) / on(SP, b)
+        TRUE['ai_names', t] = {
+            'start': iso(b), 'multiple_now': g, 'peak_date': iso(pk), 'peak_multiple': s[pk] / s.iloc[0],
+            'drawdown_pct': 100 * (s.iloc[-1] / s[pk] - 1), 'vs_nasdaq': g / nq, 'vs_spx': g / sp,
+            'ytd_2026_pct': 100 * (s.iloc[-1] / on(s, '2025-12-31') - 1) if b < TS('2025-12-31') else None}
+
+    # twins: slide each AI name's whole weekly log path along each leader's weekly log levels, 1995-2003
+    LEAD = {}
+    for J in TWINS:
+        w = weekly(dot_c(J)).loc[:DOT_TO]
+        LEAD[J] = np.log(w.loc[start(w, DOT_T0):])
+    for t in AI:
+        w = weekly(ai_c(t))
+        b = start(w, AI_T0, t)
+        a = np.log(w.loc[b:] / w[b]).values
+        L, res = len(a), {}
+        for J in TWINS:
+            lead, jd = LEAD[J], dot_c(J)
+            err, seg = windows(a, lead)
+            k = int(np.argmin(err))
+            end = lead.index[k + L - 1]
+            n = min(L, len(lead))
+            same = lead.values[:n] - lead.values[0]
+            p0 = on(jd, end)
+            wk = (TS(TRUE['dotcom_winners', J]['peak_date']) - end).days / 7
+            res[J] = {
+                'same_start_rmse': float(np.sqrt(np.mean((a[:n] - same) ** 2))), 'ai_multiple_now': float(np.exp(a[-1])),
+                'dotcom_multiple_same_week': float(np.exp(same[-1])), 'fit_rmse': float(err[k]),
+                'fit_corr': float(np.corrcoef(a, seg[k])[0, 1]), 'window_start': iso(lead.index[k]), 'you_are_here': iso(end),
+                'weeks_to_dotcom_peak': int(round(wk)), 'timing': timing(wk, f"{J}'s"),
+                'next_13w_pct': up(first_from(jd, end + pd.Timedelta(weeks=13)), p0),
+                'next_26w_pct': up(first_from(jd, end + pd.Timedelta(weeks=26)), p0),
+                'next_52w_pct': up(first_from(jd, end + pd.Timedelta(weeks=52)), p0),
+                'to_low_pct': up(float(jd.loc[end:LOW_BY].min()), p0), 'to_next_high_pct': up(float(jd.loc[end:RUN_TO].max()), p0),
+                '_wk': wk}
+        best = min(TWINS, key=lambda J: res[J]['fit_rmse'])  # ties: the first in the five's order
+        for J in TWINS:
+            TRUE['analog_matrix', (t, J)] = {**res[J], 'best': J == best}
+        x = res[best]
+        TRUE['ai_names', t].update({
+            'best_analog': best, 'fit_rmse': x['fit_rmse'], 'fit_corr': x['fit_corr'], 'same_start_rmse': x['same_start_rmse'],
+            'window_start': x['window_start'], 'you_are_here': x['you_are_here'], 'weeks_to_analog_peak': x['weeks_to_dotcom_peak'],
+            'phase': "Before its twin's peak" if x['_wk'] > 0 else "After its twin's peak", 'timing': x['timing'],
+            **{f'fit_{J.lower()}': res[J]['fit_rmse'] for J in TWINS},
+            'analog_next_26w_pct': x['next_26w_pct'], 'analog_next_52w_pct': x['next_52w_pct'], 'analog_to_low_pct': x['to_low_pct']})
+
+    # the indices: today's run against every 1995-2003 window (three picks at least 26 weeks apart), and now
+    for I in ('IXIC', 'GSPC', 'SOX', 'NDX'):
+        s = idx_c(I)
+        w = weekly(s)
+        aw = np.log(w.loc[start(w, AI_T0):] / w[start(w, AI_T0)]).values
+        dw = w.loc[:DOT_TO]
+        dw = np.log(dw.loc[start(dw, DOT_T0):])
+        L = len(aw)
+        err, _ = windows(aw, dw)
+        picks = []
+        for k in sorted(range(len(err)), key=lambda k: (err[k], k)):
+            if all(abs(k - p) >= 26 for p in picks):
+                picks.append(k)
+            if len(picks) == 3:
+                break
+        pk90 = s.loc['1995':RUN_TO].idxmax()
+        for rank, k in enumerate(picks, 1):
+            end = dw.index[k + L - 1]
+            p0, wk = on(s, end), (pk90 - end).days / 7
+            TRUE['index_fits', (I, rank)] = {
+                'rmse': float(err[k]), 'window_start': iso(dw.index[k]), 'window_end': iso(end), 'weeks_to_dotcom_peak': int(round(wk)),
+                'timing': timing(wk, 'the 2000'), 'next_26w_pct': up(first_from(s, end + pd.Timedelta(weeks=26)), p0),
+                'next_52w_pct': up(first_from(s, end + pd.Timedelta(weeks=52)), p0), 'to_2002_low_pct': up(float(s.loc[end:LOW_BY].min()), p0)}
+        same = dw.values[:L] - dw.values[0]
+        a_s = s.loc[AI_T0:]
+        pk = a_s.idxmax()
+        pm = a_s[pk] / a_s.iloc[0]
+        d_s = s.loc[DOT_T0:RUN_TO]
+        hit = d_s[d_s / d_s.iloc[0] >= pm]
+        top = TRUE['index_fits', (I, 1)]
+        TRUE['index_now', I] = {
+            'multiple_now': a_s.iloc[-1] / a_s.iloc[0], 'peak_multiple': pm, 'peak_date': iso(pk), 'drawdown_pct': 100 * (a_s.iloc[-1] / a_s[pk] - 1),
+            'dotcom_multiple_same_week': float(np.exp(same[-1])), 'same_week_date': iso(dw.index[L - 1]),
+            'same_start_rmse': float(np.sqrt(np.mean((aw - same) ** 2))), 'best_fit_end': top['window_end'], 'best_fit_rmse': top['rmse'],
+            'weeks_to_dotcom_peak': top['weeks_to_dotcom_peak'], 'timing': top['timing'], 'dotcom_peak_date': iso(pk90),
+            'dotcom_date_at_ai_peak_multiple': iso(hit.index[0]) if len(hit) else None}
+
+    # drawdown episodes: the 1998 dip, the 2000 top, and the fall from the 2026 peak
+    for I in ('IXIC', 'GSPC', 'SOX'):
+        s = idx_c(I)
+        p98 = s.loc['1998-06-01':'1998-08-31'].idxmax()
+        t98 = s.loc[p98:'1998-12-31'].idxmin()
+        p00 = s.loc['2000-01-01':'2000-12-31'].idxmax()
+        a_s = s.loc[AI_T0:]
+        p26 = a_s.idxmax()
+        TRUE['episodes', I] = {
+            'y1998_peak': iso(p98), 'y1998_trough': iso(t98), 'y1998_drawdown_pct': 100 * (s[t98] / s[p98] - 1),
+            'y1998_then_to_2000_peak_pct': 100 * (s.loc['1999':'2000'].max() / s[t98] - 1), 'y2000_peak': iso(p00),
+            'y2000_first_2m_drawdown_pct': 100 * (s.loc[p00:p00 + pd.Timedelta(days=61)].min() / s[p00] - 1),
+            'y2000_to_2002_low_pct': 100 * (s.loc[p00:LOW_BY].min() / s[p00] - 1), 'now_peak': iso(p26),
+            'now_drawdown_pct': 100 * (a_s.iloc[-1] / a_s[p26] - 1), 'now_max_drawdown_pct': 100 * (a_s.loc[p26:].min() / a_s[p26] - 1)}
+
+    # ---- the stored values against the recomputed ones, at every precision the deck and the report show them
+    KEY = {'dotcom_winners': ('ticker',), 'dotcom_benchmarks': ('index',), 'ai_names': ('ticker',), 'analog_matrix': ('ticker', 'dotcom'),
+           'index_fits': ('index', 'rank'), 'index_now': ('index',), 'episodes': ('index',)}
+    keyof = lambda ds, r: r[KEY[ds][0]] if len(KEY[ds]) == 1 else tuple(r[k] for k in KEY[ds])  # noqa: E731
+    DESCRIBE = {'ticker', 'company', 'focus', 'index', 'name', 'short', 'bucket', 'currency', 'best_analog_name', 'dotcom', 'rank'}
+
+    def stored_dp(f):
+        if f == 'months_to_peak' or f.endswith('_pct'):
+            return 1
+        if f.endswith('_level'):
+            return 2
+        if f == 'fit_corr':
+            return 2
+        return None  # multiples and fits (rmse): stored as computed (10 decimals through analyze.py's JSON)
+
+    def shown_dp(f):
+        if 'rmse' in f or (f.startswith('fit_') and f != 'fit_corr'):
+            return (2, 3)  # fits: 3 decimals, 2 in the report's heat map
+        p = stored_dp(f)
+        return (0, 1, 2) if p is None else (p,)  # multiples: the deck 0 at 100× and up, else 1 (2 in the appendix); the report 0-2 by size
+
+    # fields PowerPoint itself rounds, as bar labels (Excel's rounding): the rest are text, rounded as JavaScript does
+    EXCEL = {('dotcom_winners', 'peak_multiple'): (0, 1), ('dotcom_winners', 'vs_nasdaq'): (1,), ('dotcom_winners', 'peak_to_trough_pct'): (1,),
+             ('dotcom_benchmarks', 'peak_to_trough_pct'): (1,), **{('ai_names', f'fit_{J.lower()}'): (3,) for J in TWINS},
+             **{('episodes', f): (1,) for f in ('y1998_drawdown_pct', 'y2000_first_2m_drawdown_pct', 'y2000_to_2002_low_pct',
+                                                 'now_max_drawdown_pct', 'now_drawdown_pct')}}
+    half_up = lambda x, p: float(Decimal(repr(float(x))).quantize(Decimal(1).scaleb(-p), rounding=ROUND_HALF_UP))  # noqa: E731
+
+    n_rows = 0
+    for ds in KEY:
+        ok(len(DS[ds]) == sum(1 for k in TRUE if k[0] == ds), 'raw', f'{ds}: as many rows as recomputed')
+        for r in DS[ds]:
+            tv = TRUE.get((ds, keyof(ds, r)))
+            if not ok(tv is not None, 'raw', f'{ds} {keyof(ds, r)}: recomputed'):
+                continue
+            n_rows += 1
+            left = set(r) - set(tv) - DESCRIBE
+            ok(not left, 'raw', f'{ds} {keyof(ds, r)}: fields not recomputed: {sorted(left)}')
+            for f, want in tv.items():
+                if f.startswith('_'):
+                    continue
+                got, tag = r.get(f, 'missing'), f'{ds} {keyof(ds, r)} {f}'
+                if want is None or isinstance(want, (str, bool, int)):
+                    ok(got == want, 'raw', f'{tag}: {got!r}, the raw closes give {want!r}')
+                    continue
+                p = stored_dp(f)
+                ok(isinstance(got, (int, float)) and (abs(got - want) <= 6e-11 + 1e-12 * abs(want) if p is None else got == half_up(want, p)),
+                   'raw', f'{tag}: stored {got!r}, the raw closes give {want!r}')
+                if not isinstance(got, (int, float)):
+                    continue
+                for d in shown_dp(f):
+                    ok(fixed(got, d) == fixed(want, d), 'raw', f'{tag}: shows as {fixed(got, d)} to {d} decimals; the raw closes give {fixed(want, d)}')
+                for d in EXCEL.get((ds, f), ()):
+                    ok(excel_round(got, d) == fixed(want, d), 'raw', f'{tag}: a bar label shows {excel_round(got, d)}; the raw closes give {fixed(want, d)}')
+
+    # ---- the weekly paths the line charts draw
+    def cmp_path(tag, rows_, w):
+        ok([x['date'] for x in rows_] == [iso(d) for d in w.index] and [x['week'] for x in rows_] == list(range(len(w))),
+           'raw', f'{tag}: the weekly dates')
+        bad = [(x['date'], x['multiple'], round(float(v), 6)) for x, v in zip(rows_, w.values) if abs(x['multiple'] - float(v)) > 5e-5 + 1e-9]
+        ok(not bad and len(rows_) == len(w), 'raw', f'{tag}: weekly multiples off: {bad[:3]}')
+
+    for t in FOCUS:
+        w = weekly(ai_c(t))
+        w = w.loc[start(w, AI_T0, t):]
+        cmp_path(f'ai_paths {t}', path('ai_paths', ticker=t), w / w.iloc[0])
+    for t in TWINS + ['IXIC', 'GSPC']:
+        w = weekly(idx_c(t) if t in ICOL else dot_c(t)).loc[:DOT_TO]
+        w = w.loc[start(w, DOT_T0):]
+        cmp_path(f'dotcom_paths {t}', path('dotcom_paths', series=t), w / w.iloc[0])
+    for I in ICOL:
+        w = weekly(idx_c(I))
+        dw = w.loc[:DOT_TO]
+        dw = dw.loc[start(dw, DOT_T0):]
+        aw = w.loc[start(w, AI_T0):]
+        cmp_path(f'index_paths {I} dotcom', path('index_paths', index=I, era='dotcom'), dw / dw.iloc[0])
+        cmp_path(f'index_paths {I} ai', path('index_paths', index=I, era='ai'), aw / aw.iloc[0])
+
+    # ---- every number recorded on the slides, from the recomputed values
+    for v in MAN['values']:
+        ds = v.get('ds')
+        if ds not in KEY or v['kind'] == 'quote':
+            continue
+        tv = TRUE.get((ds, keyof(ds, v['where'])))
+        if tv is None or v['field'] not in tv:
+            ok(v['field'] in DESCRIBE, 'raw', f'slide {v["slide"]}: {ds} {v["where"]} {v["field"]} is not recomputed')
+            continue
+        want = tv[v['field']]
+        ok(fmt(v['kind'], want, v['d']) == v['text'], 'raw',
+           f'slide {v["slide"]}: {ds} {v["where"]} {v["field"]} shows “{v["text"]}”; the raw closes give {fmt(v["kind"], want, v["d"])}')
+    true_rows = lambda ds: [{**r, **{f: x for f, x in TRUE[ds, keyof(ds, r)].items() if not f.startswith('_')}} for r in DS[ds]]  # noqa: E731
+    saved = DS, WIN, AI
+    DS = {**DS, **{ds: true_rows(ds) for ds in KEY}}
+    WIN, AI = {r['ticker']: r for r in DS['dotcom_winners']}, {r['ticker']: r for r in DS['ai_names']}
+    try:
+        for v in MAN['values']:
+            if 'derived' in v:
+                want = derived(v['derived'])
+                ok(fmt(v['kind'], want, v['d']) == v['text'], 'raw',
+                   f'slide {v["slide"]}: {v["derived"]} shows “{v["text"]}”; the raw closes give {fmt(v["kind"], want, v["d"])}')
+    finally:
+        DS, WIN, AI = saved
+
+    # ---- today's multiples against the snapshot fetch_valuations.py saved
+    snap = {x['ticker']: x for x in pd.read_csv(RAW_DIR / 'valuation_snapshot.csv').to_dict('records')}
+    ok(sorted(snap) == sorted(VAL), 'raw', 'valuations: the same names as the snapshot')
+    for t, r in VAL.items():
+        x = snap.get(t, {})
+        for f, src, p, scale in (('price', 'price', 2, 1), ('market_cap_bn', 'market_cap_bn', 0, 1), ('pe_ttm', 'pe_ttm', 1, 1),
+                                 ('pe_fwd', 'pe_fwd', 1, 1), ('ps_ttm', 'ps_ttm', 1, 1), ('revenue_growth_pct', 'revenue_growth', 0, 100)):
+            raw = x.get(src)  # as written in the snapshot (4 decimals): its decimal, not its binary, is the number
+            raw = None if raw is None or (isinstance(raw, float) and math.isnan(raw)) else Decimal(repr(float(raw))) * scale
+            want = None if raw is None else raw.quantize(Decimal(1).scaleb(-p), rounding=ROUND_HALF_UP)
+            ok((r[f] is None) == (raw is None) and (raw is None or (r[f] == float(want) and fixed(r[f], p) == str(want))),
+               'raw', f'valuation {t} {f}: stored {r[f]!r}, snapshot {raw} (half up: {want})')
+        ok(r['fetched_at_utc'] == x.get('fetched_at_utc') and r['currency'] == x.get('currency'), 'raw', f'valuation {t}: date and currency')
+
+    # ---- the raw closes themselves: dollar conversion and splits
+    for t in AI:
+        ccy, u, lc = AI[t]['currency'], AI_D[t].dropna(), LOC[t].loc[:AS_OF].dropna()
+        ok(u.index.equals(lc.index), 'raw', f'{t}: dollar and local closes on the same days')
+        conv = lc if ccy == 'USD' else lc / FX[ccy].reindex(LOC.index).ffill().reindex(lc.index)
+        gap = ((u - conv).abs() - (6e-5 if ccy == 'USD' else 6e-6 + 5e-6 * conv)).max()
+        ok(gap <= 0, 'raw', f'{t}: dollar closes are the {ccy} closes{"" if ccy == "USD" else f" over {ccy} per dollar"} (off by up to {gap:.2g})')
+    ok(all(lo > 1 for lo in FX.min()) and 1000 < FX['KRW'].min() and 20 < FX['TWD'].min() < FX['TWD'].max() < 40, 'raw', 'FX is local currency per dollar')
+    for fn, frame in (('ai_splits.csv', LOC), ('cmu_split_table.csv', DOT_D)):
+        for x in pd.read_csv(RAW_DIR / fn, parse_dates=['date']).itertuples():
+            s = frame[x.ticker].dropna()
+            i = s.index.searchsorted(x.date)
+            if 0 < i < len(s):
+                move = float(s.iloc[i] / s.iloc[i - 1])
+                ok(abs(np.log(move)) < abs(np.log(x.ratio)) / 2, 'raw', f'{x.ticker}: the {x.ratio}-for-1 split of {x.date.date()} is adjusted ({move - 1:+.1%})')
+
+    # ---- the wording about lows: the low through mid-2003 is the lowest close through 2003
     for f in DS['index_fits']:
-        s = idx[code[f['index']]]
-        a, b = lowest(s, f['window_end'], '2003-06-30'), lowest(s, f['window_end'], '2003-12-31')
-        ok(a == b and a[1][:4] == '2002', 'raw', f'{f["index"]} window {f["rank"]}: the low used is the 2002 low ({a[1]}), the lowest close through 2003')
-    tick = {'JDSU': 'VIAV'}
+        s = idx_c(f['index']).loc[f['window_end']:]
+        a, b = s.loc[:LOW_BY].idxmin(), s.loc[:DOT_TO].idxmin()
+        ok(a == b and a.year == 2002, 'raw', f'{f["index"]} window {f["rank"]}: the low used is the 2002 low ({iso(a)}), the lowest close through 2003')
     for r in DS['ai_names']:
-        s = dot[tick.get(r['best_analog'], r['best_analog'])]
-        a, b = lowest(s, r['you_are_here'], '2003-06-30'), lowest(s, r['you_are_here'], '2003-12-31')
-        ok(a == b, 'raw', f'{r["ticker"]}: its twin’s low through mid-2003 is its lowest close through 2003')
+        s = dot_c(r['best_analog']).loc[r['you_are_here']:]
+        ok(s.loc[:LOW_BY].min() == s.loc[:DOT_TO].min(), 'raw', f'{r["ticker"]}: its twin’s low through mid-2003 is its lowest close through 2003')
+    print(f'raw closes: {n_rows} dataset rows and {sum(1 for v in MAN["values"] if v.get("ds") in KEY or "derived" in v)} recorded values recomputed')
+
+
+if all((RAW_DIR / f).exists() for f in RAW_FILES):
+    raw_checks()
 else:
     print('raw closes not present: skipped the raw-data checks')
 

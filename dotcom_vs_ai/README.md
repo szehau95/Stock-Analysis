@@ -10,7 +10,7 @@ Prices run to the **Dec 4, 2026 close**. Valuations were fetched on Dec 8, 2026.
 
 ### The dotcom five against the benchmarks
 
-Each name runs from its start (the last close of 1994, or its listing) to its highest close before 2002.
+Each name runs from its start (the last close of 1994, or its first close on record) to its highest close before 2002.
 The benchmarks are measured over the same window.
 
 | Name | Start | Peak | Start to peak | Nasdaq, same window | S&P 500, same window | Peak to trough |
@@ -27,13 +27,13 @@ is in `output/dotcom_universe.csv`.
 
 ### Nvidia and the memory names against their closest dotcom twin
 
-Each AI name's path since the end of 2022 (or its listing) is slid along each of the five's 1995–2003
+Each AI name's path since the end of 2022 (or a later start) is slid along each of the five's 1995–2003
 history. The closest window gives the twin, and the window's end gives where the name stands in dotcom time.
 
 | Name | Since start | From its 2026 peak | Closest twin | Fit (RMSE) | Window ends | On the twin's timeline | Twin, next 52 weeks |
 |---|---:|---:|---|---:|---|---|---:|
 | Nvidia | 9.5x | -42.0% | JDSU | 0.315 | Jan 8, 1999 | 60 weeks before its peak | +931.9% |
-| Micron | 14.6x | -40.1% | SUNW | 0.282 | Jun 16, 2000 | 11 weeks before its peak | -66.7% |
+| Micron | 14.5x | -40.1% | SUNW | 0.282 | Jun 16, 2000 | 11 weeks before its peak | -66.7% |
 | SK Hynix | 16.2x | -50.1% | SUNW | 0.323 | Aug 11, 2000 | 3 weeks before its peak | -71.1% |
 | Western Digital | 13.2x | -57.7% | SUNW | 0.314 | Jun 16, 2000 | 11 weeks before its peak | -66.7% |
 | Seagate | 10.3x | -50.4% | SUNW | 0.195 | Jun 16, 2000 | 11 weeks before its peak | -66.7% |
@@ -71,6 +71,7 @@ python fetch_data.py        # daily prices -> data/ (Yahoo Finance, plus the CMU
 python analyze.py           # rankings and matches -> output/
 python fetch_valuations.py  # valuation snapshot -> data/valuation_snapshot.csv
 python build_datasets.py    # the report's datasets -> report/datasets/
+cd deck && npm ci && node build_deck.js && python audit_deck.py   # the deck, then its audit
 ```
 
 `AS_OF` in `analyze.py` sets the "now" date. The CMU archive (about 175 MB) is cached in `$CMU_CACHE`,
@@ -86,12 +87,14 @@ third-party data, and `fetch_data.py` rebuilds them.
 | `fetch_valuations.py` | P/E, price to sales and revenue growth from Yahoo Finance. |
 | `build_datasets.py` | Turns the outputs into `report/datasets/*.json` (`{rows, meta}`, with the code that made them in `meta`). |
 | `output/` | `dotcom_universe.csv`, `ai_universe.csv`, `ai_vs_dotcom5_matches.csv` and `ai_best_analog.csv`. |
+| `deck/` | The PowerPoint deck (`dotcom_vs_ai.pptx`), its generator (`build_deck.js`, which records every number it places in `deck_manifest.json`) and an audit written apart from it (`audit_deck.py`) that rebuilds the numbers, tables and charts from the datasets and, when the raw prices are present, from the prices. |
 | `report/` | The report page (`index.html`, `app.js`, `style.css`) and its datasets. It is written for Claude's dashboard artifact, which supplies the `dash` API and d3. |
 
 ## Method and caveats
 
 - **Prices.** Daily closes, split-adjusted and price only (no dividends), so they compare like for like with the price indices. Korean, Japanese and Taiwanese names are converted to US dollars.
-- **Starts.** Dotcom names start at the last close of 1994 and AI names at the last close of 2022, or each at its first regular trading day if it listed later.
-- **Matching.** On weekly closes, the fit is the root-mean-square gap between the two log-price paths over the matched window. 0.10 is very close, 0.30 is loose but the same shape, and above 0.50 is a different path. The match uses the whole path since the start, so a name that has crashed only matches windows that crash too.
+- **Starts.** Dotcom names start at the last close of 1994 and AI names at the last close of 2022, or, if their prices start later, at their first close on record. For the spin-offs SanDisk and GE Vernova the start is the first regular-way close (Feb 24, 2025 and Apr 2, 2024); their price history also holds when-issued trading before that, which is left out.
+- **Matching.** On weekly closes, the fit is the root-mean-square gap between the two log-price paths over the matched window. 0.10 is very close, 0.30 is loose but the same shape, and above 0.50 is a different path. The match uses the whole path since the start, so a name that has crashed only matches windows that crash too. A name that starts later begins its weekly path at the end of its first week, so the path can miss its first few days.
+- **Valuations.** A one-day snapshot from Yahoo Finance. Left out: its forward P/Es for SK Hynix and Samsung, which mix units in the won earnings estimates, and its price to sales for the TSMC ADR, which divides a US-dollar market value by Taiwan-dollar sales.
 - **Not a forecast.** This is a pattern match. The dotcom list is the winners, chosen after the fact. Earnings, rates and valuations differ, and history rarely repeats on the same timetable.
 - **Anchors.** Lining up the end of 1994 with the end of 2022 puts today at Dec 4, 1998. Lining up Netscape's IPO (Aug 9, 1995) with ChatGPT's launch (Nov 30, 2022) puts it at Aug 13, 1999.

@@ -301,7 +301,7 @@
    "field": "best_fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.074,
+   "raw": 0.07396274929873346,
    "text": "0.074"
   },
   {
@@ -349,7 +349,7 @@
    "field": "best_fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.218,
+   "raw": 0.21849968132047554,
    "text": "0.218"
   },
   {
@@ -362,7 +362,7 @@
    "field": "ai_multiple_now",
    "kind": "mult",
    "d": 1,
-   "raw": 9.498426,
+   "raw": 9.4984261667,
    "text": "9.5×"
   },
   {
@@ -375,7 +375,7 @@
    "field": "dotcom_multiple_same_week",
    "kind": "mult",
    "d": 1,
-   "raw": 10.024905,
+   "raw": 10.0249053239,
    "text": "10.0×"
   },
   {
@@ -535,7 +535,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.315,
+   "raw": 0.3145301486,
    "text": "0.315"
   },
   {
@@ -591,7 +591,7 @@
    "field": "best_fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.074,
+   "raw": 0.07396274929873346,
    "text": "0.074"
   },
   {
@@ -603,7 +603,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.195,
+   "raw": 0.1951045227,
    "text": "0.195"
   },
   {
@@ -615,7 +615,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.315,
+   "raw": 0.3145301486,
    "text": "0.315"
   },
   {
@@ -627,7 +627,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.397,
+   "raw": 0.3965046564,
    "text": "0.397"
   },
   {
@@ -635,7 +635,7 @@
    "derived": "five_min_gain",
    "kind": "mult",
    "d": 0,
-   "raw": 41.028446,
+   "raw": 41.0284463895,
    "text": "41×"
   },
   {
@@ -643,7 +643,7 @@
    "derived": "five_max_gain",
    "kind": "mult",
    "d": 0,
-   "raw": 323.37968,
+   "raw": 323.3796799224,
    "text": "323×"
   },
   {
@@ -655,7 +655,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 6.713948,
+   "raw": 6.713947683387414,
    "text": "6.71×"
   },
   {
@@ -687,7 +687,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 323.37968,
+   "raw": 323.3796799224,
    "text": "323×"
   },
   {
@@ -711,7 +711,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 86.363636,
+   "raw": 86.3636363636,
    "text": "86.4×"
   },
   {
@@ -735,7 +735,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 59.770833,
+   "raw": 59.7708333333,
    "text": "59.8×"
   },
   {
@@ -759,7 +759,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 57.973823,
+   "raw": 57.9738232166,
    "text": "58.0×"
   },
   {
@@ -783,7 +783,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 41.028446,
+   "raw": 41.0284463895,
    "text": "41.0×"
   },
   {
@@ -807,7 +807,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 6.713948,
+   "raw": 6.713947683387414,
    "text": "6.71×"
   },
   {
@@ -831,7 +831,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 3.325843,
+   "raw": 3.3258431859254904,
    "text": "3.33×"
   },
   {
@@ -855,7 +855,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 41.028446,
+   "raw": 41.0284463895,
    "text": "41.0×"
   },
   {
@@ -871,7 +871,7 @@
    "derived": "five_min_vs_nasdaq",
    "kind": "mult",
    "d": 0,
-   "raw": 6.221917,
+   "raw": 6.221917235,
    "text": "6×"
   },
   {
@@ -879,7 +879,7 @@
    "derived": "five_max_vs_nasdaq",
    "kind": "mult",
    "d": 0,
-   "raw": 49.577169,
+   "raw": 49.5771693644,
    "text": "50×"
   },
   {
@@ -891,7 +891,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 1,
-   "raw": 49.577169,
+   "raw": 49.5771693644,
    "text": "49.6×"
   },
   {
@@ -903,7 +903,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 1,
-   "raw": 6.221917,
+   "raw": 6.221917235,
    "text": "6.2×"
   },
   {
@@ -915,7 +915,7 @@
    "field": "vs_spx",
    "kind": "mult",
    "d": 1,
-   "raw": 106.749602,
+   "raw": 106.7496015166,
    "text": "106.7×"
   },
   {
@@ -927,7 +927,7 @@
    "field": "vs_spx",
    "kind": "mult",
    "d": 1,
-   "raw": 12.365397,
+   "raw": 12.3653974599,
    "text": "12.4×"
   },
   {
@@ -963,7 +963,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 323.37968,
+   "raw": 323.3796799224,
    "text": "323×"
   },
   {
@@ -975,7 +975,7 @@
    "field": "nasdaq_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 6.522754,
+   "raw": 6.5227540029,
    "text": "6.52×"
   },
   {
@@ -987,7 +987,7 @@
    "field": "spx_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 3.029329,
+   "raw": 3.0293291528,
    "text": "3.03×"
   },
   {
@@ -999,7 +999,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 1,
-   "raw": 49.577169,
+   "raw": 49.5771693644,
    "text": "49.6×"
   },
   {
@@ -1011,7 +1011,7 @@
    "field": "vs_spx",
    "kind": "mult",
    "d": 1,
-   "raw": 106.749602,
+   "raw": 106.7496015166,
    "text": "106.7×"
   },
   {
@@ -1047,7 +1047,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 86.363636,
+   "raw": 86.3636363636,
    "text": "86.4×"
   },
   {
@@ -1059,7 +1059,7 @@
    "field": "nasdaq_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 3.752385,
+   "raw": 3.7523845761,
    "text": "3.75×"
   },
   {
@@ -1071,7 +1071,7 @@
    "field": "spx_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 2.28553,
+   "raw": 2.2855303042,
    "text": "2.29×"
   },
   {
@@ -1083,7 +1083,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 1,
-   "raw": 23.015668,
+   "raw": 23.0156676672,
    "text": "23.0×"
   },
   {
@@ -1095,7 +1095,7 @@
    "field": "vs_spx",
    "kind": "mult",
    "d": 1,
-   "raw": 37.787132,
+   "raw": 37.7871324673,
    "text": "37.8×"
   },
   {
@@ -1131,7 +1131,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 59.770833,
+   "raw": 59.7708333333,
    "text": "59.8×"
   },
   {
@@ -1143,7 +1143,7 @@
    "field": "nasdaq_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 5.493843,
+   "raw": 5.4938426246,
    "text": "5.49×"
   },
   {
@@ -1155,7 +1155,7 @@
    "field": "spx_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 3.16855,
+   "raw": 3.1685500904,
    "text": "3.17×"
   },
   {
@@ -1167,7 +1167,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 1,
-   "raw": 10.879604,
+   "raw": 10.8796042074,
    "text": "10.9×"
   },
   {
@@ -1179,7 +1179,7 @@
    "field": "vs_spx",
    "kind": "mult",
    "d": 1,
-   "raw": 18.86378,
+   "raw": 18.8637804765,
    "text": "18.9×"
   },
   {
@@ -1215,7 +1215,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 57.973823,
+   "raw": 57.9738232166,
    "text": "58.0×"
   },
   {
@@ -1227,7 +1227,7 @@
    "field": "nasdaq_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 5.631058,
+   "raw": 5.631057636,
    "text": "5.63×"
   },
   {
@@ -1239,7 +1239,7 @@
    "field": "spx_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 3.311277,
+   "raw": 3.3112765911,
    "text": "3.31×"
   },
   {
@@ -1251,7 +1251,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 1,
-   "raw": 10.29537,
+   "raw": 10.2953702419,
    "text": "10.3×"
   },
   {
@@ -1263,7 +1263,7 @@
    "field": "vs_spx",
    "kind": "mult",
    "d": 1,
-   "raw": 17.507998,
+   "raw": 17.5079977831,
    "text": "17.5×"
   },
   {
@@ -1299,7 +1299,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 41.028446,
+   "raw": 41.0284463895,
    "text": "41.0×"
   },
   {
@@ -1311,7 +1311,7 @@
    "field": "nasdaq_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 6.594181,
+   "raw": 6.5941806745,
    "text": "6.59×"
   },
   {
@@ -1323,7 +1323,7 @@
    "field": "spx_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 3.318005,
+   "raw": 3.3180046596,
    "text": "3.32×"
   },
   {
@@ -1335,7 +1335,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 1,
-   "raw": 6.221917,
+   "raw": 6.221917235,
    "text": "6.2×"
   },
   {
@@ -1347,7 +1347,7 @@
    "field": "vs_spx",
    "kind": "mult",
    "d": 1,
-   "raw": 12.365397,
+   "raw": 12.3653974599,
    "text": "12.4×"
   },
   {
@@ -1359,7 +1359,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 6.713948,
+   "raw": 6.713947683387414,
    "text": "6.71×"
   },
   {
@@ -1383,7 +1383,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 3.325843,
+   "raw": 3.3258431859254904,
    "text": "3.33×"
   },
   {
@@ -1407,7 +1407,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 9.513724,
+   "raw": 9.513723810543597,
    "text": "9.51×"
   },
   {
@@ -1471,7 +1471,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 59.770833,
+   "raw": 59.7708333333,
    "text": "59.8×"
   },
   {
@@ -1483,7 +1483,7 @@
    "field": "end2003_multiple",
    "kind": "mult",
    "d": 1,
-   "raw": 17.976667,
+   "raw": 17.9766666667,
    "text": "18.0×"
   },
   {
@@ -1495,7 +1495,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 86.363636,
+   "raw": 86.3636363636,
    "text": "86.4×"
   },
   {
@@ -1507,7 +1507,7 @@
    "field": "end2003_multiple",
    "kind": "mult",
    "d": 1,
-   "raw": 16.374545,
+   "raw": 16.3745454545,
    "text": "16.4×"
   },
   {
@@ -1519,7 +1519,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 41.028446,
+   "raw": 41.0284463895,
    "text": "41.0×"
   },
   {
@@ -1531,7 +1531,7 @@
    "field": "end2003_multiple",
    "kind": "mult",
    "d": 1,
-   "raw": 12.41679,
+   "raw": 12.416790083,
    "text": "12.4×"
   },
   {
@@ -1543,7 +1543,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 323.37968,
+   "raw": 323.3796799224,
    "text": "323×"
   },
   {
@@ -1555,7 +1555,7 @@
    "field": "end2003_multiple",
    "kind": "mult",
    "d": 1,
-   "raw": 8.033113,
+   "raw": 8.0331134821,
    "text": "8.0×"
   },
   {
@@ -1567,7 +1567,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 57.973823,
+   "raw": 57.9738232166,
    "text": "58.0×"
   },
   {
@@ -1579,7 +1579,7 @@
    "field": "end2003_multiple",
    "kind": "mult",
    "d": 1,
-   "raw": 4.029278,
+   "raw": 4.0292776145,
    "text": "4.0×"
   },
   {
@@ -1719,7 +1719,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.151,
+   "raw": 0.1513233876,
    "text": "0.151"
   },
   {
@@ -1731,7 +1731,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.188,
+   "raw": 0.1878271658,
    "text": "0.188"
   },
   {
@@ -1743,7 +1743,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.191,
+   "raw": 0.1906740619,
    "text": "0.191"
   },
   {
@@ -1755,8 +1755,8 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.175,
-   "text": "0.175"
+   "raw": 0.211527941,
+   "text": "0.212"
   },
   {
    "slide": 12,
@@ -1767,7 +1767,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.308,
+   "raw": 0.3075439061,
    "text": "0.308"
   },
   {
@@ -1787,7 +1787,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.151,
+   "raw": 0.1513233876,
    "text": "0.151"
   },
   {
@@ -1799,7 +1799,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.181,
+   "raw": 0.1806959997,
    "text": "0.181"
   },
   {
@@ -1811,7 +1811,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.192,
+   "raw": 0.1922690667,
    "text": "0.192"
   },
   {
@@ -1823,7 +1823,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.229,
+   "raw": 0.2288343871,
    "text": "0.229"
   },
   {
@@ -1835,7 +1835,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.259,
+   "raw": 0.2588236415,
    "text": "0.259"
   },
   {
@@ -1847,7 +1847,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.259,
+   "raw": 0.2591503108,
    "text": "0.259"
   },
   {
@@ -1859,7 +1859,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.263,
+   "raw": 0.2631655554,
    "text": "0.263"
   },
   {
@@ -1871,7 +1871,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.295,
+   "raw": 0.2949040422,
    "text": "0.295"
   },
   {
@@ -1883,7 +1883,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.3,
+   "raw": 0.3001092691,
    "text": "0.300"
   },
   {
@@ -1895,7 +1895,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.306,
+   "raw": 0.3055268346,
    "text": "0.306"
   },
   {
@@ -1907,7 +1907,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.306,
+   "raw": 0.3060522919,
    "text": "0.306"
   },
   {
@@ -1919,7 +1919,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.362,
+   "raw": 0.3617192011,
    "text": "0.362"
   },
   {
@@ -1931,7 +1931,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.37,
+   "raw": 0.3702735476,
    "text": "0.370"
   },
   {
@@ -1943,7 +1943,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.374,
+   "raw": 0.3737236526,
    "text": "0.374"
   },
   {
@@ -1955,7 +1955,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.397,
+   "raw": 0.3965046564,
    "text": "0.397"
   },
   {
@@ -1967,7 +1967,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.562,
+   "raw": 0.562485671,
    "text": "0.562"
   },
   {
@@ -1987,7 +1987,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.188,
+   "raw": 0.1878271658,
    "text": "0.188"
   },
   {
@@ -1999,7 +1999,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.195,
+   "raw": 0.1951045227,
    "text": "0.195"
   },
   {
@@ -2011,7 +2011,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.255,
+   "raw": 0.2546474838,
    "text": "0.255"
   },
   {
@@ -2023,7 +2023,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.257,
+   "raw": 0.2570378145,
    "text": "0.257"
   },
   {
@@ -2035,7 +2035,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.264,
+   "raw": 0.2637502763,
    "text": "0.264"
   },
   {
@@ -2047,7 +2047,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.271,
+   "raw": 0.2706170634,
    "text": "0.271"
   },
   {
@@ -2059,7 +2059,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.276,
+   "raw": 0.2759457443,
    "text": "0.276"
   },
   {
@@ -2071,7 +2071,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.28,
+   "raw": 0.2802808527,
    "text": "0.280"
   },
   {
@@ -2083,7 +2083,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.282,
+   "raw": 0.2819068261,
    "text": "0.282"
   },
   {
@@ -2095,7 +2095,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.288,
+   "raw": 0.2880266225,
    "text": "0.288"
   },
   {
@@ -2107,7 +2107,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.292,
+   "raw": 0.2924964785,
    "text": "0.292"
   },
   {
@@ -2119,7 +2119,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.308,
+   "raw": 0.3076324088,
    "text": "0.308"
   },
   {
@@ -2131,7 +2131,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.314,
+   "raw": 0.313788345,
    "text": "0.314"
   },
   {
@@ -2143,7 +2143,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.323,
+   "raw": 0.323217668,
    "text": "0.323"
   },
   {
@@ -2155,7 +2155,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.343,
+   "raw": 0.3428692138,
    "text": "0.343"
   },
   {
@@ -2175,7 +2175,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.191,
+   "raw": 0.1906740619,
    "text": "0.191"
   },
   {
@@ -2187,7 +2187,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.2,
+   "raw": 0.1995283783,
    "text": "0.200"
   },
   {
@@ -2199,7 +2199,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.209,
+   "raw": 0.2086629588,
    "text": "0.209"
   },
   {
@@ -2211,7 +2211,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.219,
+   "raw": 0.2193338771,
    "text": "0.219"
   },
   {
@@ -2223,7 +2223,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.232,
+   "raw": 0.2317867233,
    "text": "0.232"
   },
   {
@@ -2235,7 +2235,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.234,
+   "raw": 0.2343337952,
    "text": "0.234"
   },
   {
@@ -2247,7 +2247,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.261,
+   "raw": 0.2606474809,
    "text": "0.261"
   },
   {
@@ -2259,7 +2259,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.267,
+   "raw": 0.2668793331,
    "text": "0.267"
   },
   {
@@ -2271,7 +2271,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.277,
+   "raw": 0.2772369656,
    "text": "0.277"
   },
   {
@@ -2283,7 +2283,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.281,
+   "raw": 0.2809777903,
    "text": "0.281"
   },
   {
@@ -2295,7 +2295,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.302,
+   "raw": 0.3019091006,
    "text": "0.302"
   },
   {
@@ -2307,7 +2307,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.321,
+   "raw": 0.3210605059,
    "text": "0.321"
   },
   {
@@ -2327,8 +2327,8 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.175,
-   "text": "0.175"
+   "raw": 0.211527941,
+   "text": "0.212"
   },
   {
    "slide": 12,
@@ -2339,7 +2339,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.298,
+   "raw": 0.2981321094,
    "text": "0.298"
   },
   {
@@ -2351,7 +2351,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.315,
+   "raw": 0.3145301486,
    "text": "0.315"
   },
   {
@@ -2363,7 +2363,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.391,
+   "raw": 0.3909274328,
    "text": "0.391"
   },
   {
@@ -2375,7 +2375,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.41,
+   "raw": 0.4098631486,
    "text": "0.410"
   },
   {
@@ -2387,7 +2387,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.411,
+   "raw": 0.4107347256,
    "text": "0.411"
   },
   {
@@ -2399,7 +2399,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.472,
+   "raw": 0.4722029341,
    "text": "0.472"
   },
   {
@@ -2411,7 +2411,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.523,
+   "raw": 0.522813527,
    "text": "0.523"
   },
   {
@@ -2431,7 +2431,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.308,
+   "raw": 0.3075439061,
    "text": "0.308"
   },
   {
@@ -2443,7 +2443,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.314,
+   "raw": 0.3137585466,
    "text": "0.314"
   },
   {
@@ -2456,7 +2456,7 @@
    "field": "ai_multiple_now",
    "kind": "mult",
    "d": 1,
-   "raw": 9.498426,
+   "raw": 9.4984261667,
    "text": "9.5×"
   },
   {
@@ -2485,7 +2485,7 @@
    "field": "same_start_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.78,
+   "raw": 0.7800590963,
    "text": "0.780"
   },
   {
@@ -2497,7 +2497,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 41.028446,
+   "raw": 41.0284463895,
    "text": "41.0×"
   },
   {
@@ -2534,7 +2534,7 @@
    "field": "ai_multiple_now",
    "kind": "mult",
    "d": 1,
-   "raw": 9.498426,
+   "raw": 9.4984261667,
    "text": "9.5×"
   },
   {
@@ -2547,7 +2547,7 @@
    "field": "dotcom_multiple_same_week",
    "kind": "mult",
    "d": 1,
-   "raw": 10.024905,
+   "raw": 10.0249053239,
    "text": "10.0×"
   },
   {
@@ -2568,7 +2568,7 @@
    "field": "same_start_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.78,
+   "raw": 0.7800590963,
    "text": "0.780"
   },
   {
@@ -2580,7 +2580,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 41.028446,
+   "raw": 41.0284463895,
    "text": "41.0×"
   },
   {
@@ -2700,7 +2700,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.315,
+   "raw": 0.3145301486,
    "text": "0.315"
   },
   {
@@ -2725,7 +2725,7 @@
    "field": "ai_multiple_now",
    "kind": "mult",
    "d": 1,
-   "raw": 9.498426,
+   "raw": 9.4984261667,
    "text": "9.5×"
   },
   {
@@ -2785,7 +2785,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.315,
+   "raw": 0.3145301486,
    "text": "0.315"
   },
   {
@@ -2882,7 +2882,7 @@
    "field": "ai_multiple_now",
    "kind": "mult",
    "d": 1,
-   "raw": 14.547419,
+   "raw": 14.5474193677,
    "text": "14.5×"
   },
   {
@@ -2894,7 +2894,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.282,
+   "raw": 0.2819068261,
    "text": "0.282"
   },
   {
@@ -2955,7 +2955,7 @@
    "field": "ai_multiple_now",
    "kind": "mult",
    "d": 1,
-   "raw": 16.172744,
+   "raw": 16.1727442667,
    "text": "16.2×"
   },
   {
@@ -2967,7 +2967,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.323,
+   "raw": 0.323217668,
    "text": "0.323"
   },
   {
@@ -3028,7 +3028,7 @@
    "field": "ai_multiple_now",
    "kind": "mult",
    "d": 1,
-   "raw": 13.235869,
+   "raw": 13.2358692717,
    "text": "13.2×"
   },
   {
@@ -3040,7 +3040,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.314,
+   "raw": 0.313788345,
    "text": "0.314"
   },
   {
@@ -3101,7 +3101,7 @@
    "field": "ai_multiple_now",
    "kind": "mult",
    "d": 1,
-   "raw": 10.323513,
+   "raw": 10.3235126402,
    "text": "10.3×"
   },
   {
@@ -3113,7 +3113,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.195,
+   "raw": 0.1951045227,
    "text": "0.195"
   },
   {
@@ -3197,7 +3197,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.397,
+   "raw": 0.3965046564,
    "text": "0.397"
   },
   {
@@ -3209,7 +3209,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.411,
+   "raw": 0.4107347256,
    "text": "0.411"
   },
   {
@@ -3258,7 +3258,7 @@
    "field": "ai_multiple_now",
    "kind": "mult",
    "d": 1,
-   "raw": 17.495838,
+   "raw": 17.4958377801,
    "text": "17.5×"
   },
   {
@@ -3270,7 +3270,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.397,
+   "raw": 0.3965046564,
    "text": "0.397"
   },
   {
@@ -3343,7 +3343,7 @@
    "field": "ai_multiple_now",
    "kind": "mult",
    "d": 1,
-   "raw": 3.304994,
+   "raw": 3.3049942736,
    "text": "3.3×"
   },
   {
@@ -3355,7 +3355,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.374,
+   "raw": 0.3737236526,
    "text": "0.374"
   },
   {
@@ -3428,7 +3428,7 @@
    "field": "ai_multiple_now",
    "kind": "mult",
    "d": 1,
-   "raw": 16.792542,
+   "raw": 16.7925423766,
    "text": "16.8×"
   },
   {
@@ -3440,7 +3440,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.411,
+   "raw": 0.4107347256,
    "text": "0.411"
   },
   {
@@ -3521,7 +3521,7 @@
    "field": "ai_multiple_now",
    "kind": "mult",
    "d": 1,
-   "raw": 17.495838,
+   "raw": 17.4958377801,
    "text": "17.5×"
   },
   {
@@ -3533,7 +3533,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 1,
-   "raw": 16.865844,
+   "raw": 16.8658436214,
    "text": "16.9×"
   },
   {
@@ -3554,7 +3554,7 @@
    "field": "ai_multiple_now",
    "kind": "mult",
    "d": 1,
-   "raw": 16.792542,
+   "raw": 16.7925423766,
    "text": "16.8×"
   },
   {
@@ -3566,7 +3566,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 1,
-   "raw": 17.421424,
+   "raw": 17.4214236999,
    "text": "17.4×"
   },
   {
@@ -3634,7 +3634,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 1,
-   "raw": 9.498426,
+   "raw": 9.4984261667,
    "text": "9.5×"
   },
   {
@@ -3658,7 +3658,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.315,
+   "raw": 0.3145301486,
    "text": "0.315"
   },
   {
@@ -3730,7 +3730,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 1,
-   "raw": 14.547419,
+   "raw": 14.5474193677,
    "text": "14.5×"
   },
   {
@@ -3754,7 +3754,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.282,
+   "raw": 0.2819068261,
    "text": "0.282"
   },
   {
@@ -3826,7 +3826,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 1,
-   "raw": 16.172744,
+   "raw": 16.1727442667,
    "text": "16.2×"
   },
   {
@@ -3850,7 +3850,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.323,
+   "raw": 0.323217668,
    "text": "0.323"
   },
   {
@@ -3922,7 +3922,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 1,
-   "raw": 13.235869,
+   "raw": 13.2358692717,
    "text": "13.2×"
   },
   {
@@ -3946,7 +3946,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.314,
+   "raw": 0.313788345,
    "text": "0.314"
   },
   {
@@ -4018,7 +4018,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 1,
-   "raw": 10.323513,
+   "raw": 10.3235126402,
    "text": "10.3×"
   },
   {
@@ -4042,7 +4042,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.195,
+   "raw": 0.1951045227,
    "text": "0.195"
   },
   {
@@ -4114,7 +4114,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 1,
-   "raw": 16.865844,
+   "raw": 16.8658436214,
    "text": "16.9×"
   },
   {
@@ -4138,7 +4138,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.397,
+   "raw": 0.3965046564,
    "text": "0.397"
   },
   {
@@ -4210,7 +4210,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 1,
-   "raw": 3.304994,
+   "raw": 3.3049942736,
    "text": "3.3×"
   },
   {
@@ -4234,7 +4234,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.374,
+   "raw": 0.3737236526,
    "text": "0.374"
   },
   {
@@ -4306,7 +4306,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 1,
-   "raw": 17.421424,
+   "raw": 17.4214236999,
    "text": "17.4×"
   },
   {
@@ -4330,7 +4330,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.411,
+   "raw": 0.4107347256,
    "text": "0.411"
   },
   {
@@ -4437,7 +4437,7 @@
    "field": "rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.074,
+   "raw": 0.07396274929873346,
    "text": "0.074"
   },
   {
@@ -4476,7 +4476,7 @@
    "field": "rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.074,
+   "raw": 0.07396274929873346,
    "text": "0.074"
   },
   {
@@ -4625,7 +4625,7 @@
    "field": "rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.14,
+   "raw": 0.13994283643573424,
    "text": "0.140"
   },
   {
@@ -4685,7 +4685,7 @@
    "field": "rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.218,
+   "raw": 0.21849968132047554,
    "text": "0.218"
   },
   {
@@ -4737,7 +4737,7 @@
    "field": "rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.218,
+   "raw": 0.21849968132047554,
    "text": "0.218"
   },
   {
@@ -4861,7 +4861,7 @@
    "field": "rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.344,
+   "raw": 0.3435343555148222,
    "text": "0.344"
   },
   {
@@ -4912,7 +4912,7 @@
    "field": "rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.069,
+   "raw": 0.06887385006735261,
    "text": "0.069"
   },
   {
@@ -4938,7 +4938,7 @@
    "field": "rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.092,
+   "raw": 0.09169128592043312,
    "text": "0.092"
   },
   {
@@ -4964,7 +4964,7 @@
    "field": "rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.071,
+   "raw": 0.07054444625810675,
    "text": "0.071"
   },
   {
@@ -5094,7 +5094,7 @@
    "field": "rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.069,
+   "raw": 0.06887385006735261,
    "text": "0.069"
   },
   {
@@ -5107,7 +5107,7 @@
    "field": "rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.071,
+   "raw": 0.07054444625810675,
    "text": "0.071"
   },
   {
@@ -5120,7 +5120,7 @@
    "field": "rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.092,
+   "raw": 0.09169128592043312,
    "text": "0.092"
   },
   {
@@ -5146,7 +5146,7 @@
    "field": "rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.074,
+   "raw": 0.07396274929873346,
    "text": "0.074"
   },
   {
@@ -5224,7 +5224,7 @@
    "field": "rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.14,
+   "raw": 0.13994283643573424,
    "text": "0.140"
   },
   {
@@ -5302,7 +5302,7 @@
    "field": "rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.144,
+   "raw": 0.14439444324839967,
    "text": "0.144"
   },
   {
@@ -5380,7 +5380,7 @@
    "field": "rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.152,
+   "raw": 0.15240851628449598,
    "text": "0.152"
   },
   {
@@ -5458,7 +5458,7 @@
    "field": "rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.181,
+   "raw": 0.18060922857558515,
    "text": "0.181"
   },
   {
@@ -5536,7 +5536,7 @@
    "field": "rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.26,
+   "raw": 0.25963768912379265,
    "text": "0.260"
   },
   {
@@ -5614,7 +5614,7 @@
    "field": "rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.069,
+   "raw": 0.06887385006735261,
    "text": "0.069"
   },
   {
@@ -5692,7 +5692,7 @@
    "field": "rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.071,
+   "raw": 0.07054444625810675,
    "text": "0.071"
   },
   {
@@ -5770,7 +5770,7 @@
    "field": "rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.092,
+   "raw": 0.09169128592043312,
    "text": "0.092"
   },
   {
@@ -5848,7 +5848,7 @@
    "field": "rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.218,
+   "raw": 0.21849968132047554,
    "text": "0.218"
   },
   {
@@ -5926,7 +5926,7 @@
    "field": "rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.344,
+   "raw": 0.3435343555148222,
    "text": "0.344"
   },
   {
@@ -6004,7 +6004,7 @@
    "field": "rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.457,
+   "raw": 0.45709750510613273,
    "text": "0.457"
   },
   {
@@ -7337,7 +7337,7 @@
    "field": "rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.074,
+   "raw": 0.07396274929873346,
    "text": "0.074"
   },
   {
@@ -7402,7 +7402,7 @@
    "field": "rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.152,
+   "raw": 0.15240851628449598,
    "text": "0.152"
   },
   {
@@ -7467,7 +7467,7 @@
    "field": "rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.069,
+   "raw": 0.06887385006735261,
    "text": "0.069"
   },
   {
@@ -7532,7 +7532,7 @@
    "field": "rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.218,
+   "raw": 0.21849968132047554,
    "text": "0.218"
   },
   {
@@ -7583,7 +7583,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.315,
+   "raw": 0.3145301486,
    "text": "0.315"
   },
   {
@@ -7643,7 +7643,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.282,
+   "raw": 0.2819068261,
    "text": "0.282"
   },
   {
@@ -7655,7 +7655,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.314,
+   "raw": 0.313788345,
    "text": "0.314"
   },
   {
@@ -7667,7 +7667,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.195,
+   "raw": 0.1951045227,
    "text": "0.195"
   },
   {
@@ -7727,7 +7727,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.323,
+   "raw": 0.323217668,
    "text": "0.323"
   },
   {
@@ -7787,7 +7787,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.374,
+   "raw": 0.3737236526,
    "text": "0.374"
   },
   {
@@ -7847,7 +7847,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.397,
+   "raw": 0.3965046564,
    "text": "0.397"
   },
   {
@@ -7907,7 +7907,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.411,
+   "raw": 0.4107347256,
    "text": "0.411"
   },
   {
@@ -8238,7 +8238,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 323.37968,
+   "raw": 323.3796799224,
    "text": "323×"
   },
   {
@@ -8250,7 +8250,7 @@
    "field": "nasdaq_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 6.522754,
+   "raw": 6.5227540029,
    "text": "6.52×"
   },
   {
@@ -8262,7 +8262,7 @@
    "field": "spx_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 3.029329,
+   "raw": 3.0293291528,
    "text": "3.03×"
   },
   {
@@ -8274,7 +8274,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 1,
-   "raw": 49.577169,
+   "raw": 49.5771693644,
    "text": "49.6×"
   },
   {
@@ -8298,7 +8298,7 @@
    "field": "end2003_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 8.033113,
+   "raw": 8.0331134821,
    "text": "8.03×"
   },
   {
@@ -8354,7 +8354,7 @@
    "field": "nasdaq_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 3.398218,
+   "raw": 3.3982184216,
    "text": "3.40×"
   },
   {
@@ -8366,7 +8366,7 @@
    "field": "spx_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 2.327286,
+   "raw": 2.327285919,
    "text": "2.33×"
   },
   {
@@ -8378,7 +8378,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 1,
-   "raw": 34.135534,
+   "raw": 34.1355338613,
    "text": "34.1×"
   },
   {
@@ -8402,7 +8402,7 @@
    "field": "end2003_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 15.953171,
+   "raw": 15.9531707317,
    "text": "15.95×"
   },
   {
@@ -8446,7 +8446,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 86.363636,
+   "raw": 86.3636363636,
    "text": "86.4×"
   },
   {
@@ -8458,7 +8458,7 @@
    "field": "nasdaq_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 3.752385,
+   "raw": 3.7523845761,
    "text": "3.75×"
   },
   {
@@ -8470,7 +8470,7 @@
    "field": "spx_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 2.28553,
+   "raw": 2.2855303042,
    "text": "2.29×"
   },
   {
@@ -8482,7 +8482,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 1,
-   "raw": 23.015668,
+   "raw": 23.0156676672,
    "text": "23.0×"
   },
   {
@@ -8506,7 +8506,7 @@
    "field": "end2003_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 16.374545,
+   "raw": 16.3745454545,
    "text": "16.37×"
   },
   {
@@ -8550,7 +8550,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 59.770833,
+   "raw": 59.7708333333,
    "text": "59.8×"
   },
   {
@@ -8562,7 +8562,7 @@
    "field": "nasdaq_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 5.493843,
+   "raw": 5.4938426246,
    "text": "5.49×"
   },
   {
@@ -8574,7 +8574,7 @@
    "field": "spx_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 3.16855,
+   "raw": 3.1685500904,
    "text": "3.17×"
   },
   {
@@ -8586,7 +8586,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 1,
-   "raw": 10.879604,
+   "raw": 10.8796042074,
    "text": "10.9×"
   },
   {
@@ -8610,7 +8610,7 @@
    "field": "end2003_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 17.976667,
+   "raw": 17.9766666667,
    "text": "17.98×"
   },
   {
@@ -8654,7 +8654,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 57.973823,
+   "raw": 57.9738232166,
    "text": "58.0×"
   },
   {
@@ -8666,7 +8666,7 @@
    "field": "nasdaq_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 5.631058,
+   "raw": 5.631057636,
    "text": "5.63×"
   },
   {
@@ -8678,7 +8678,7 @@
    "field": "spx_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 3.311277,
+   "raw": 3.3112765911,
    "text": "3.31×"
   },
   {
@@ -8690,7 +8690,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 1,
-   "raw": 10.29537,
+   "raw": 10.2953702419,
    "text": "10.3×"
   },
   {
@@ -8714,7 +8714,7 @@
    "field": "end2003_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 4.029278,
+   "raw": 4.0292776145,
    "text": "4.03×"
   },
   {
@@ -8758,7 +8758,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 54.476818,
+   "raw": 54.4768178105,
    "text": "54.5×"
   },
   {
@@ -8770,7 +8770,7 @@
    "field": "nasdaq_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 2.674567,
+   "raw": 2.6745667046,
    "text": "2.67×"
   },
   {
@@ -8782,7 +8782,7 @@
    "field": "spx_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 1.683185,
+   "raw": 1.6831852521,
    "text": "1.68×"
   },
   {
@@ -8794,7 +8794,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 1,
-   "raw": 20.368465,
+   "raw": 20.3684648122,
    "text": "20.4×"
   },
   {
@@ -8818,7 +8818,7 @@
    "field": "end2003_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 26.868873,
+   "raw": 26.868872549,
    "text": "26.87×"
   },
   {
@@ -8862,7 +8862,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 41.028446,
+   "raw": 41.0284463895,
    "text": "41.0×"
   },
   {
@@ -8874,7 +8874,7 @@
    "field": "nasdaq_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 6.594181,
+   "raw": 6.5941806745,
    "text": "6.59×"
   },
   {
@@ -8886,7 +8886,7 @@
    "field": "spx_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 3.318005,
+   "raw": 3.3180046596,
    "text": "3.32×"
   },
   {
@@ -8898,7 +8898,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 1,
-   "raw": 6.221917,
+   "raw": 6.221917235,
    "text": "6.2×"
   },
   {
@@ -8922,7 +8922,7 @@
    "field": "end2003_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 12.41679,
+   "raw": 12.416790083,
    "text": "12.42×"
   },
   {
@@ -8966,7 +8966,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 39.686275,
+   "raw": 39.6862745098,
    "text": "39.7×"
   },
   {
@@ -8978,7 +8978,7 @@
    "field": "nasdaq_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 2.900337,
+   "raw": 2.9003371085,
    "text": "2.90×"
   },
   {
@@ -8990,7 +8990,7 @@
    "field": "spx_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 1.393908,
+   "raw": 1.3939078631,
    "text": "1.39×"
   },
   {
@@ -9002,7 +9002,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 1,
-   "raw": 13.683332,
+   "raw": 13.6833316354,
    "text": "13.7×"
   },
   {
@@ -9026,7 +9026,7 @@
    "field": "end2003_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 2.556863,
+   "raw": 2.5568627451,
    "text": "2.56×"
   },
   {
@@ -9070,7 +9070,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 37.85142,
+   "raw": 37.8514202476,
    "text": "37.9×"
   },
   {
@@ -9082,7 +9082,7 @@
    "field": "nasdaq_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 5.183042,
+   "raw": 5.1830415182,
    "text": "5.18×"
   },
   {
@@ -9094,7 +9094,7 @@
    "field": "spx_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 3.160102,
+   "raw": 3.1601019008,
    "text": "3.16×"
   },
   {
@@ -9106,7 +9106,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 1,
-   "raw": 7.302936,
+   "raw": 7.3029359528,
    "text": "7.3×"
   },
   {
@@ -9130,7 +9130,7 @@
    "field": "end2003_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 4.705025,
+   "raw": 4.7050254916,
    "text": "4.71×"
   },
   {
@@ -9186,7 +9186,7 @@
    "field": "nasdaq_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 2.939309,
+   "raw": 2.9393089568,
    "text": "2.94×"
   },
   {
@@ -9198,7 +9198,7 @@
    "field": "spx_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 2.083012,
+   "raw": 2.0830116458,
    "text": "2.08×"
   },
   {
@@ -9210,7 +9210,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 1,
-   "raw": 9.639455,
+   "raw": 9.6394545168,
    "text": "9.6×"
   },
   {
@@ -9290,7 +9290,7 @@
    "field": "nasdaq_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 5.305907,
+   "raw": 5.3059073621,
    "text": "5.31×"
   },
   {
@@ -9302,7 +9302,7 @@
    "field": "spx_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 3.235569,
+   "raw": 3.2355694907,
    "text": "3.24×"
   },
   {
@@ -9314,7 +9314,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 1,
-   "raw": 4.975586,
+   "raw": 4.9755863038,
    "text": "5.0×"
   },
   {
@@ -9338,7 +9338,7 @@
    "field": "end2003_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 7.253333,
+   "raw": 7.2533333333,
    "text": "7.25×"
   },
   {
@@ -9382,7 +9382,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 21.75152,
+   "raw": 21.7515204763,
    "text": "21.8×"
   },
   {
@@ -9394,7 +9394,7 @@
    "field": "nasdaq_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 5.913147,
+   "raw": 5.9131472419,
    "text": "5.91×"
   },
   {
@@ -9406,7 +9406,7 @@
    "field": "spx_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 3.301653,
+   "raw": 3.3016526226,
    "text": "3.30×"
   },
   {
@@ -9418,7 +9418,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 1,
-   "raw": 3.678501,
+   "raw": 3.6785014116,
    "text": "3.7×"
   },
   {
@@ -9442,7 +9442,7 @@
    "field": "end2003_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 8.498004,
+   "raw": 8.4980042566,
    "text": "8.50×"
   },
   {
@@ -9486,7 +9486,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 21.253918,
+   "raw": 21.2539180637,
    "text": "21.3×"
   },
   {
@@ -9498,7 +9498,7 @@
    "field": "nasdaq_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 5.631058,
+   "raw": 5.631057636,
    "text": "5.63×"
   },
   {
@@ -9510,7 +9510,7 @@
    "field": "spx_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 3.311277,
+   "raw": 3.3112765911,
    "text": "3.31×"
   },
   {
@@ -9522,7 +9522,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 1,
-   "raw": 3.77441,
+   "raw": 3.7744096114,
    "text": "3.8×"
   },
   {
@@ -9546,7 +9546,7 @@
    "field": "end2003_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 6.071565,
+   "raw": 6.0715646096,
    "text": "6.07×"
   },
   {
@@ -9590,7 +9590,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 21.011346,
+   "raw": 21.0113461269,
    "text": "21.0×"
   },
   {
@@ -9602,7 +9602,7 @@
    "field": "nasdaq_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 5.419148,
+   "raw": 5.4191480406,
    "text": "5.42×"
   },
   {
@@ -9614,7 +9614,7 @@
    "field": "spx_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 3.211583,
+   "raw": 3.2115832807,
    "text": "3.21×"
   },
   {
@@ -9626,7 +9626,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 1,
-   "raw": 3.877242,
+   "raw": 3.8772415829,
    "text": "3.9×"
   },
   {
@@ -9650,7 +9650,7 @@
    "field": "end2003_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 1.021586,
+   "raw": 1.0215861393,
    "text": "1.02×"
   },
   {
@@ -9694,7 +9694,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 20.410629,
+   "raw": 20.4106293706,
    "text": "20.4×"
   },
   {
@@ -9706,7 +9706,7 @@
    "field": "nasdaq_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 2.171478,
+   "raw": 2.1714775528,
    "text": "2.17×"
   },
   {
@@ -9718,7 +9718,7 @@
    "field": "spx_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 1.343443,
+   "raw": 1.3434427996,
    "text": "1.34×"
   },
   {
@@ -9730,7 +9730,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 1,
-   "raw": 9.39942,
+   "raw": 9.3994199224,
    "text": "9.4×"
   },
   {
@@ -9754,7 +9754,7 @@
    "field": "end2003_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 2.537622,
+   "raw": 2.5376223776,
    "text": "2.54×"
   },
   {
@@ -9798,7 +9798,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 20.046734,
+   "raw": 20.0467338649,
    "text": "20.0×"
   },
   {
@@ -9810,7 +9810,7 @@
    "field": "nasdaq_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 6.535973,
+   "raw": 6.5359726581,
    "text": "6.54×"
   },
   {
@@ -9822,7 +9822,7 @@
    "field": "spx_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 3.068282,
+   "raw": 3.068282274,
    "text": "3.07×"
   },
   {
@@ -9834,7 +9834,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 1,
-   "raw": 3.067139,
+   "raw": 3.067138575,
    "text": "3.1×"
   },
   {
@@ -9858,7 +9858,7 @@
    "field": "end2003_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 6.278194,
+   "raw": 6.278193641,
    "text": "6.28×"
   },
   {
@@ -9902,7 +9902,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 18.75537,
+   "raw": 18.7553698597,
    "text": "18.8×"
   },
   {
@@ -9914,7 +9914,7 @@
    "field": "nasdaq_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 5.593848,
+   "raw": 5.59384821,
    "text": "5.59×"
   },
   {
@@ -9926,7 +9926,7 @@
    "field": "spx_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 3.304549,
+   "raw": 3.3045487404,
    "text": "3.30×"
   },
   {
@@ -9938,7 +9938,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 1,
-   "raw": 3.352856,
+   "raw": 3.3528564157,
    "text": "3.4×"
   },
   {
@@ -9962,7 +9962,7 @@
    "field": "end2003_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 8.028175,
+   "raw": 8.0281750117,
    "text": "8.03×"
   },
   {
@@ -10006,7 +10006,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 15.591012,
+   "raw": 15.5910122477,
    "text": "15.6×"
   },
   {
@@ -10018,7 +10018,7 @@
    "field": "nasdaq_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 5.286691,
+   "raw": 5.2866906484,
    "text": "5.29×"
   },
   {
@@ -10030,7 +10030,7 @@
    "field": "spx_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 3.172644,
+   "raw": 3.172643543,
    "text": "3.17×"
   },
   {
@@ -10042,7 +10042,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 1,
-   "raw": 2.949106,
+   "raw": 2.9491062149,
    "text": "2.9×"
   },
   {
@@ -10066,7 +10066,7 @@
    "field": "end2003_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 7.16434,
+   "raw": 7.1643400666,
    "text": "7.16×"
   },
   {
@@ -10126,7 +10126,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 15.435369,
+   "raw": 15.4353687454,
    "text": "15.4×"
   },
   {
@@ -10138,7 +10138,7 @@
    "field": "nasdaq_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 2.884912,
+   "raw": 2.8849121685,
    "text": "2.88×"
   },
   {
@@ -10150,7 +10150,7 @@
    "field": "spx_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 1.46488,
+   "raw": 1.464880313,
    "text": "1.46×"
   },
   {
@@ -10162,7 +10162,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 1,
-   "raw": 5.350377,
+   "raw": 5.3503773577,
    "text": "5.4×"
   },
   {
@@ -10186,7 +10186,7 @@
    "field": "end2003_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 16.365604,
+   "raw": 16.3656038229,
    "text": "16.37×"
   },
   {
@@ -10230,7 +10230,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 15.210886,
+   "raw": 15.2108859807,
    "text": "15.2×"
   },
   {
@@ -10242,7 +10242,7 @@
    "field": "nasdaq_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 6.535973,
+   "raw": 6.5359726581,
    "text": "6.54×"
   },
   {
@@ -10254,7 +10254,7 @@
    "field": "spx_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 3.068282,
+   "raw": 3.068282274,
    "text": "3.07×"
   },
   {
@@ -10266,7 +10266,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 1,
-   "raw": 2.327257,
+   "raw": 2.3272566726,
    "text": "2.3×"
   },
   {
@@ -10290,7 +10290,7 @@
    "field": "end2003_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 1.027483,
+   "raw": 1.0274831423,
    "text": "1.03×"
   },
   {
@@ -10334,7 +10334,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 14.745146,
+   "raw": 14.7451456311,
    "text": "14.7×"
   },
   {
@@ -10346,7 +10346,7 @@
    "field": "nasdaq_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 1.288966,
+   "raw": 1.2889664188,
    "text": "1.29×"
   },
   {
@@ -10358,7 +10358,7 @@
    "field": "spx_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 1.045092,
+   "raw": 1.0450919521,
    "text": "1.05×"
   },
   {
@@ -10370,7 +10370,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 1,
-   "raw": 11.439511,
+   "raw": 11.4395110813,
    "text": "11.4×"
   },
   {
@@ -10394,7 +10394,7 @@
    "field": "end2003_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 1.133495,
+   "raw": 1.1334951456,
    "text": "1.13×"
   },
   {
@@ -10438,7 +10438,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 14.094832,
+   "raw": 14.0948317894,
    "text": "14.1×"
   },
   {
@@ -10450,7 +10450,7 @@
    "field": "nasdaq_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 0.845028,
+   "raw": 0.8450284258,
    "text": "0.85×"
   },
   {
@@ -10462,7 +10462,7 @@
    "field": "spx_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 0.94445,
+   "raw": 0.9444495094,
    "text": "0.94×"
   },
   {
@@ -10474,7 +10474,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 1,
-   "raw": 16.679713,
+   "raw": 16.6797132017,
    "text": "16.7×"
   },
   {
@@ -10498,7 +10498,7 @@
    "field": "end2003_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 4.713067,
+   "raw": 4.7130667967,
    "text": "4.71×"
   },
   {
@@ -10542,7 +10542,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 13.520967,
+   "raw": 13.5209667027,
    "text": "13.5×"
   },
   {
@@ -10554,7 +10554,7 @@
    "field": "nasdaq_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 1.972768,
+   "raw": 1.972768261,
    "text": "1.97×"
   },
   {
@@ -10566,7 +10566,7 @@
    "field": "spx_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 1.106745,
+   "raw": 1.1067449479,
    "text": "1.11×"
   },
   {
@@ -10578,7 +10578,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 1,
-   "raw": 6.853804,
+   "raw": 6.8538038502,
    "text": "6.9×"
   },
   {
@@ -10602,7 +10602,7 @@
    "field": "end2003_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 5.787709,
+   "raw": 5.7877088876,
    "text": "5.79×"
   },
   {
@@ -10646,7 +10646,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 11.380758,
+   "raw": 11.380757617,
    "text": "11.4×"
   },
   {
@@ -10658,7 +10658,7 @@
    "field": "nasdaq_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 5.631058,
+   "raw": 5.631057636,
    "text": "5.63×"
   },
   {
@@ -10670,7 +10670,7 @@
    "field": "spx_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 3.311277,
+   "raw": 3.3112765911,
    "text": "3.31×"
   },
   {
@@ -10682,7 +10682,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 1,
-   "raw": 2.021069,
+   "raw": 2.0210692826,
    "text": "2.0×"
   },
   {
@@ -10706,7 +10706,7 @@
    "field": "end2003_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 1.047364,
+   "raw": 1.0473643673,
    "text": "1.05×"
   },
   {
@@ -10750,7 +10750,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 11.193277,
+   "raw": 11.1932773109,
    "text": "11.2×"
   },
   {
@@ -10762,7 +10762,7 @@
    "field": "nasdaq_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 4.543074,
+   "raw": 4.5430740997,
    "text": "4.54×"
   },
   {
@@ -10774,7 +10774,7 @@
    "field": "spx_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 3.118405,
+   "raw": 3.1184050776,
    "text": "3.12×"
   },
   {
@@ -10786,7 +10786,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 1,
-   "raw": 2.463811,
+   "raw": 2.4638113016,
    "text": "2.5×"
   },
   {
@@ -10810,7 +10810,7 @@
    "field": "end2003_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 5.254454,
+   "raw": 5.2544537815,
    "text": "5.25×"
   },
   {
@@ -10854,7 +10854,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 10.750694,
+   "raw": 10.7506938776,
    "text": "10.8×"
   },
   {
@@ -10866,7 +10866,7 @@
    "field": "nasdaq_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 3.383864,
+   "raw": 3.3838635856,
    "text": "3.38×"
   },
   {
@@ -10878,7 +10878,7 @@
    "field": "spx_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 2.162184,
+   "raw": 2.1621840027,
    "text": "2.16×"
   },
   {
@@ -10890,7 +10890,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 1,
-   "raw": 3.177047,
+   "raw": 3.1770470664,
    "text": "3.2×"
   },
   {
@@ -10914,7 +10914,7 @@
    "field": "end2003_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 0.370939,
+   "raw": 0.3709387755,
    "text": "0.37×"
   },
   {
@@ -10958,7 +10958,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 8.753541,
+   "raw": 8.7535410765,
    "text": "8.8×"
   },
   {
@@ -10970,7 +10970,7 @@
    "field": "nasdaq_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 5.646817,
+   "raw": 5.646816586,
    "text": "5.65×"
   },
   {
@@ -10982,7 +10982,7 @@
    "field": "spx_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 3.287783,
+   "raw": 3.2877827857,
    "text": "3.29×"
   },
   {
@@ -10994,7 +10994,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 1,
-   "raw": 1.550173,
+   "raw": 1.5501727289,
    "text": "1.6×"
   },
   {
@@ -11018,7 +11018,7 @@
    "field": "end2003_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 1.221076,
+   "raw": 1.2210764873,
    "text": "1.22×"
   },
   {
@@ -11062,7 +11062,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 8.081081,
+   "raw": 8.0810810811,
    "text": "8.1×"
   },
   {
@@ -11074,7 +11074,7 @@
    "field": "nasdaq_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 2.565452,
+   "raw": 2.5654520479,
    "text": "2.57×"
   },
   {
@@ -11086,7 +11086,7 @@
    "field": "spx_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 1.769251,
+   "raw": 1.7692513552,
    "text": "1.77×"
   },
   {
@@ -11098,7 +11098,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 1,
-   "raw": 3.149964,
+   "raw": 3.1499637998,
    "text": "3.1×"
   },
   {
@@ -11122,7 +11122,7 @@
    "field": "end2003_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 0.354595,
+   "raw": 0.3545945946,
    "text": "0.35×"
   },
   {
@@ -11166,7 +11166,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 7.954082,
+   "raw": 7.9540816327,
    "text": "8.0×"
   },
   {
@@ -11178,7 +11178,7 @@
    "field": "nasdaq_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 5.913147,
+   "raw": 5.9131472419,
    "text": "5.91×"
   },
   {
@@ -11190,7 +11190,7 @@
    "field": "spx_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 3.301653,
+   "raw": 3.3016526226,
    "text": "3.30×"
   },
   {
@@ -11202,7 +11202,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 1,
-   "raw": 1.345152,
+   "raw": 1.3451519652,
    "text": "1.3×"
   },
   {
@@ -11226,7 +11226,7 @@
    "field": "end2003_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 4.778776,
+   "raw": 4.7787755102,
    "text": "4.78×"
   },
   {
@@ -11270,7 +11270,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 7.503402,
+   "raw": 7.5034018485,
    "text": "7.5×"
   },
   {
@@ -11282,7 +11282,7 @@
    "field": "nasdaq_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 3.694651,
+   "raw": 3.6946513112,
    "text": "3.69×"
   },
   {
@@ -11294,7 +11294,7 @@
    "field": "spx_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 3.034294,
+   "raw": 3.0342937705,
    "text": "3.03×"
   },
   {
@@ -11306,7 +11306,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 1,
-   "raw": 2.030882,
+   "raw": 2.0308822718,
    "text": "2.0×"
   },
   {
@@ -11330,7 +11330,7 @@
    "field": "end2003_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 5.04381,
+   "raw": 5.0438101841,
    "text": "5.04×"
   },
   {
@@ -11374,7 +11374,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 6.247811,
+   "raw": 6.2478111176,
    "text": "6.2×"
   },
   {
@@ -11386,7 +11386,7 @@
    "field": "nasdaq_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 5.913147,
+   "raw": 5.9131472419,
    "text": "5.91×"
   },
   {
@@ -11398,7 +11398,7 @@
    "field": "spx_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 3.301653,
+   "raw": 3.3016526226,
    "text": "3.30×"
   },
   {
@@ -11410,7 +11410,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 1,
-   "raw": 1.056597,
+   "raw": 1.056596574,
    "text": "1.1×"
   },
   {
@@ -11434,7 +11434,7 @@
    "field": "end2003_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 1.839901,
+   "raw": 1.8399011564,
    "text": "1.84×"
   },
   {
@@ -11478,7 +11478,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 4.47482,
+   "raw": 4.4748202018,
    "text": "4.5×"
   },
   {
@@ -11490,7 +11490,7 @@
    "field": "nasdaq_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 5.913147,
+   "raw": 5.9131472419,
    "text": "5.91×"
   },
   {
@@ -11502,7 +11502,7 @@
    "field": "spx_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 3.301653,
+   "raw": 3.3016526226,
    "text": "3.30×"
   },
   {
@@ -11514,7 +11514,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 1,
-   "raw": 0.756758,
+   "raw": 0.7567577838,
    "text": "0.8×"
   },
   {
@@ -11538,7 +11538,7 @@
    "field": "end2003_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 2.601335,
+   "raw": 2.6013352984,
    "text": "2.60×"
   },
   {
@@ -11582,7 +11582,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 3.819095,
+   "raw": 3.8190954774,
    "text": "3.8×"
   },
   {
@@ -11594,7 +11594,7 @@
    "field": "nasdaq_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 5.404556,
+   "raw": 5.4045560934,
    "text": "5.40×"
   },
   {
@@ -11606,7 +11606,7 @@
    "field": "spx_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 3.220611,
+   "raw": 3.2206109696,
    "text": "3.22×"
   },
   {
@@ -11618,7 +11618,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 1,
-   "raw": 0.706644,
+   "raw": 0.7066436931,
    "text": "0.7×"
   },
   {
@@ -11642,7 +11642,7 @@
    "field": "end2003_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 1.19799,
+   "raw": 1.1979899497,
    "text": "1.20×"
   },
   {
@@ -11686,7 +11686,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 3.697166,
+   "raw": 3.6971655036,
    "text": "3.7×"
   },
   {
@@ -11698,7 +11698,7 @@
    "field": "nasdaq_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 6.469427,
+   "raw": 6.4694265652,
    "text": "6.47×"
   },
   {
@@ -11710,7 +11710,7 @@
    "field": "spx_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 3.267446,
+   "raw": 3.2674461646,
    "text": "3.27×"
   },
   {
@@ -11722,7 +11722,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 1,
-   "raw": 0.571483,
+   "raw": 0.571482722,
    "text": "0.6×"
   },
   {
@@ -11746,7 +11746,7 @@
    "field": "end2003_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 1.095919,
+   "raw": 1.0959191293,
    "text": "1.10×"
   },
   {
@@ -11790,7 +11790,7 @@
    "field": "peak_multiple",
    "kind": "mult",
    "d": null,
-   "raw": 1.959276,
+   "raw": 1.9592760181,
    "text": "2.0×"
   },
   {
@@ -11802,7 +11802,7 @@
    "field": "nasdaq_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 1.033095,
+   "raw": 1.0330950692,
    "text": "1.03×"
   },
   {
@@ -11814,7 +11814,7 @@
    "field": "spx_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 1.037944,
+   "raw": 1.0379440596,
    "text": "1.04×"
   },
   {
@@ -11826,7 +11826,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 1,
-   "raw": 1.896511,
+   "raw": 1.89651086,
    "text": "1.9×"
   },
   {
@@ -11850,7 +11850,7 @@
    "field": "end2003_multiple",
    "kind": "mult",
    "d": 2,
-   "raw": 0.035998,
+   "raw": 0.0359979889,
    "text": "0.04×"
   },
   {
@@ -11906,7 +11906,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 2,
-   "raw": 36.79867,
+   "raw": 36.7986695157,
    "text": "36.80×"
   },
   {
@@ -11930,7 +11930,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 15.924094,
+   "raw": 15.9240944044,
    "text": "15.92×"
   },
   {
@@ -11942,7 +11942,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.314,
+   "raw": 0.3137585466,
    "text": "0.314"
   },
   {
@@ -12002,7 +12002,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 2,
-   "raw": 27.713396,
+   "raw": 27.7133956386,
    "text": "27.71×"
   },
   {
@@ -12026,7 +12026,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 11.992573,
+   "raw": 11.9925729442,
    "text": "11.99×"
   },
   {
@@ -12038,7 +12038,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.472,
+   "raw": 0.4722029341,
    "text": "0.472"
   },
   {
@@ -12098,7 +12098,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 2,
-   "raw": 18.198759,
+   "raw": 18.1987586513,
    "text": "18.20×"
   },
   {
@@ -12122,7 +12122,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 7.875251,
+   "raw": 7.87525078,
    "text": "7.88×"
   },
   {
@@ -12134,7 +12134,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.391,
+   "raw": 0.3909274328,
    "text": "0.391"
   },
   {
@@ -12194,7 +12194,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 2,
-   "raw": 17.421424,
+   "raw": 17.4214236999,
    "text": "17.42×"
   },
   {
@@ -12218,7 +12218,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 13.968303,
+   "raw": 13.9683029423,
    "text": "13.97×"
   },
   {
@@ -12230,7 +12230,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.411,
+   "raw": 0.4107347256,
    "text": "0.411"
   },
   {
@@ -12290,7 +12290,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 2,
-   "raw": 16.865844,
+   "raw": 16.8658436214,
    "text": "16.87×"
   },
   {
@@ -12314,7 +12314,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 13.449097,
+   "raw": 13.4490969725,
    "text": "13.45×"
   },
   {
@@ -12326,7 +12326,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.397,
+   "raw": 0.3965046564,
    "text": "0.397"
   },
   {
@@ -12386,7 +12386,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 2,
-   "raw": 16.172744,
+   "raw": 16.1727442667,
    "text": "16.17×"
   },
   {
@@ -12410,7 +12410,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 7.006285,
+   "raw": 7.0062849062,
    "text": "7.01×"
   },
   {
@@ -12422,7 +12422,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.323,
+   "raw": 0.323217668,
    "text": "0.323"
   },
   {
@@ -12482,7 +12482,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 2,
-   "raw": 14.547419,
+   "raw": 14.5474193677,
    "text": "14.55×"
   },
   {
@@ -12506,7 +12506,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 6.295186,
+   "raw": 6.2951862772,
    "text": "6.30×"
   },
   {
@@ -12518,7 +12518,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.282,
+   "raw": 0.2819068261,
    "text": "0.282"
   },
   {
@@ -12578,7 +12578,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 2,
-   "raw": 14.021961,
+   "raw": 14.0219612006,
    "text": "14.02×"
   },
   {
@@ -12602,7 +12602,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 6.067802,
+   "raw": 6.0678018209,
    "text": "6.07×"
   },
   {
@@ -12614,7 +12614,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.298,
+   "raw": 0.2981321094,
    "text": "0.298"
   },
   {
@@ -12674,7 +12674,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 2,
-   "raw": 13.235869,
+   "raw": 13.2358692717,
    "text": "13.24×"
   },
   {
@@ -12698,7 +12698,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 5.727632,
+   "raw": 5.7276318568,
    "text": "5.73×"
   },
   {
@@ -12710,7 +12710,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.314,
+   "raw": 0.313788345,
    "text": "0.314"
   },
   {
@@ -12770,7 +12770,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 2,
-   "raw": 12.181184,
+   "raw": 12.1811841708,
    "text": "12.18×"
   },
   {
@@ -12794,7 +12794,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 5.271232,
+   "raw": 5.2712320648,
    "text": "5.27×"
   },
   {
@@ -12806,7 +12806,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.41,
+   "raw": 0.4098631486,
    "text": "0.410"
   },
   {
@@ -12890,7 +12890,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 5.012809,
+   "raw": 5.0128092132,
    "text": "5.01×"
   },
   {
@@ -12902,7 +12902,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.523,
+   "raw": 0.522813527,
    "text": "0.523"
   },
   {
@@ -12962,7 +12962,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 2,
-   "raw": 11.076672,
+   "raw": 11.0766724171,
    "text": "11.08×"
   },
   {
@@ -12986,7 +12986,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 4.793271,
+   "raw": 4.7932705062,
    "text": "4.79×"
   },
   {
@@ -12998,7 +12998,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.259,
+   "raw": 0.2588236415,
    "text": "0.259"
   },
   {
@@ -13058,7 +13058,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 2,
-   "raw": 10.888619,
+   "raw": 10.8886188771,
    "text": "10.89×"
   },
   {
@@ -13082,7 +13082,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 4.711893,
+   "raw": 4.7118930444,
    "text": "4.71×"
   },
   {
@@ -13094,7 +13094,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.281,
+   "raw": 0.2809777903,
    "text": "0.281"
   },
   {
@@ -13154,7 +13154,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 2,
-   "raw": 10.323513,
+   "raw": 10.3235126402,
    "text": "10.32×"
   },
   {
@@ -13178,7 +13178,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 4.467351,
+   "raw": 4.4673514568,
    "text": "4.47×"
   },
   {
@@ -13190,7 +13190,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.195,
+   "raw": 0.1951045227,
    "text": "0.195"
   },
   {
@@ -13250,7 +13250,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 2,
-   "raw": 9.498426,
+   "raw": 9.4984261667,
    "text": "9.50×"
   },
   {
@@ -13274,7 +13274,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 4.110307,
+   "raw": 4.110307165,
    "text": "4.11×"
   },
   {
@@ -13286,7 +13286,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.315,
+   "raw": 0.3145301486,
    "text": "0.315"
   },
   {
@@ -13346,7 +13346,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 2,
-   "raw": 8.830682,
+   "raw": 8.8306815017,
    "text": "8.83×"
   },
   {
@@ -13370,7 +13370,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 3.82135,
+   "raw": 3.8213502754,
    "text": "3.82×"
   },
   {
@@ -13382,7 +13382,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.257,
+   "raw": 0.2570378145,
    "text": "0.257"
   },
   {
@@ -13442,7 +13442,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 2,
-   "raw": 7.682194,
+   "raw": 7.6821938392,
    "text": "7.68×"
   },
   {
@@ -13466,7 +13466,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 3.324359,
+   "raw": 3.3243587754,
    "text": "3.32×"
   },
   {
@@ -13478,7 +13478,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.28,
+   "raw": 0.2802808527,
    "text": "0.280"
   },
   {
@@ -13538,7 +13538,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 2,
-   "raw": 6.965262,
+   "raw": 6.9652618496,
    "text": "6.97×"
   },
   {
@@ -13562,7 +13562,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 3.014117,
+   "raw": 3.0141167793,
    "text": "3.01×"
   },
   {
@@ -13574,7 +13574,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.271,
+   "raw": 0.2706170634,
    "text": "0.271"
   },
   {
@@ -13666,7 +13666,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 2,
-   "raw": 6.960114,
+   "raw": 6.9601139601,
    "text": "6.96×"
   },
   {
@@ -13690,7 +13690,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 3.011889,
+   "raw": 3.0118891043,
    "text": "3.01×"
   },
   {
@@ -13702,7 +13702,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.267,
+   "raw": 0.2668793331,
    "text": "0.267"
   },
   {
@@ -13762,7 +13762,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 2,
-   "raw": 6.462299,
+   "raw": 6.4622991347,
    "text": "6.46×"
   },
   {
@@ -13786,7 +13786,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 2.796467,
+   "raw": 2.7964669062,
    "text": "2.80×"
   },
   {
@@ -13798,7 +13798,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.188,
+   "raw": 0.1878271658,
    "text": "0.188"
   },
   {
@@ -13841,102 +13841,6 @@
    "slide": 37,
    "ds": "ai_names",
    "where": {
-    "ticker": "GEV"
-   },
-   "field": "bucket",
-   "kind": "text",
-   "d": null,
-   "raw": "Power/DC infra",
-   "text": "Power/DC infra"
-  },
-  {
-   "slide": 37,
-   "ds": "ai_names",
-   "where": {
-    "ticker": "GEV"
-   },
-   "field": "multiple_now",
-   "kind": "mult",
-   "d": 2,
-   "raw": 5.982247,
-   "text": "5.98×"
-  },
-  {
-   "slide": 37,
-   "ds": "ai_names",
-   "where": {
-    "ticker": "GEV"
-   },
-   "field": "drawdown_pct",
-   "kind": "pct",
-   "d": null,
-   "raw": -33.2,
-   "text": "−33.2%"
-  },
-  {
-   "slide": 37,
-   "ds": "ai_names",
-   "where": {
-    "ticker": "GEV"
-   },
-   "field": "vs_nasdaq",
-   "kind": "mult",
-   "d": 2,
-   "raw": 4.056182,
-   "text": "4.06×"
-  },
-  {
-   "slide": 37,
-   "ds": "ai_names",
-   "where": {
-    "ticker": "GEV"
-   },
-   "field": "fit_rmse",
-   "kind": "rmse",
-   "d": null,
-   "raw": 0.175,
-   "text": "0.175"
-  },
-  {
-   "slide": 37,
-   "ds": "ai_names",
-   "where": {
-    "ticker": "GEV"
-   },
-   "field": "fit_corr",
-   "kind": "num",
-   "d": 2,
-   "raw": 0.96,
-   "text": "0.96"
-  },
-  {
-   "slide": 37,
-   "ds": "ai_names",
-   "where": {
-    "ticker": "GEV"
-   },
-   "field": "you_are_here",
-   "kind": "date",
-   "d": null,
-   "raw": "1998-03-27",
-   "text": "Mar 27, 1998"
-  },
-  {
-   "slide": 37,
-   "ds": "ai_names",
-   "where": {
-    "ticker": "GEV"
-   },
-   "field": "weeks_to_analog_peak",
-   "kind": "weeks",
-   "d": null,
-   "raw": 101,
-   "text": "101"
-  },
-  {
-   "slide": 37,
-   "ds": "ai_names",
-   "where": {
     "ticker": "AVGO"
    },
    "field": "bucket",
@@ -13954,7 +13858,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 2,
-   "raw": 5.672741,
+   "raw": 5.6727414018,
    "text": "5.67×"
   },
   {
@@ -13978,7 +13882,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 2.454797,
+   "raw": 2.4547971653,
    "text": "2.45×"
   },
   {
@@ -13990,7 +13894,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.2,
+   "raw": 0.1995283783,
    "text": "0.200"
   },
   {
@@ -14028,6 +13932,102 @@
    "d": null,
    "raw": 68,
    "text": "68"
+  },
+  {
+   "slide": 37,
+   "ds": "ai_names",
+   "where": {
+    "ticker": "GEV"
+   },
+   "field": "bucket",
+   "kind": "text",
+   "d": null,
+   "raw": "Power/DC infra",
+   "text": "Power/DC infra"
+  },
+  {
+   "slide": 37,
+   "ds": "ai_names",
+   "where": {
+    "ticker": "GEV"
+   },
+   "field": "multiple_now",
+   "kind": "mult",
+   "d": 2,
+   "raw": 5.608357,
+   "text": "5.61×"
+  },
+  {
+   "slide": 37,
+   "ds": "ai_names",
+   "where": {
+    "ticker": "GEV"
+   },
+   "field": "drawdown_pct",
+   "kind": "pct",
+   "d": null,
+   "raw": -33.2,
+   "text": "−33.2%"
+  },
+  {
+   "slide": 37,
+   "ds": "ai_names",
+   "where": {
+    "ticker": "GEV"
+   },
+   "field": "vs_nasdaq",
+   "kind": "mult",
+   "d": 2,
+   "raw": 3.7657863179,
+   "text": "3.77×"
+  },
+  {
+   "slide": 37,
+   "ds": "ai_names",
+   "where": {
+    "ticker": "GEV"
+   },
+   "field": "fit_rmse",
+   "kind": "rmse",
+   "d": null,
+   "raw": 0.211527941,
+   "text": "0.212"
+  },
+  {
+   "slide": 37,
+   "ds": "ai_names",
+   "where": {
+    "ticker": "GEV"
+   },
+   "field": "fit_corr",
+   "kind": "num",
+   "d": 2,
+   "raw": 0.96,
+   "text": "0.96"
+  },
+  {
+   "slide": 37,
+   "ds": "ai_names",
+   "where": {
+    "ticker": "GEV"
+   },
+   "field": "you_are_here",
+   "kind": "date",
+   "d": null,
+   "raw": "1998-03-20",
+   "text": "Mar 20, 1998"
+  },
+  {
+   "slide": 37,
+   "ds": "ai_names",
+   "where": {
+    "ticker": "GEV"
+   },
+   "field": "weeks_to_analog_peak",
+   "kind": "weeks",
+   "d": null,
+   "raw": 102,
+   "text": "102"
   },
   {
    "slide": 37,
@@ -14074,7 +14074,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 2.407092,
+   "raw": 2.4070917859,
    "text": "2.41×"
   },
   {
@@ -14086,7 +14086,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.302,
+   "raw": 0.3019091006,
    "text": "0.302"
   },
   {
@@ -14146,7 +14146,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 2,
-   "raw": 5.453315,
+   "raw": 5.4533152217,
    "text": "5.45×"
   },
   {
@@ -14170,7 +14170,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 2.359844,
+   "raw": 2.3598436452,
    "text": "2.36×"
   },
   {
@@ -14182,7 +14182,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.308,
+   "raw": 0.3076324088,
    "text": "0.308"
   },
   {
@@ -14242,7 +14242,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 2,
-   "raw": 5.406547,
+   "raw": 5.4065470996,
    "text": "5.41×"
   },
   {
@@ -14266,7 +14266,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 2.339605,
+   "raw": 2.3396054137,
    "text": "2.34×"
   },
   {
@@ -14278,7 +14278,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.191,
+   "raw": 0.1906740619,
    "text": "0.191"
   },
   {
@@ -14338,7 +14338,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 2,
-   "raw": 5.199435,
+   "raw": 5.1994350175,
    "text": "5.20×"
   },
   {
@@ -14362,7 +14362,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 2.249981,
+   "raw": 2.2499806422,
    "text": "2.25×"
   },
   {
@@ -14374,7 +14374,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.264,
+   "raw": 0.2637502763,
    "text": "0.264"
   },
   {
@@ -14458,7 +14458,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 3.895913,
+   "raw": 3.8959134922,
    "text": "3.90×"
   },
   {
@@ -14470,7 +14470,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.308,
+   "raw": 0.3075439061,
    "text": "0.308"
   },
   {
@@ -14530,7 +14530,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 2,
-   "raw": 4.811518,
+   "raw": 4.8115183246,
    "text": "4.81×"
   },
   {
@@ -14554,7 +14554,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 2.082115,
+   "raw": 2.0821152786,
    "text": "2.08×"
   },
   {
@@ -14566,7 +14566,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.209,
+   "raw": 0.2086629588,
    "text": "0.209"
   },
   {
@@ -14626,7 +14626,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 2,
-   "raw": 4.675232,
+   "raw": 4.6752319772,
    "text": "4.68×"
   },
   {
@@ -14650,7 +14650,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 2.023139,
+   "raw": 2.023139324,
    "text": "2.02×"
   },
   {
@@ -14662,7 +14662,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.219,
+   "raw": 0.2193338771,
    "text": "0.219"
   },
   {
@@ -14722,7 +14722,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 2,
-   "raw": 4.595438,
+   "raw": 4.5954384561,
    "text": "4.60×"
   },
   {
@@ -14746,7 +14746,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 1.98861,
+   "raw": 1.9886098266,
    "text": "1.99×"
   },
   {
@@ -14758,7 +14758,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.232,
+   "raw": 0.2317867233,
    "text": "0.232"
   },
   {
@@ -14818,7 +14818,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 2,
-   "raw": 4.101242,
+   "raw": 4.1012419006,
    "text": "4.10×"
   },
   {
@@ -14842,7 +14842,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 1.774753,
+   "raw": 1.7747533827,
    "text": "1.77×"
   },
   {
@@ -14854,7 +14854,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.292,
+   "raw": 0.2924964785,
    "text": "0.292"
   },
   {
@@ -14914,7 +14914,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 2,
-   "raw": 3.863088,
+   "raw": 3.8630875527,
    "text": "3.86×"
   },
   {
@@ -14938,7 +14938,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 1.671696,
+   "raw": 1.6716955176,
    "text": "1.67×"
   },
   {
@@ -14950,7 +14950,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.234,
+   "raw": 0.2343337952,
    "text": "0.234"
   },
   {
@@ -15010,7 +15010,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 2,
-   "raw": 3.535692,
+   "raw": 3.5356919224,
    "text": "3.54×"
   },
   {
@@ -15034,7 +15034,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 1.53002,
+   "raw": 1.5300197724,
    "text": "1.53×"
   },
   {
@@ -15046,7 +15046,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.255,
+   "raw": 0.2546474838,
    "text": "0.255"
   },
   {
@@ -15106,7 +15106,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 2,
-   "raw": 3.480552,
+   "raw": 3.4805523258,
    "text": "3.48×"
   },
   {
@@ -15130,7 +15130,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 1.506159,
+   "raw": 1.5061589059,
    "text": "1.51×"
   },
   {
@@ -15142,7 +15142,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.288,
+   "raw": 0.2880266225,
    "text": "0.288"
   },
   {
@@ -15202,7 +15202,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 2,
-   "raw": 3.304994,
+   "raw": 3.3049942736,
    "text": "3.30×"
   },
   {
@@ -15226,7 +15226,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 1.431775,
+   "raw": 1.4317750354,
    "text": "1.43×"
   },
   {
@@ -15238,7 +15238,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.374,
+   "raw": 0.3737236526,
    "text": "0.374"
   },
   {
@@ -15298,7 +15298,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 2,
-   "raw": 3.302526,
+   "raw": 3.3025262888,
    "text": "3.30×"
   },
   {
@@ -15322,7 +15322,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 1.429121,
+   "raw": 1.4291207016,
    "text": "1.43×"
   },
   {
@@ -15334,7 +15334,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.276,
+   "raw": 0.2759457443,
    "text": "0.276"
   },
   {
@@ -15426,7 +15426,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 2,
-   "raw": 3.2473,
+   "raw": 3.2472995325,
    "text": "3.25×"
   },
   {
@@ -15450,7 +15450,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 2.197745,
+   "raw": 2.1977451992,
    "text": "2.20×"
   },
   {
@@ -15462,7 +15462,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.277,
+   "raw": 0.2772369656,
    "text": "0.277"
   },
   {
@@ -15522,7 +15522,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 2,
-   "raw": 3.234614,
+   "raw": 3.2346141902,
    "text": "3.23×"
   },
   {
@@ -15546,7 +15546,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 1.399733,
+   "raw": 1.3997327187,
    "text": "1.40×"
   },
   {
@@ -15558,7 +15558,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.295,
+   "raw": 0.2949040422,
    "text": "0.295"
   },
   {
@@ -15642,7 +15642,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 1.311189,
+   "raw": 1.311188874,
    "text": "1.31×"
   },
   {
@@ -15654,7 +15654,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.181,
+   "raw": 0.1806959997,
    "text": "0.181"
   },
   {
@@ -15714,7 +15714,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 2,
-   "raw": 2.98782,
+   "raw": 2.987819732,
    "text": "2.99×"
   },
   {
@@ -15738,7 +15738,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 1.292936,
+   "raw": 1.2929359703,
    "text": "1.29×"
   },
   {
@@ -15750,7 +15750,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.562,
+   "raw": 0.562485671,
    "text": "0.562"
   },
   {
@@ -15810,7 +15810,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 2,
-   "raw": 2.89599,
+   "raw": 2.8959899749,
    "text": "2.90×"
   },
   {
@@ -15834,7 +15834,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 1.253198,
+   "raw": 1.2531979651,
    "text": "1.25×"
   },
   {
@@ -15846,7 +15846,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.263,
+   "raw": 0.2631655554,
    "text": "0.263"
   },
   {
@@ -15906,7 +15906,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 2,
-   "raw": 2.877276,
+   "raw": 2.877276418,
    "text": "2.88×"
   },
   {
@@ -15930,7 +15930,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 1.2451,
+   "raw": 1.2450999428,
    "text": "1.25×"
   },
   {
@@ -15942,7 +15942,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.362,
+   "raw": 0.3617192011,
    "text": "0.362"
   },
   {
@@ -16002,7 +16002,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 2,
-   "raw": 2.719858,
+   "raw": 2.719857505,
    "text": "2.72×"
   },
   {
@@ -16026,7 +16026,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 1.176979,
+   "raw": 1.1769791747,
    "text": "1.18×"
   },
   {
@@ -16038,7 +16038,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.3,
+   "raw": 0.3001092691,
    "text": "0.300"
   },
   {
@@ -16098,7 +16098,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 2,
-   "raw": 2.697195,
+   "raw": 2.6971953062,
    "text": "2.70×"
   },
   {
@@ -16122,7 +16122,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 1.167172,
+   "raw": 1.1671724345,
    "text": "1.17×"
   },
   {
@@ -16134,7 +16134,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.343,
+   "raw": 0.3428692138,
    "text": "0.343"
   },
   {
@@ -16194,7 +16194,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 2,
-   "raw": 2.537978,
+   "raw": 2.5379776694,
    "text": "2.54×"
   },
   {
@@ -16218,7 +16218,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 1.461294,
+   "raw": 1.4612943285,
    "text": "1.46×"
   },
   {
@@ -16230,7 +16230,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.261,
+   "raw": 0.2606474809,
    "text": "0.261"
   },
   {
@@ -16290,7 +16290,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 2,
-   "raw": 2.520122,
+   "raw": 2.5201216659,
    "text": "2.52×"
   },
   {
@@ -16314,7 +16314,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 1.090546,
+   "raw": 1.0905463661,
    "text": "1.09×"
   },
   {
@@ -16326,7 +16326,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.321,
+   "raw": 0.3210605059,
    "text": "0.321"
   },
   {
@@ -16386,7 +16386,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 2,
-   "raw": 2.421944,
+   "raw": 2.4219435058,
    "text": "2.42×"
   },
   {
@@ -16410,7 +16410,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 1.048061,
+   "raw": 1.0480611809,
    "text": "1.05×"
   },
   {
@@ -16422,7 +16422,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.306,
+   "raw": 0.3060522919,
    "text": "0.306"
   },
   {
@@ -16482,7 +16482,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 2,
-   "raw": 2.184008,
+   "raw": 2.1840076457,
    "text": "2.18×"
   },
   {
@@ -16506,7 +16506,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 0.945098,
+   "raw": 0.9450978633,
    "text": "0.95×"
   },
   {
@@ -16518,7 +16518,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.192,
+   "raw": 0.1922690667,
    "text": "0.192"
   },
   {
@@ -16578,7 +16578,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 2,
-   "raw": 2.080478,
+   "raw": 2.0804777377,
    "text": "2.08×"
   },
   {
@@ -16602,7 +16602,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 0.900297,
+   "raw": 0.9002967862,
    "text": "0.90×"
   },
   {
@@ -16614,7 +16614,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.259,
+   "raw": 0.2591503108,
    "text": "0.259"
   },
   {
@@ -16674,7 +16674,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 2,
-   "raw": 1.876407,
+   "raw": 1.8764072272,
    "text": "1.88×"
   },
   {
@@ -16698,7 +16698,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 0.811988,
+   "raw": 0.811988211,
    "text": "0.81×"
   },
   {
@@ -16710,7 +16710,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.151,
+   "raw": 0.1513233876,
    "text": "0.151"
   },
   {
@@ -16770,7 +16770,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 2,
-   "raw": 1.854906,
+   "raw": 1.8549058802,
    "text": "1.85×"
   },
   {
@@ -16794,7 +16794,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 0.802684,
+   "raw": 0.8026838127,
    "text": "0.80×"
   },
   {
@@ -16806,7 +16806,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.37,
+   "raw": 0.3702735476,
    "text": "0.370"
   },
   {
@@ -16890,7 +16890,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 0.858386,
+   "raw": 0.8583864556,
    "text": "0.86×"
   },
   {
@@ -16902,7 +16902,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.306,
+   "raw": 0.3055268346,
    "text": "0.306"
   },
   {
@@ -16962,7 +16962,7 @@
    "field": "multiple_now",
    "kind": "mult",
    "d": 2,
-   "raw": 1.193051,
+   "raw": 1.1930511378,
    "text": "1.19×"
   },
   {
@@ -16986,7 +16986,7 @@
    "field": "vs_nasdaq",
    "kind": "mult",
    "d": 2,
-   "raw": 0.516276,
+   "raw": 0.5162757023,
    "text": "0.52×"
   },
   {
@@ -16998,7 +16998,7 @@
    "field": "fit_rmse",
    "kind": "rmse",
    "d": null,
-   "raw": 0.229,
+   "raw": 0.2288343871,
    "text": "0.229"
   },
   {
@@ -17046,7 +17046,7 @@
    "field": "fit_csco",
    "kind": "rmse",
    "d": null,
-   "raw": 0.505,
+   "raw": 0.5046096819,
    "text": "0.505"
   },
   {
@@ -17058,7 +17058,7 @@
    "field": "fit_yhoo",
    "kind": "rmse",
    "d": null,
-   "raw": 0.764,
+   "raw": 0.7637035658,
    "text": "0.764"
   },
   {
@@ -17070,7 +17070,7 @@
    "field": "fit_qcom",
    "kind": "rmse",
    "d": null,
-   "raw": 0.557,
+   "raw": 0.5574819798,
    "text": "0.557"
   },
   {
@@ -17082,7 +17082,7 @@
    "field": "fit_sunw",
    "kind": "rmse",
    "d": null,
-   "raw": 0.675,
+   "raw": 0.6753527574,
    "text": "0.675"
   },
   {
@@ -17094,7 +17094,7 @@
    "field": "fit_jdsu",
    "kind": "rmse",
    "d": null,
-   "raw": 0.315,
+   "raw": 0.3145301486,
    "text": "0.315"
   },
   {
@@ -17106,7 +17106,7 @@
    "field": "fit_csco",
    "kind": "rmse",
    "d": null,
-   "raw": 0.377,
+   "raw": 0.3767446432,
    "text": "0.377"
   },
   {
@@ -17118,7 +17118,7 @@
    "field": "fit_yhoo",
    "kind": "rmse",
    "d": null,
-   "raw": 1.071,
+   "raw": 1.0708865914,
    "text": "1.071"
   },
   {
@@ -17130,7 +17130,7 @@
    "field": "fit_qcom",
    "kind": "rmse",
    "d": null,
-   "raw": 0.33,
+   "raw": 0.3304080379,
    "text": "0.330"
   },
   {
@@ -17142,7 +17142,7 @@
    "field": "fit_sunw",
    "kind": "rmse",
    "d": null,
-   "raw": 0.282,
+   "raw": 0.2819068261,
    "text": "0.282"
   },
   {
@@ -17154,7 +17154,7 @@
    "field": "fit_jdsu",
    "kind": "rmse",
    "d": null,
-   "raw": 0.464,
+   "raw": 0.464273597,
    "text": "0.464"
   },
   {
@@ -17166,7 +17166,7 @@
    "field": "fit_csco",
    "kind": "rmse",
    "d": null,
-   "raw": 0.385,
+   "raw": 0.3853113321,
    "text": "0.385"
   },
   {
@@ -17178,7 +17178,7 @@
    "field": "fit_yhoo",
    "kind": "rmse",
    "d": null,
-   "raw": 0.933,
+   "raw": 0.9329571733,
    "text": "0.933"
   },
   {
@@ -17190,7 +17190,7 @@
    "field": "fit_qcom",
    "kind": "rmse",
    "d": null,
-   "raw": 0.384,
+   "raw": 0.3838337749,
    "text": "0.384"
   },
   {
@@ -17202,7 +17202,7 @@
    "field": "fit_sunw",
    "kind": "rmse",
    "d": null,
-   "raw": 0.323,
+   "raw": 0.323217668,
    "text": "0.323"
   },
   {
@@ -17214,7 +17214,7 @@
    "field": "fit_jdsu",
    "kind": "rmse",
    "d": null,
-   "raw": 0.368,
+   "raw": 0.3682708609,
    "text": "0.368"
   },
   {
@@ -17226,7 +17226,7 @@
    "field": "fit_csco",
    "kind": "rmse",
    "d": null,
-   "raw": 0.394,
+   "raw": 0.3941705957,
    "text": "0.394"
   },
   {
@@ -17238,7 +17238,7 @@
    "field": "fit_yhoo",
    "kind": "rmse",
    "d": null,
-   "raw": 0.964,
+   "raw": 0.9635674569,
    "text": "0.964"
   },
   {
@@ -17250,7 +17250,7 @@
    "field": "fit_qcom",
    "kind": "rmse",
    "d": null,
-   "raw": 0.323,
+   "raw": 0.3232586459,
    "text": "0.323"
   },
   {
@@ -17262,7 +17262,7 @@
    "field": "fit_sunw",
    "kind": "rmse",
    "d": null,
-   "raw": 0.314,
+   "raw": 0.313788345,
    "text": "0.314"
   },
   {
@@ -17274,7 +17274,7 @@
    "field": "fit_jdsu",
    "kind": "rmse",
    "d": null,
-   "raw": 0.42,
+   "raw": 0.4200782472,
    "text": "0.420"
   },
   {
@@ -17286,7 +17286,7 @@
    "field": "fit_csco",
    "kind": "rmse",
    "d": null,
-   "raw": 0.301,
+   "raw": 0.3006015747,
    "text": "0.301"
   },
   {
@@ -17298,7 +17298,7 @@
    "field": "fit_yhoo",
    "kind": "rmse",
    "d": null,
-   "raw": 1.067,
+   "raw": 1.0671335782,
    "text": "1.067"
   },
   {
@@ -17310,7 +17310,7 @@
    "field": "fit_qcom",
    "kind": "rmse",
    "d": null,
-   "raw": 0.328,
+   "raw": 0.3282210231,
    "text": "0.328"
   },
   {
@@ -17322,7 +17322,7 @@
    "field": "fit_sunw",
    "kind": "rmse",
    "d": null,
-   "raw": 0.195,
+   "raw": 0.1951045227,
    "text": "0.195"
   },
   {
@@ -17334,7 +17334,7 @@
    "field": "fit_jdsu",
    "kind": "rmse",
    "d": null,
-   "raw": 0.463,
+   "raw": 0.4632090313,
    "text": "0.463"
   },
   {
@@ -17346,7 +17346,7 @@
    "field": "fit_csco",
    "kind": "rmse",
    "d": null,
-   "raw": 1.324,
+   "raw": 1.3237008989,
    "text": "1.324"
   },
   {
@@ -17358,7 +17358,7 @@
    "field": "fit_yhoo",
    "kind": "rmse",
    "d": null,
-   "raw": 0.665,
+   "raw": 0.6651011877,
    "text": "0.665"
   },
   {
@@ -17370,7 +17370,7 @@
    "field": "fit_qcom",
    "kind": "rmse",
    "d": null,
-   "raw": 0.397,
+   "raw": 0.3965046564,
    "text": "0.397"
   },
   {
@@ -17382,7 +17382,7 @@
    "field": "fit_sunw",
    "kind": "rmse",
    "d": null,
-   "raw": 1.039,
+   "raw": 1.0385135336,
    "text": "1.039"
   },
   {
@@ -17394,7 +17394,7 @@
    "field": "fit_jdsu",
    "kind": "rmse",
    "d": null,
-   "raw": 0.6,
+   "raw": 0.5997628681,
    "text": "0.600"
   },
   {
@@ -17406,7 +17406,7 @@
    "field": "fit_csco",
    "kind": "rmse",
    "d": null,
-   "raw": 0.521,
+   "raw": 0.5207437255,
    "text": "0.521"
   },
   {
@@ -17418,7 +17418,7 @@
    "field": "fit_yhoo",
    "kind": "rmse",
    "d": null,
-   "raw": 1.3,
+   "raw": 1.2996811089,
    "text": "1.300"
   },
   {
@@ -17430,7 +17430,7 @@
    "field": "fit_qcom",
    "kind": "rmse",
    "d": null,
-   "raw": 0.374,
+   "raw": 0.3737236526,
    "text": "0.374"
   },
   {
@@ -17442,7 +17442,7 @@
    "field": "fit_sunw",
    "kind": "rmse",
    "d": null,
-   "raw": 0.395,
+   "raw": 0.3951190035,
    "text": "0.395"
   },
   {
@@ -17454,7 +17454,7 @@
    "field": "fit_jdsu",
    "kind": "rmse",
    "d": null,
-   "raw": 1.021,
+   "raw": 1.0210957655,
    "text": "1.021"
   },
   {
@@ -17466,7 +17466,7 @@
    "field": "fit_csco",
    "kind": "rmse",
    "d": null,
-   "raw": 1.131,
+   "raw": 1.131441811,
    "text": "1.131"
   },
   {
@@ -17478,7 +17478,7 @@
    "field": "fit_yhoo",
    "kind": "rmse",
    "d": null,
-   "raw": 0.449,
+   "raw": 0.4494149502,
    "text": "0.449"
   },
   {
@@ -17490,7 +17490,7 @@
    "field": "fit_qcom",
    "kind": "rmse",
    "d": null,
-   "raw": 0.454,
+   "raw": 0.4542505134,
    "text": "0.454"
   },
   {
@@ -17502,7 +17502,7 @@
    "field": "fit_sunw",
    "kind": "rmse",
    "d": null,
-   "raw": 0.828,
+   "raw": 0.8283080668,
    "text": "0.828"
   },
   {
@@ -17514,7 +17514,7 @@
    "field": "fit_jdsu",
    "kind": "rmse",
    "d": null,
-   "raw": 0.411,
+   "raw": 0.4107347256,
    "text": "0.411"
   },
   {
@@ -18350,8 +18350,8 @@
    "field": "revenue_growth_pct",
    "kind": "pct",
    "d": 0,
-   "raw": 136,
-   "text": "+136%"
+   "raw": 137,
+   "text": "+137%"
   },
   {
    "slide": 40,
@@ -18398,8 +18398,8 @@
    "field": "revenue_growth_pct",
    "kind": "pct",
    "d": 0,
-   "raw": 82,
-   "text": "+82%"
+   "raw": 83,
+   "text": "+83%"
   },
   {
    "slide": 40,
@@ -18784,9 +18784,9 @@
     "AMD",
     "6669.TW",
     "VST",
-    "GEV",
     "AVGO",
     "MRVL",
+    "GEV",
     "GLW",
     "KLAC",
     "ALAB",

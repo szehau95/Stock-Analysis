@@ -238,11 +238,15 @@
     ], (r) => enc(r.id));
   });
 
+  // Left out, as in the deck: Yahoo's forward P/Es for SK Hynix and Samsung mix units in the won earnings
+  // estimates, and its P/S for the TSMC ADR divides a US-dollar market value by Taiwan-dollar sales.
+  const LEFT_OUT = { pe_fwd: ['000660.KS', '005930.KS'], ps_ttm: ['TSM'] };
+  const valCol = (f) => ({ cls: 'num', node: (r, td) => { td.textContent = (LEFT_OUT[f] || []).includes(r.ticker) ? 'left out' : F.pe(r[f]); } });
   dash.draw('valuation_table', (tb) => {
     if (!S.gate(tb, ['valuation_now'], 'table')) return;
     S.fill(tb, S.rows('valuation_now'), [
-      { f: 'short' }, { f: 'pe_ttm', fmt: 'pe', cls: 'num' }, { f: 'pe_fwd', fmt: 'pe', cls: 'num' },
-      { f: 'ps_ttm', fmt: 'pe', cls: 'num' }, { f: 'revenue_growth_pct', fmt: 'pct0', cls: 'num' },
+      { f: 'short' }, valCol('pe_ttm'), valCol('pe_fwd'),
+      valCol('ps_ttm'), { f: 'revenue_growth_pct', fmt: 'pct0', cls: 'num' },
     ], (r) => enc(r.ticker), (r) => (FOCUS.includes(r.ticker) ? 'dva-focus' : ''));
   });
 
