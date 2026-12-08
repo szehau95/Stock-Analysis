@@ -63,6 +63,11 @@ CONTEXT = [
 ]
 
 
+# Multiples are kept to 6 decimals: pages show them at 0 to 2, and rounding a value already rounded to 2
+# can land on a half (14.55) and flip the last digit shown (14.5474 shows as 14.5, not 14.6).
+MX = 6
+
+
 def r(x, nd):
     if x is None or (isinstance(x, float) and (math.isnan(x) or math.isinf(x))):
         return None
@@ -122,16 +127,16 @@ def main() -> None:
         t = dlab(x["ticker"])
         rows.append({"ticker": t, "company": x["name"], "focus": bool(x["focus"]), "start": day(x["start"]),
                      "peak_date": day(x["peak_date"]), "months_to_peak": r(x["months_to_peak"], 1),
-                     "peak_multiple": r(x["multiple_to_peak"], 2), "nasdaq_multiple": r(x["nasdaq_multiple"], 2),
-                     "spx_multiple": r(x["spx_multiple"], 2), "vs_nasdaq": r(x["vs_nasdaq"], 2), "vs_spx": r(x["vs_spx"], 2),
+                     "peak_multiple": r(x["multiple_to_peak"], MX), "nasdaq_multiple": r(x["nasdaq_multiple"], MX),
+                     "spx_multiple": r(x["spx_multiple"], MX), "vs_nasdaq": r(x["vs_nasdaq"], MX), "vs_spx": r(x["vs_spx"], MX),
                      "trough_date": day(x["trough_date"]), "peak_to_trough_pct": pct(x["peak_to_trough"]),
-                     "end2003_multiple": r(x["end2003_vs_start"], 2)})
+                     "end2003_multiple": r(x["end2003_vs_start"], MX)})
     files["dotcom_winners"] = rows
 
     # 2. dotcom benchmarks
     files["dotcom_benchmarks"] = [
         {"index": IDX[k][0], "name": IDX[k][1], "start_level": r(v["start"], 2), "peak_date": v["peak_date"],
-         "peak_level": r(v["peak"], 2), "peak_multiple": r(v["multiple_to_peak"], 2), "trough_date": v["trough_date"],
+         "peak_level": r(v["peak"], 2), "peak_multiple": r(v["multiple_to_peak"], MX), "trough_date": v["trough_date"],
          "trough_level": r(v["trough"], 2), "peak_to_trough_pct": pct(v["peak_to_trough"])}
         for k, v in d["bench_dotcom"].items()]
 
@@ -152,9 +157,9 @@ def main() -> None:
         b = best[t]
         wk = b["weeks_to_dotcom_peak"]
         rows.append({"ticker": t, "name": AI[t][0], "short": short(t), "bucket": x["bucket"], "currency": x["currency"],
-                     "start": day(x["start"]), "multiple_now": r(x["multiple_now"], 2), "peak_date": day(x["peak_date"]),
-                     "peak_multiple": r(x["multiple_at_peak"], 2), "drawdown_pct": pct(x["drawdown_from_peak"]),
-                     "vs_nasdaq": r(x["vs_nasdaq"], 2), "vs_spx": r(x["vs_spx"], 2), "ytd_2026_pct": pct(x["ret_2026_ytd"]),
+                     "start": day(x["start"]), "multiple_now": r(x["multiple_now"], MX), "peak_date": day(x["peak_date"]),
+                     "peak_multiple": r(x["multiple_at_peak"], MX), "drawdown_pct": pct(x["drawdown_from_peak"]),
+                     "vs_nasdaq": r(x["vs_nasdaq"], MX), "vs_spx": r(x["vs_spx"], MX), "ytd_2026_pct": pct(x["ret_2026_ytd"]),
                      "best_analog": dlab(b["dotcom"]), "best_analog_name": DOT_NAMES[dlab(b["dotcom"])],
                      "fit_rmse": r(b["fit_rmse"], 3), "fit_corr": r(b["fit_corr"], 2), "same_start_rmse": r(b["start_aligned_rmse"], 3),
                      "window_start": day(b["fit_start"]), "you_are_here": day(b["you_are_here"]),
@@ -171,8 +176,8 @@ def main() -> None:
     for x in d["matches"]:
         rows.append({"ticker": x["ai"], "short": short(x["ai"]), "dotcom": dlab(x["dotcom"]),
                      "best": best[x["ai"]]["dotcom"] == x["dotcom"],
-                     "same_start_rmse": r(x["start_aligned_rmse"], 3), "ai_multiple_now": r(x["ai_multiple_now"], 2),
-                     "dotcom_multiple_same_week": r(x["dotcom_multiple_same_week"], 2),
+                     "same_start_rmse": r(x["start_aligned_rmse"], 3), "ai_multiple_now": r(x["ai_multiple_now"], MX),
+                     "dotcom_multiple_same_week": r(x["dotcom_multiple_same_week"], MX),
                      "fit_rmse": r(x["fit_rmse"], 3), "fit_corr": r(x["fit_corr"], 2),
                      "window_start": day(x["fit_start"]), "you_are_here": day(x["you_are_here"]),
                      "weeks_to_dotcom_peak": int(round(x["weeks_to_dotcom_peak"])),
@@ -207,10 +212,10 @@ def main() -> None:
         dot_s = s.loc["1994-12-30":"2001-12-31"]
         hit = dot_s[dot_s / dot_s.iloc[0] >= peak_mult]
         top = m["fits"][0]
-        now_rows.append({"index": code, "name": name, "multiple_now": r(ai_s.iloc[-1] / base, 2),
-                         "peak_multiple": r(peak_mult, 2), "peak_date": day(pk.date()),
+        now_rows.append({"index": code, "name": name, "multiple_now": r(ai_s.iloc[-1] / base, MX),
+                         "peak_multiple": r(peak_mult, MX), "peak_date": day(pk.date()),
                          "drawdown_pct": pct(ai_s.iloc[-1] / ai_s[pk] - 1),
-                         "dotcom_multiple_same_week": r(m["dotcom_multiple_same_week"], 2), "same_week_date": m["same_week_date"],
+                         "dotcom_multiple_same_week": r(m["dotcom_multiple_same_week"], MX), "same_week_date": m["same_week_date"],
                          "same_start_rmse": r(m["start_aligned_rmse"], 3),
                          "best_fit_end": top["end"], "best_fit_rmse": r(top["rmse"], 3),
                          "weeks_to_dotcom_peak": int(round((peak90 - pd.Timestamp(top["end"])).days / 7)),

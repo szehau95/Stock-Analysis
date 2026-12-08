@@ -1,0 +1,7 @@
+{
+  "name": "dotcom-vs-ai-deck",
+  "private": true,
+  "description": "Builds the dotcom-vs-AI PowerPoint deck from report/datasets",
+  "scripts": { "build": "node build_deck.js" },
+  "dependencies": { "pptxgenjs": "^3.12.0" }
+}

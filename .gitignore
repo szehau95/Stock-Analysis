@@ -6,3 +6,5 @@ __pycache__/
 dotcom_vs_ai/data/*_daily*.csv
 # Intermediate analysis dump (1.7 MB), rebuilt by dotcom_vs_ai/analyze.py.
 dotcom_vs_ai/output/report_data.json
+# The deck generator's npm packages (npm ci in dotcom_vs_ai/deck restores them).
+dotcom_vs_ai/deck/node_modules/
