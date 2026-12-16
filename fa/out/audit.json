@@ -1,0 +1,758 @@
+{
+ "as_of": "15/12/2026 close",
+ "accessed": "16/12/2026 (Asia/Kuala_Lumpur)",
+ "rerun_identical": [
+  {
+   "file": "out/m6_valuation.json",
+   "identical": true
+  },
+  {
+   "file": "out/m6_peers.csv",
+   "identical": true
+  },
+  {
+   "file": "out/m6_sensitivity.csv",
+   "identical": true
+  },
+  {
+   "file": "out/m6_hist_multiples.csv",
+   "identical": true
+  },
+  {
+   "file": "out/modules.json",
+   "identical": true
+  },
+  {
+   "file": "out/synthesis.json",
+   "identical": true
+  },
+  {
+   "file": "out/cover.md",
+   "identical": true
+  }
+ ],
+ "recompute": [
+  {
+   "item": "1D change (TV closes) vs cover",
+   "independent": 0.098580121703854,
+   "pipeline": 0.0986,
+   "diff_pct": 0.0002016054375861831,
+   "ok": true
+  },
+  {
+   "item": "Market cap $m",
+   "independent": 340064.89904,
+   "pipeline": 340064.89904,
+   "diff_pct": 0.0,
+   "ok": true
+  },
+  {
+   "item": "EV $m (debt+fin lease+pref-cash)",
+   "independent": 455646.89904,
+   "pipeline": 455646.89904,
+   "diff_pct": 0.0,
+   "ok": true
+  },
+  {
+   "item": "EV simple $m",
+   "independent": 440177.89904,
+   "pipeline": 440177.89904,
+   "diff_pct": 0.0,
+   "ok": true
+  },
+  {
+   "item": "LTM revenue $m",
+   "independent": 77808.0,
+   "pipeline": 77808.0,
+   "diff_pct": 0.0,
+   "ok": true
+  },
+  {
+   "item": "LTM FCF $m",
+   "independent": -43171.0,
+   "pipeline": -43171.0,
+   "diff_pct": 0.0,
+   "ok": true
+  },
+  {
+   "item": "LTM GAAP EPS",
+   "independent": 5.86,
+   "pipeline": 5.86,
+   "diff_pct": 0.0,
+   "ok": true
+  },
+  {
+   "item": "P/E GAAP LTM",
+   "independent": 18.484641638225252,
+   "pipeline": 18.484641638225252,
+   "diff_pct": 0.0,
+   "ok": true
+  },
+  {
+   "item": "EV/EBITDA LTM",
+   "independent": 11.711782522554941,
+   "pipeline": 11.711782522554941,
+   "diff_pct": 0.0,
+   "ok": true
+  },
+  {
+   "item": "EV/Sales LTM",
+   "independent": 5.856041782850093,
+   "pipeline": 5.856041782850093,
+   "diff_pct": 0.0,
+   "ok": true
+  },
+  {
+   "item": "FCF yield LTM",
+   "independent": -0.12694929738961983,
+   "pipeline": -0.12694929738961983,
+   "diff_pct": 0.0,
+   "ok": true
+  },
+  {
+   "item": "P/E FY27 guide floor",
+   "independent": 13.37283950617284,
+   "pipeline": 13.37283950617284,
+   "diff_pct": 0.0,
+   "ok": true
+  },
+  {
+   "item": "Dividend yield (4 x $0.50)",
+   "independent": 0.01846381093057607,
+   "pipeline": 0.01846381093057607,
+   "diff_pct": 0.0,
+   "ok": true
+  },
+  {
+   "item": "SI % shares out",
+   "independent": 0.016327479648485865,
+   "pipeline": 0.016327479648485865,
+   "diff_pct": 0.0,
+   "ok": true
+  },
+  {
+   "item": "Plan A R/R",
+   "independent": 1.954398929646978,
+   "pipeline": 1.954398929646978,
+   "diff_pct": 0.0,
+   "ok": true
+  },
+  {
+   "item": "Plan A max entry for R/R 1.5",
+   "independent": 106.64764958819167,
+   "pipeline": 106.64764958819167,
+   "diff_pct": 0.0,
+   "ok": true
+  },
+  {
+   "item": "Plan B R/R",
+   "independent": 1.7346973341263723,
+   "pipeline": 1.7346973341263723,
+   "diff_pct": 0.0,
+   "ok": true
+  },
+  {
+   "item": "Plan C R/R (short)",
+   "independent": 1.6847211947228464,
+   "pipeline": 1.6847211947228464,
+   "diff_pct": 0.0,
+   "ok": true
+  },
+  {
+   "item": "Prob-weighted 12M value",
+   "independent": 122.56000877797833,
+   "pipeline": 122.56000877797833,
+   "diff_pct": 0.0,
+   "ok": true
+  },
+  {
+   "item": "Prob-weighted 12M upside",
+   "independent": 0.1314624148631678,
+   "pipeline": 0.1314624148631678,
+   "diff_pct": 0.0,
+   "ok": true
+  },
+  {
+   "item": "Implied move 15/01/2027",
+   "independent": 0.14637522768670308,
+   "pipeline": 0.14637522768670308,
+   "diff_pct": 0.0,
+   "ok": true
+  },
+  {
+   "item": "Implied move 19/03/2027",
+   "independent": 0.2557103825136612,
+   "pipeline": 0.2557103825136612,
+   "diff_pct": 0.0,
+   "ok": true
+  },
+  {
+   "item": "Bull 12M upside",
+   "independent": 1.4987744014220157,
+   "pipeline": 1.4987744014220157,
+   "diff_pct": 0.0,
+   "ok": true
+  },
+  {
+   "item": "Base 12M upside",
+   "independent": 0.1404428075932369,
+   "pipeline": 0.1404428075932369,
+   "diff_pct": 0.0,
+   "ok": true
+  },
+  {
+   "item": "Bear 12M upside",
+   "independent": -0.7950462307261793,
+   "pipeline": -0.7950462307261793,
+   "diff_pct": 0.0,
+   "ok": true
+  }
+ ],
+ "probs_sum_to_1": true,
+ "cover_quotes_computed_levels": true,
+ "hygiene": {
+  "TBD": 0,
+  "nan/None/inf": 0,
+  "ISO dates (must be DD/MM/YYYY)": 0,
+  "malformed $-": 0,
+  "blank table cells": 0,
+  "banned-source mentions": 0
+ },
+ "sources": [
+  {
+   "tier": 1,
+   "name": "SEC EDGAR XBRL companyfacts: ORCL",
+   "where": "data.sec.gov/api/xbrl/companyfacts/CIK0001341439.json",
+   "file": "data/sec_companyfacts_orcl.json"
+  },
+  {
+   "tier": 1,
+   "name": "SEC EDGAR XBRL companyfacts: MSFT",
+   "where": "data.sec.gov",
+   "file": "data/sec_companyfacts_MSFT.json"
+  },
+  {
+   "tier": 1,
+   "name": "SEC EDGAR XBRL companyfacts: AMZN",
+   "where": "data.sec.gov",
+   "file": "data/sec_companyfacts_AMZN.json"
+  },
+  {
+   "tier": 1,
+   "name": "SEC EDGAR XBRL companyfacts: IBM",
+   "where": "data.sec.gov",
+   "file": "data/sec_companyfacts_IBM.json"
+  },
+  {
+   "tier": 1,
+   "name": "SEC EDGAR XBRL companyfacts: CRM",
+   "where": "data.sec.gov",
+   "file": "data/sec_companyfacts_CRM.json"
+  },
+  {
+   "tier": 1,
+   "name": "SEC EDGAR XBRL companyfacts: CRWV",
+   "where": "data.sec.gov",
+   "file": "data/sec_companyfacts_CRWV.json"
+  },
+  {
+   "tier": 1,
+   "name": "SEC EDGAR submissions index (ORCL filings since 22/06/2016)",
+   "where": "data.sec.gov/submissions/CIK0001341439.json",
+   "file": "data/sec_submissions_orcl.json"
+  },
+  {
+   "tier": 1,
+   "name": "Oracle 8-K Ex.99.1, Q2 FY27 results and guidance (14/12/2026)",
+   "where": "sec.gov acc. 0001193125-26-495937; investor.oracle.com",
+   "file": "register: pr_q2fy27, guidance_14dec2026"
+  },
+  {
+   "tier": 1,
+   "name": "Oracle 10-Q Q2 FY27 (filed 15/12/2026)",
+   "where": "sec.gov acc. 0001193125-26-497485",
+   "file": "register: tenq_q2fy27"
+  },
+  {
+   "tier": 1,
+   "name": "Oracle 10-K FY26 (Notes 1 and 13, Item 9A, maturities)",
+   "where": "sec.gov acc. 0001193125-26-277521",
+   "file": "register: tenk_fy26"
+  },
+  {
+   "tier": 1,
+   "name": "SEC Forms 4 / 144 (insider transactions)",
+   "where": "sec.gov own-disp CIK 0001341439",
+   "file": "register: insider_form4_partial"
+  },
+  {
+   "tier": 1,
+   "name": "Federal Reserve FOMC calendar",
+   "where": "federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "file": "data/fed_fomc_calendar.html"
+  },
+  {
+   "tier": 1,
+   "name": "Federal Reserve statement 09/12/2026",
+   "where": "federalreserve.gov monetary20261209a",
+   "file": "data/fed_monetary20261209a.htm"
+  },
+  {
+   "tier": 1,
+   "name": "Federal Reserve statement 28/10/2026",
+   "where": "federalreserve.gov monetary20261028a",
+   "file": "data/fed_monetary20261028a.htm"
+  },
+  {
+   "tier": 1,
+   "name": "FINRA consolidated short interest (ORCL)",
+   "where": "api.finra.org consolidatedShortInterest",
+   "file": "data/finra_si_orcl.json"
+  },
+  {
+   "tier": 2,
+   "name": "TradingView OHLCV: ORCL, QQQ, SPX, SOX, IGV, US10Y, DXY (daily)",
+   "where": "TradingView data feed",
+   "file": "data/tv_*_1d.csv"
+  },
+  {
+   "tier": 2,
+   "name": "IBKR: daily bars, options chain, snapshot, earnings insights",
+   "where": "IBKR market-data tools",
+   "file": "data/ibkr_*.json"
+  },
+  {
+   "tier": 2,
+   "name": "CNBC: 8 quarterly earnings articles 10/03/2025-14/12/2026 (LSEG consensus, guidance)",
+   "where": "cnbc.com",
+   "file": "register: lseg_beat_miss"
+  },
+  {
+   "tier": 2,
+   "name": "CNBC 14/12/2026 (LSEG / StreetAccount Q3 consensus, RPO consensus)",
+   "where": "cnbc.com",
+   "file": "register: cnbc_q2fy27_consensus"
+  },
+  {
+   "tier": 2,
+   "name": "CNBC 15/12/2026 (6 broker price targets, D.A. Davidson OpenAI share)",
+   "where": "cnbc.com",
+   "file": "register: analyst_pts_15dec2026"
+  },
+  {
+   "tier": 2,
+   "name": "CNBC 11/06/2026 (BofA OpenAI share of RPO; FY26 capital raised)",
+   "where": "cnbc.com",
+   "file": "register: openai_rpo_share, fy26_capital_raised"
+  },
+  {
+   "tier": 2,
+   "name": "S&P Global Ratings research update 09/07/2026 (BBB-/A-3; triggers)",
+   "where": "spglobal.com",
+   "file": "register: credit_ratings"
+  },
+  {
+   "tier": 2,
+   "name": "Moody's Baa2 / negative (Jul 2026), via Bloomberg and CNBC reports",
+   "where": "bloomberg.com; cnbc.com",
+   "file": "register: credit_ratings"
+  },
+  {
+   "tier": 2,
+   "name": "LSEG consensus (named, via CNBC)",
+   "where": "via cnbc.com",
+   "file": "register: lseg_beat_miss"
+  },
+  {
+   "tier": 2,
+   "name": "StreetAccount consensus (named, via CNBC)",
+   "where": "via cnbc.com",
+   "file": "register: cnbc_q2fy27_consensus"
+  }
+ ],
+ "tier_counts": {
+  "1": 15,
+  "2": 10,
+  "3": 0
+ },
+ "banned_used": 0,
+ "not_found": [
+  "NTM consensus EPS / NTM P/E from a named provider (FY27 guide floor used instead)",
+  "Peer NTM multiples",
+  "90-day estimate revisions",
+  "Short interest as % of float (insider holding not retrieved)",
+  "13F institutional ownership",
+  "Full 12-month Form 4 history (only 15/09-07/12/2026 read)",
+  "Ellison holding and pledge amount",
+  "Series D mandatory convertible conversion terms",
+  "RPO % recognised within 12M at 30/11/2026 (10-Q note not extracted)",
+  "CPI / NFP release dates (bls.gov blocked; calendar quota exhausted)",
+  "Fitch rating",
+  "Moody's 25/11/2026 credit analysis conclusions",
+  "10-K Item 9A full text (ICFR conclusion read from summary)",
+  "Management verbatim quotes (call transcript not accessed: no quotes used)",
+  "CRWV debt at 30/09/2026 -> CRWV EV and EV multiples",
+  "IBM operating income tag (EBITDA proxy used)",
+  "Capitalised interest",
+  "FY25 quarterly non-GAAP EPS series",
+  "Gross profit (not reported by Oracle)",
+  "Q3 FY27 earnings date (estimated from prior Q3 prints)"
+ ],
+ "not_found_short": [
+  "NTM named consensus / NTM P/E",
+  "peer NTM multiples",
+  "90-day revisions",
+  "SI % of float",
+  "13F ownership",
+  "full-12M Form 4",
+  "Ellison holding / pledge",
+  "Series D conversion terms",
+  "RPO 12M % at 30/11/2026",
+  "CPI / NFP dates",
+  "Fitch rating",
+  "Moody's 25/11/2026 analysis",
+  "10-K Item 9A full text",
+  "management verbatim quotes",
+  "CRWV debt / EV",
+  "IBM operating-income tag",
+  "capitalised interest",
+  "FY25 quarterly non-GAAP EPS",
+  "gross profit",
+  "Q3 FY27 date (estimated)"
+ ],
+ "stale": [
+  {
+   "item": "Debt maturity schedule (10-K)",
+   "short": "Debt maturities 31/05/2026",
+   "as_of": "31/05/2026",
+   "age_days": 199,
+   "stale": true
+  },
+  {
+   "item": "RPO % due within 12M (10-K)",
+   "short": "RPO 12M % 31/05/2026",
+   "as_of": "31/05/2026",
+   "age_days": 199,
+   "stale": true
+  },
+  {
+   "item": "FY26 segment / geography / offering annual tables (10-K)",
+   "short": "FY26 segment tables 31/05/2026",
+   "as_of": "31/05/2026",
+   "age_days": 199,
+   "stale": true
+  },
+  {
+   "item": "OpenAI share of RPO, BofA via CNBC",
+   "short": "BofA OpenAI share 11/06/2026",
+   "as_of": "11/06/2026",
+   "age_days": 188,
+   "stale": true
+  },
+  {
+   "item": "OpenAI share of RPO, D.A. Davidson (Feb 2026) via CNBC",
+   "short": "D.A. Davidson OpenAI share Feb 2026",
+   "as_of": "28/02/2026",
+   "age_days": 291,
+   "stale": true
+  },
+  {
+   "item": "S&P rating action and triggers",
+   "short": "S&P action 09/07/2026",
+   "as_of": "09/07/2026",
+   "age_days": 160,
+   "stale": true
+  },
+  {
+   "item": "Moody's outlook change",
+   "short": "Moody's outlook Jul 2026",
+   "as_of": "31/07/2026",
+   "age_days": 138,
+   "stale": true
+  },
+  {
+   "item": "CRWV debt (last XBRL tag; excluded)",
+   "short": "CRWV debt 31/03/2026",
+   "as_of": "31/03/2026",
+   "age_days": 260,
+   "stale": true
+  }
+ ],
+ "recon": [
+  {
+   "item": "FY26 net income $m",
+   "a_src": "10-K FY26",
+   "a": 17087.0,
+   "b_src": "XBRL fact carried by DEF 14A",
+   "b": 16984.0,
+   "gap_pct": 0.006064531323598743,
+   "flag": false,
+   "winner": "10-K (primary filing); DEF 14A facts excluded"
+  },
+  {
+   "item": "Q2 FY27 non-GAAP EPS consensus",
+   "a_src": "LSEG via CNBC",
+   "a": 1.89,
+   "b_src": "IBKR insight (provider not named)",
+   "b": 1.82,
+   "gap_pct": 0.038461538461538325,
+   "flag": true,
+   "winner": "LSEG: named provider"
+  },
+  {
+   "item": "52-week high",
+   "a_src": "TradingView OHLCV",
+   "a": 250.25,
+   "b_src": "IBKR snapshot",
+   "b": 249.38,
+   "gap_pct": 0.003488651856604408,
+   "flag": false,
+   "winner": "TradingView: same series used for TA"
+  },
+  {
+   "item": "YTD performance",
+   "a_src": "Engine (close 31/12/2025 base)",
+   "a": -0.44425632343132726,
+   "b_src": "IBKR snapshot",
+   "b": -0.4322,
+   "gap_pct": 0.027895241627319045,
+   "flag": true,
+   "winner": "Engine: base date documented"
+  },
+  {
+   "item": "Volume 15/12/2026 (m)",
+   "a_src": "TradingView",
+   "a": 98.6,
+   "b_src": "IBKR RTH bar",
+   "b": 67.08,
+   "gap_pct": 0.4698867024448419,
+   "flag": true,
+   "winner": "Convention gap; TV used consistently for RVOL"
+  },
+  {
+   "item": "S&P downgrade trigger (leverage, x)",
+   "a_src": "S&P research update",
+   "a": 4.5,
+   "b_src": "CNBC report",
+   "b": 4.0,
+   "gap_pct": 0.125,
+   "flag": true,
+   "winner": "S&P: primary rating document"
+  },
+  {
+   "item": "FY26 restructuring $m",
+   "a_src": "XBRL RestructuringCharges",
+   "a": 1779.0,
+   "b_src": "10-K Note 13 (restr. & other)",
+   "b": 1838.0,
+   "gap_pct": -0.03210010881392822,
+   "flag": true,
+   "winner": "Definitional; XBRL used for the series"
+  },
+  {
+   "item": "Q2 FY27 revenue $m",
+   "a_src": "XBRL 10-Q",
+   "a": 22089.0,
+   "b_src": "8-K release",
+   "b": 22089.0,
+   "gap_pct": 0.0,
+   "flag": false,
+   "winner": "Agree"
+  },
+  {
+   "item": "Q2 FY27 GAAP operating income $m",
+   "a_src": "XBRL 10-Q",
+   "a": 7430.0,
+   "b_src": "8-K release",
+   "b": 7430.0,
+   "gap_pct": 0.0,
+   "flag": false,
+   "winner": "Agree"
+  },
+  {
+   "item": "Q2 FY27 operating cash flow $m",
+   "a_src": "XBRL 10-Q",
+   "a": 6407.0,
+   "b_src": "8-K release",
+   "b": 6407.0,
+   "gap_pct": 0.0,
+   "flag": false,
+   "winner": "Agree"
+  },
+  {
+   "item": "Q2 FY27 free cash flow $m",
+   "a_src": "XBRL 10-Q (CFO - capex)",
+   "a": -24418.0,
+   "b_src": "8-K release",
+   "b": -24418.0,
+   "gap_pct": 0.0,
+   "flag": false,
+   "winner": "Agree"
+  },
+  {
+   "item": "Q2 FY27 diluted shares m",
+   "a_src": "XBRL 10-Q",
+   "a": 3092.0,
+   "b_src": "8-K release",
+   "b": 3092.0,
+   "gap_pct": 0.0,
+   "flag": false,
+   "winner": "Agree"
+  },
+  {
+   "item": "Q2 FY27 GAAP diluted EPS",
+   "a_src": "XBRL 10-Q",
+   "a": 1.58,
+   "b_src": "8-K release",
+   "b": 1.58,
+   "gap_pct": 0.0,
+   "flag": false,
+   "winner": "Agree"
+  },
+  {
+   "item": "Net debt 30/11/2026 $m",
+   "a_src": "XBRL balance sheet",
+   "a": 100113.0,
+   "b_src": "10-Q statements (debt - cash - mkt sec)",
+   "b": 100113.0,
+   "gap_pct": 0.0,
+   "flag": false,
+   "winner": "Agree"
+  },
+  {
+   "item": "RPO 30/11/2026 $bn",
+   "a_src": "8-K release",
+   "a": 638.0,
+   "b_src": "CNBC",
+   "b": 638.0,
+   "gap_pct": 0.0,
+   "flag": false,
+   "winner": "Agree"
+  },
+  {
+   "item": "XBRL Q4 revenue tagged with annual value (3M context)",
+   "a_src": "Q4 = FY - 9M",
+   "a": null,
+   "b_src": "XBRL raw",
+   "b": null,
+   "gap_pct": null,
+   "flag": true,
+   "winner": "Fixed in code: 31/05/2020 39,068 -> 10,440; 31/05/2021 40,479 -> 11,227; 31/05/2022 42,440 -> 11,839"
+  }
+ ],
+ "deck": {
+  "file": "out/ORCL_full_analysis_16122026.pptx",
+  "slides": 12,
+  "checks": [
+   {
+    "slide": 1,
+    "sources_footer": true,
+    "disclaimer": true,
+    "tbd": false,
+    "iso_dates": 0,
+    "nan": false,
+    "chars": 1656
+   },
+   {
+    "slide": 2,
+    "sources_footer": true,
+    "disclaimer": true,
+    "tbd": false,
+    "iso_dates": 0,
+    "nan": false,
+    "chars": 1662
+   },
+   {
+    "slide": 3,
+    "sources_footer": true,
+    "disclaimer": true,
+    "tbd": false,
+    "iso_dates": 0,
+    "nan": false,
+    "chars": 1585
+   },
+   {
+    "slide": 4,
+    "sources_footer": true,
+    "disclaimer": true,
+    "tbd": false,
+    "iso_dates": 0,
+    "nan": false,
+    "chars": 1599
+   },
+   {
+    "slide": 5,
+    "sources_footer": true,
+    "disclaimer": true,
+    "tbd": false,
+    "iso_dates": 0,
+    "nan": false,
+    "chars": 1726
+   },
+   {
+    "slide": 6,
+    "sources_footer": true,
+    "disclaimer": true,
+    "tbd": false,
+    "iso_dates": 0,
+    "nan": false,
+    "chars": 1627
+   },
+   {
+    "slide": 7,
+    "sources_footer": true,
+    "disclaimer": true,
+    "tbd": false,
+    "iso_dates": 0,
+    "nan": false,
+    "chars": 1587
+   },
+   {
+    "slide": 8,
+    "sources_footer": true,
+    "disclaimer": true,
+    "tbd": false,
+    "iso_dates": 0,
+    "nan": false,
+    "chars": 1612
+   },
+   {
+    "slide": 9,
+    "sources_footer": true,
+    "disclaimer": true,
+    "tbd": false,
+    "iso_dates": 0,
+    "nan": false,
+    "chars": 2131
+   },
+   {
+    "slide": 10,
+    "sources_footer": true,
+    "disclaimer": true,
+    "tbd": false,
+    "iso_dates": 0,
+    "nan": false,
+    "chars": 2009
+   },
+   {
+    "slide": 11,
+    "sources_footer": true,
+    "disclaimer": true,
+    "tbd": false,
+    "iso_dates": 0,
+    "nan": false,
+    "chars": 1463
+   },
+   {
+    "slide": 12,
+    "sources_footer": true,
+    "disclaimer": true,
+    "tbd": false,
+    "iso_dates": 0,
+    "nan": false,
+    "chars": 2384
+   }
+  ],
+  "all_ok": true
+ }
+}

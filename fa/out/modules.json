@@ -1,0 +1,1137 @@
+{
+ "m2": {
+  "segments": {
+   "cloud_software": {
+    "rev": 58530,
+    "margin": 34468,
+    "margin_pct": 0.5888945839740304,
+    "mix": 0.8689520020190923,
+    "rev_g": 0.18890920170627656,
+    "margin_pct_fy25": 0.6282754418037781
+   },
+   "hardware": {
+    "rev": 3084,
+    "margin": 2017,
+    "margin_pct": 0.6540207522697795,
+    "mix": 0.04578588713867898,
+    "rev_g": 0.05040871934604896,
+    "margin_pct_fy25": 0.6532697547683923
+   },
+   "services": {
+    "rev": 5743,
+    "margin": 1533,
+    "margin_pct": 0.2669336583667073,
+    "mix": 0.08526211084222872,
+    "rev_g": 0.09745843684311106,
+    "margin_pct_fy25": 0.18975730938276322
+   },
+   "total": {
+    "rev": 67357,
+    "margin": 38018,
+    "margin_pct": 0.5644253752393961,
+    "mix": 1.0,
+    "rev_g": 0.1734873429850694,
+    "margin_pct_fy25": 0.5895747312670953
+   }
+  },
+  "offering_fy26": {
+   "cloud": {
+    "rev": 33989,
+    "mix": 0.5046097658743709,
+    "g": 0.38696645719415645
+   },
+   "saas": {
+    "rev": 15888,
+    "mix": 0.23587748860549015,
+    "g": 0.11322869955156944
+   },
+   "iaas": {
+    "rev": 18101,
+    "mix": 0.2687322772688807,
+    "g": 0.7687121360171976
+   },
+   "software": {
+    "rev": 24541,
+    "mix": 0.3643422361447214,
+    "g": -0.007401714932858794
+   },
+   "license": {
+    "rev": 4737,
+    "mix": 0.07032676633460516,
+    "g": -0.08921361276677564
+   },
+   "support": {
+    "rev": 19804,
+    "mix": 0.2940154698101162,
+    "g": 0.014393279721354402
+   },
+   "hardware": {
+    "rev": 3084,
+    "mix": 0.04578588713867898,
+    "g": 0.05040871934604896
+   },
+   "services": {
+    "rev": 5743,
+    "mix": 0.08526211084222872,
+    "g": 0.09745843684311106
+   }
+  },
+  "offering_q2fy27": {
+   "iaas": {
+    "rev": 10037,
+    "mix": 0.4543890624292634
+   },
+   "saas": {
+    "rev": 4291,
+    "mix": 0.19425958621938522
+   },
+   "support": {
+    "rev": 4844,
+    "mix": 0.2192946715559781
+   },
+   "license": {
+    "rev": 793,
+    "mix": 0.03590022182987007
+   },
+   "hardware": {
+    "rev": 723,
+    "mix": 0.032731223685997554
+   },
+   "services": {
+    "rev": 1401,
+    "mix": 0.06342523427950564
+   }
+  },
+  "offering_q2fy27_yoy": {
+   "cloud": 0.8,
+   "iaas": 1.46,
+   "saas": 0.1
+  },
+  "seg_margin_q2fy27": {
+   "cloud_software": {
+    "rev": 19965,
+    "margin": 10765,
+    "pct": 0.5391935887803656,
+    "pct_yago": 0.59022664934315,
+    "rev_g": 0.4411000433087917
+   },
+   "hardware": {
+    "rev": 723,
+    "margin": 433,
+    "pct": 0.598893499308437,
+    "pct_yago": 0.6597938144329897,
+    "rev_g": -0.06829896907216493
+   },
+   "services": {
+    "rev": 1401,
+    "margin": 398,
+    "pct": 0.28408279800142755,
+    "pct_yago": 0.24089635854341737,
+    "rev_g": -0.018907563025210128
+   }
+  },
+  "geo_fy26": {
+   "americas": {
+    "rev": 44478,
+    "mix": 0.6603322594533605,
+    "g": 0.22397424254932718
+   },
+   "emea": {
+    "rev": 15297,
+    "mix": 0.22710334486393396,
+    "g": 0.09069518716577529
+   },
+   "apac": {
+    "rev": 7582,
+    "mix": 0.11256439568270558,
+    "g": 0.0777540867093105
+   }
+  },
+  "geo_q2fy27": {
+   "americas": {
+    "rev": 16372,
+    "mix": 0.7411833944497261,
+    "g": 0.5641540078341454
+   },
+   "emea": {
+    "rev": 3791,
+    "mix": 0.1716238851917244,
+    "g": 0.00824468085106389
+   },
+   "apac": {
+    "rev": 1926,
+    "mix": 0.08719272035854951,
+    "g": 0.05188421627525952
+   }
+  },
+  "rpo_bn": 638,
+  "rpo_to_ltm_rev_x": 8.19967098498869,
+  "rpo_next12m_31may26_bn": 76.56,
+  "customer_10pct": "No single customer accounted for 10% or more of our total revenues in fiscal 2026, 2025 or 2024.",
+  "openai_rpo": {
+   "src": "CNBC 11/06/2026 citing Bank of America; CNBC 15/12/2026 citing D.A. Davidson (Feb 2026)",
+   "tier": 2,
+   "bofa": ">50% of RPO from OpenAI",
+   "dadavidson": ">= $300bn of $523bn RPO tied to OpenAI"
+  },
+  "cap_alloc_ltm": {
+   "buyback": 0.0,
+   "sbc": 4798.0,
+   "eq_issued": 31235.0,
+   "dividends": 6110.0,
+   "debt_issued": 28213.0,
+   "capex": 94452.0,
+   "sbc_pct_rev": 0.0617
+  },
+  "shares_out_yoy": 0.0925861468847895,
+  "roic": {
+   "2021-05-31": 0.2877145900913302,
+   "2022-05-31": 0.2116495859778701,
+   "2023-05-31": 0.1889823216761785,
+   "2024-05-31": 0.1646277253838514,
+   "2025-05-31": 0.1663855196367682,
+   "2026-05-31": 0.1488300338143819,
+   "LTM": 0.1410356018834265
+  },
+  "roic_ltm_minus_wacc": 0.03577068188085772,
+  "form144_12m": 11,
+  "form4_12m": 50,
+  "insider_partial": {
+   "src": "SEC EDGAR insider transaction pages (Forms 4) for Oracle, CIK 1341439, read via web fetch 16/12/2026",
+   "tier": 1,
+   "window": "15/09/2026-07/12/2026 only (PARTIAL: earlier 12M not retrieved)",
+   "open_market_sales_sh": 36075,
+   "sellers": "2 officers (33,444 sh on 16 & 22/09/2026; 2,631 sh)",
+   "open_market_buys_sh": 25000,
+   "buyers": "1 director (29/09/2026)",
+   "other": "awards, vesting, tax-withholding only",
+   "dollar_values": "NOT FOUND",
+   "ellison_holding": "NOT FOUND"
+  },
+  "insider_net_sh_partial": -11075
+ },
+ "m3_scorecard": [
+  {
+   "period": "FY22",
+   "revenue": 42440.0,
+   "op_income": 10926.0,
+   "net_income": 6717.0,
+   "eps_dil": 2.41,
+   "cfo": 9539.0,
+   "capex": 4511.0,
+   "fcf": 5028.0,
+   "sbc": 2613.0,
+   "interest": 2755.0,
+   "dil_shares": 2786.0,
+   "rev_g": 0.04844487265001596,
+   "eps_g": -0.4703296703296703,
+   "opm": 0.2574458058435438,
+   "fcf_m": 0.11847313854853911,
+   "fcf_conv": 0.7485484591335417,
+   "sbc_pct": 0.06156927426955702,
+   "capex_pct": 0.10629123468426013,
+   "roic": 0.2116495859778701,
+   "nd_ebitda": 3.840902619589978
+  },
+  {
+   "period": "FY23",
+   "revenue": 49954.0,
+   "op_income": 13093.0,
+   "net_income": 8503.0,
+   "eps_dil": 3.07,
+   "cfo": 17165.0,
+   "capex": 8695.0,
+   "fcf": 8470.0,
+   "sbc": 3547.0,
+   "interest": 3505.0,
+   "dil_shares": 2766.0,
+   "rev_g": 0.17704995287464653,
+   "eps_g": 0.27385892116182564,
+   "opm": 0.262101133042399,
+   "fcf_m": 0.16955599151219122,
+   "fcf_conv": 0.9961190168175937,
+   "sbc_pct": 0.071005324898907,
+   "capex_pct": 0.17406013532449854,
+   "roic": 0.1889823216761785,
+   "nd_ebitda": 4.18176136659549
+  },
+  {
+   "period": "FY24",
+   "revenue": 52961.0,
+   "op_income": 15353.0,
+   "net_income": 10467.0,
+   "eps_dil": 3.71,
+   "cfo": 18673.0,
+   "capex": 6866.0,
+   "fcf": 11807.0,
+   "sbc": 3974.0,
+   "interest": 3514.0,
+   "dil_shares": 2823.0,
+   "rev_g": 0.060195379749369504,
+   "eps_g": 0.20846905537459293,
+   "opm": 0.2898925624516153,
+   "fcf_m": 0.22293763335284456,
+   "fcf_conv": 1.128021400592338,
+   "sbc_pct": 0.0750363475009913,
+   "capex_pct": 0.12964256717207,
+   "roic": 0.1646277253838514,
+   "nd_ebitda": 3.5458775358272847
+  },
+  {
+   "period": "FY25",
+   "revenue": 57399.0,
+   "op_income": 17678.0,
+   "net_income": 12443.0,
+   "eps_dil": 4.34,
+   "cfo": 20821.0,
+   "capex": 21215.0,
+   "fcf": -394.0,
+   "sbc": 4674.0,
+   "interest": 3578.0,
+   "dil_shares": 2866.0,
+   "rev_g": 0.08379751137629587,
+   "eps_g": 0.16981132075471694,
+   "opm": 0.30798445965957594,
+   "fcf_m": -0.00686423108416523,
+   "fcf_conv": -0.03166438961665193,
+   "sbc_pct": 0.0814299900695134,
+   "capex_pct": 0.3696057422603181,
+   "roic": 0.1663855196367682,
+   "nd_ebitda": 3.4112443400972663
+  },
+  {
+   "period": "FY26",
+   "revenue": 67357.0,
+   "op_income": 20606.0,
+   "net_income": 17087.0,
+   "eps_dil": 5.83,
+   "cfo": 31977.0,
+   "capex": 55663.0,
+   "fcf": -23686.0,
+   "sbc": 4811.0,
+   "interest": 4599.0,
+   "dil_shares": 2914.0,
+   "rev_g": 0.1734873429850694,
+   "eps_g": 0.3433179723502304,
+   "opm": 0.30592217586887777,
+   "fcf_m": -0.351648677939932,
+   "fcf_conv": -1.3862000351144144,
+   "sbc_pct": 0.07142539008566295,
+   "capex_pct": 0.8263877547990558,
+   "roic": 0.1488300338143819,
+   "nd_ebitda": 3.2657859531772577
+  },
+  {
+   "period": "LTM Q2FY27",
+   "revenue": 77808.0,
+   "op_income": 25755.0,
+   "net_income": 17743.0,
+   "eps_dil": 5.86,
+   "cfo": 51281.0,
+   "capex": 94452.0,
+   "fcf": -43171.0,
+   "sbc": 4798.0,
+   "interest": 5578.0,
+   "dil_shares": 3092.0,
+   "rev_g": 0.2752,
+   "eps_g": 0.1015,
+   "opm": 0.331,
+   "fcf_m": -0.5548,
+   "fcf_conv": -2.4331,
+   "sbc_pct": 0.0617,
+   "capex_pct": 1.2139,
+   "roic": 0.1410356018834265,
+   "nd_ebitda": 2.5732682174527697
+  }
+ ],
+ "m3_extra": {
+  "eps_cagr_fy21_26": 0.050827504682875446,
+  "rev_cagr_fy21_26": 0.10721151086579872,
+  "dil_share_cagr_fy21_26": -0.007252007581426523,
+  "int_cover_ltm": 4.6172,
+  "nd_ebitda_latest": 2.5732682174527697,
+  "nd_lease_ebitda_latest": 3.9356380927901298,
+  "net_debt_latest": 100113.0,
+  "maturities_31may26": {
+   "FY27": 7210,
+   "FY28": 10145,
+   "FY29": 5500,
+   "FY30": 7250,
+   "FY31": 9750,
+   "thereafter": 90250,
+   "total": 130105
+  },
+  "ratings": {
+   "src": "S&P Global Ratings research update 09/07/2026 (spglobal.com); Moodys.com (late Jul 2026 outlook change; credit analysis 25/11/2026 conclusions NOT FOUND); CNBC (CDS at record early Dec 2026)",
+   "tier": 2,
+   "sp": "BBB- / A-3, outlook stable (downgraded from BBB on 09/07/2026); downgrade triggers: leverage > 4.5x sustained or no path to positive FOCF by FY2029 (CNBC cited 4x - conflict, S&P document wins)",
+   "moodys": "Baa2, outlook negative (late Jul 2026)",
+   "fitch": "NOT FOUND",
+   "nov2026_notes_rating_sp": "BBB-"
+  },
+  "gross_profit": "NOT REPORTED (Oracle presents expenses by function; segment margin used)"
+ },
+ "m4": {
+  "oi_gap": 1907,
+  "oi_gap_pct_of_nongaap": 0.204241190960694,
+  "components": {
+   "sbc": 1140,
+   "amortization": 179,
+   "restructuring": 588
+  },
+  "components_minus_gap": 0,
+  "sbc_share_of_gap": 0.5977975878342947,
+  "eps_nongaap_vs_gaap": 0.2911392405063291,
+  "ltm_nongaap_vs_gaap_eps": 0.327645051194539,
+  "restructuring": {
+   "FY21": 431.0,
+   "FY22": 191.0,
+   "FY23": 490.0,
+   "FY24": 404.0,
+   "FY25": 299.0,
+   "FY26": 1779.0,
+   "LTM": 1688.0
+  },
+  "restructuring_pct_oi": {
+   "FY21": 0.028331032669427464,
+   "FY22": 0.017481237415339558,
+   "FY23": 0.037424578018788665,
+   "FY24": 0.026314075424998373,
+   "FY25": 0.016913678017875324,
+   "FY26": 0.08633407745316898,
+   "LTM": 0.06554067171423025
+  },
+  "restructuring_10k_fy26_and_other": 1838,
+  "restructuring_xbrl_vs_note13_gap": -0.03210010881392822,
+  "h1fy27_cfo": 29510.0,
+  "prepay_6m": 11867,
+  "prepay_share_of_h1_cfo": 0.4021348695357506,
+  "st_capex_financing_6m": 4009,
+  "dep_q2_yoy": 1.4705882352941178,
+  "da_pct_rev_q2": {
+   "now": 0.19824346960025352,
+   "yago": 0.13121185701830862
+  },
+  "capex_to_da_ltm": 7.182661596958175,
+  "accruals": {
+   "accruals_simple": {
+    "2021-05-31": -0.0173680261209921,
+    "2022-05-31": -0.0234771468028818,
+    "2023-05-31": -0.0710929452850242,
+    "2024-05-31": -0.0596019755955839,
+    "2025-05-31": -0.0541674613770741,
+    "2026-05-31": -0.0692364921417278,
+    "LTM": -0.1231724112602603
+   },
+   "accruals_cf": {
+    "2021-05-31": 0.0888843821614715,
+    "2022-05-31": -0.1168200196336167,
+    "2023-05-31": 0.2283477168921664,
+    "2024-05-31": -0.006144683323649,
+    "2025-05-31": 0.0862037195679792,
+    "2026-05-31": 0.171877615549149,
+    "LTM": 0.2268211616504765
+   }
+  },
+  "dso": {
+   "Q1 FY25": 54.85165702261968,
+   "Q2 FY25": 52.92744860943168,
+   "Q3 FY25": 51.850035385704174,
+   "Q4 FY25": 48.97050870904861,
+   "Q1 FY26": 53.91350663272143,
+   "Q2 FY26": 53.49607672188318,
+   "Q3 FY26": 56.74397905759162,
+   "Q4 FY26": 49.261624270225184,
+   "Q1 FY27": 53.5980356681313,
+   "Q2 FY27": 56.246231155778894
+  },
+  "dso_q2_yoy_days": 2.750154433895716,
+  "tax": {
+   "ltm_gaap": 0.1797,
+   "q2_gaap": 0.205,
+   "q2_nongaap": 0.215
+  },
+  "ampere": {
+   "gain_bn": 2.7,
+   "eps": 0.7253593429158111,
+   "q2_growth_reported": -0.09734513274336276,
+   "q2_growth_ex": 0.3293014169688375
+  },
+  "gain_on_investments": {
+   "Q1 FY25": -69.0,
+   "Q2 FY25": -108.0,
+   "Q3 FY25": -59.0,
+   "Q4 FY25": -42.0,
+   "Q1 FY26": -52.0,
+   "Q2 FY26": 2493.0,
+   "Q3 FY26": -7.0,
+   "Q4 FY26": 377.0,
+   "Q1 FY27": 53.0,
+   "Q2 FY27": 136.0
+  },
+  "filings_since": "2016-06-22",
+  "amended_10k_10q": 0,
+  "8k_item_4_02": 0,
+  "8k_item_4_01": 0,
+  "auditor": "Ernst & Young LLP, San Jose CA (PCAOB ID 42)",
+  "icfr": true,
+  "verdict": "ADJUSTED-BUT-FAIR"
+ },
+ "m5": {
+  "beat_miss": [
+   {
+    "quarter": "Q3 FY25",
+    "date": "10/03/2025",
+    "eps_act": 1.47,
+    "eps_est": 1.49,
+    "rev_act_bn": 14.13,
+    "rev_est_bn": 14.39,
+    "reaction": "n/a",
+    "eps_surp": -0.01342281879194629,
+    "rev_surp": -0.018068102849200796
+   },
+   {
+    "quarter": "Q4 FY25",
+    "date": "11/06/2025",
+    "eps_act": 1.7,
+    "eps_est": 1.64,
+    "rev_act_bn": 15.9,
+    "rev_est_bn": 15.59,
+    "reaction": "+8% AH",
+    "eps_surp": 0.03658536585365857,
+    "rev_surp": 0.019884541372674924
+   },
+   {
+    "quarter": "Q1 FY26",
+    "date": "09/09/2025",
+    "eps_act": 1.47,
+    "eps_est": 1.48,
+    "rev_act_bn": 14.93,
+    "rev_est_bn": 15.04,
+    "reaction": "+30% next day",
+    "eps_surp": -0.006756756756756799,
+    "rev_surp": -0.00731382978723405
+   },
+   {
+    "quarter": "Q2 FY26",
+    "date": "10/12/2025",
+    "eps_act": 2.26,
+    "eps_est": 1.64,
+    "rev_act_bn": 16.06,
+    "rev_est_bn": 16.21,
+    "reaction": "-11% AH",
+    "eps_surp": 0.37804878048780477,
+    "rev_surp": -0.009253547193090794
+   },
+   {
+    "quarter": "Q3 FY26",
+    "date": "10/03/2026",
+    "eps_act": 1.79,
+    "eps_est": 1.7,
+    "rev_act_bn": 17.19,
+    "rev_est_bn": 16.91,
+    "reaction": "+10% AH",
+    "eps_surp": 0.05294117647058827,
+    "rev_surp": 0.016558249556475557
+   },
+   {
+    "quarter": "Q4 FY26",
+    "date": "10/06/2026",
+    "eps_act": 2.03,
+    "eps_est": 1.96,
+    "rev_act_bn": 19.18,
+    "rev_est_bn": 19.1,
+    "reaction": "-10% AH",
+    "eps_surp": 0.03571428571428559,
+    "rev_surp": 0.004188481675392541
+   },
+   {
+    "quarter": "Q1 FY27",
+    "date": "10/09/2026",
+    "eps_act": 1.92,
+    "eps_est": 1.74,
+    "rev_act_bn": 19.35,
+    "rev_est_bn": 19.14,
+    "reaction": "+4% AH",
+    "eps_surp": 0.10344827586206895,
+    "rev_surp": 0.010971786833855912
+   },
+   {
+    "quarter": "Q2 FY27",
+    "date": "14/12/2026",
+    "eps_act": 2.04,
+    "eps_est": 1.89,
+    "rev_act_bn": 22.1,
+    "rev_est_bn": 21.32,
+    "reaction": "rose AH",
+    "eps_surp": 0.07936507936507953,
+    "rev_surp": 0.03658536585365857
+   }
+  ],
+  "n": 8,
+  "eps_beats": 6,
+  "rev_beats": 5,
+  "avg_eps_surp": 0.08324042352559782,
+  "avg_rev_surp": 0.006694118182816483,
+  "guidance_track": [
+   {
+    "q": "Q3 FY26",
+    "rev_guide": [
+     0.19,
+     0.21
+    ],
+    "rev_actual": 0.21656050955414008,
+    "rev_vs_top": 0.006560509554140087,
+    "eps_guide": [
+     1.7,
+     1.74
+    ],
+    "eps_actual": 1.79,
+    "eps_vs_top": 0.050000000000000044,
+    "at_or_above_top": true
+   },
+   {
+    "q": "Q4 FY26",
+    "rev_guide": [
+     0.19,
+     0.2
+    ],
+    "rev_actual": 0.2063132742249889,
+    "rev_vs_top": 0.006313274224988896,
+    "eps_guide": [
+     1.92,
+     1.96
+    ],
+    "eps_actual": 2.03,
+    "eps_vs_top": 0.06999999999999984,
+    "at_or_above_top": true
+   },
+   {
+    "q": "Q1 FY27",
+    "rev_guide": [
+     0.27,
+     0.29
+    ],
+    "rev_actual": 0.2960605654562509,
+    "rev_vs_top": 0.006060565456250944,
+    "eps_guide": [
+     1.72,
+     1.76
+    ],
+    "eps_actual": 1.92,
+    "eps_vs_top": 0.15999999999999992,
+    "at_or_above_top": true
+   },
+   {
+    "q": "Q2 FY27",
+    "rev_guide": [
+     0.3,
+     0.34
+    ],
+    "rev_actual": 0.37557603686635943,
+    "rev_vs_top": 0.035576036866359406,
+    "eps_guide": [
+     1.85,
+     1.93
+    ],
+    "eps_actual": 2.04,
+    "eps_vs_top": 0.1100000000000001,
+    "at_or_above_top": true
+   }
+  ],
+  "q3_rev_guide_m": [
+   23378.399999999998,
+   24066.0
+  ],
+  "q3_rev_mid_m": 23722.199999999997,
+  "q3_rev_mid_vs_lseg": 0.01594004282655237,
+  "q3_rev_low_vs_lseg": 0.0012162740899357427,
+  "q3_cloud_vs_sa": 0.03879026955950038,
+  "q3_eps_mid_vs_cons": 0.019704433497536922,
+  "q2_eps_vs_lseg": 0.07936507936507953,
+  "q2_rev_vs_lseg": 0.03658536585365857,
+  "q2_eps_vs_ibkr": 0.1208791208791209,
+  "consensus_conflict_q2_eps": {
+   "lseg": 1.89,
+   "ibkr": 1.82,
+   "gap": -0.03703703703703698,
+   "wins": "LSEG (named provider)"
+  },
+  "rpo_vs_streetaccount": -0.0778081320555628,
+  "rpo_qoq": -0.03915662650602414,
+  "rpo_walk_approx": {
+   "prev": 664,
+   "plus_new_oci": 42,
+   "less_q2_revenue": 22.089,
+   "implied": 683.9110000000001,
+   "reported": 638,
+   "unexplained": -45.91100000000006
+  },
+  "rpo_vs_sa_history": [
+   {
+    "q": "Q2 FY26",
+    "actual": 523,
+    "est": 501.8,
+    "surp": 0.04224790753288166
+   },
+   {
+    "q": "Q3 FY26",
+    "actual": 553,
+    "est": 556,
+    "surp": -0.0053956834532373765
+   },
+   {
+    "q": "Q4 FY26",
+    "actual": 638,
+    "est": 595.67,
+    "surp": 0.07106283680561387
+   },
+   {
+    "q": "Q1 FY27",
+    "actual": 664,
+    "est": 630.6,
+    "surp": 0.05296542974944485
+   },
+   {
+    "q": "Q2 FY27",
+    "actual": 638,
+    "est": 691.83,
+    "surp": -0.0778081320555628
+   }
+  ],
+  "pt": {
+   "n": 6,
+   "median": 251.0,
+   "mean": 244.5,
+   "lo": 180.0,
+   "hi": 300.0,
+   "median_upside": 1.317208271787297,
+   "positive": 5,
+   "rows": [
+    {
+     "firm": "Wells Fargo",
+     "rating": "Overweight",
+     "pt": 250
+    },
+    {
+     "firm": "Citi",
+     "rating": "Buy",
+     "pt": 270
+    },
+    {
+     "firm": "UBS",
+     "rating": "Buy",
+     "pt": 215
+    },
+    {
+     "firm": "Morgan Stanley",
+     "rating": "Equal-weight",
+     "pt": 180
+    },
+    {
+     "firm": "Barclays",
+     "rating": "Overweight",
+     "pt": 252
+    },
+    {
+     "firm": "Deutsche Bank",
+     "rating": "Buy",
+     "pt": 300
+    }
+   ]
+  },
+  "revisions_90d": "NOT FOUND - no named-provider estimate-revision series accessed; 1 PT cut on 15/12/2026 (250->215) per CNBC",
+  "market_pricing": {
+   "base_growth_multiplier": 0.9721803983771735,
+   "implied_fy30_rev_bn": 167.6400479331963,
+   "implied_cagr_fy26_fy30": 0.2560263777455516,
+   "mgmt_fy30_rev_bn": 225,
+   "mgmt_cagr_fy26_fy30": 0.3519167395073297,
+   "implied_steady_fcf_margin_at_mgmt_revenue": 0.11797967578727006,
+   "implied_bull_probability_vs_bear": 0.39274389651985164,
+   "fcf_margin_fy21_fy24": [
+    0.34,
+    0.118,
+    0.17,
+    0.223
+   ]
+  }
+ },
+ "m7_calendar": [
+  {
+   "date": "18/12/2026",
+   "what": "Monthly opex; largest OI Dec 110C",
+   "src": "IBKR option data",
+   "sessions": 3
+  },
+  {
+   "date": "18/12/2026",
+   "what": "OCI securities class action: motion-to-dismiss briefing deadline",
+   "src": "10-Q Q2 FY27",
+   "sessions": 3
+  },
+  {
+   "date": "08/01/2027",
+   "what": "Dividend record date ($0.50/sh)",
+   "src": "Q2 FY27 release",
+   "sessions": 16
+  },
+  {
+   "date": "15/01/2027",
+   "what": "Jan opex; heavy OI 110P / 100P / 110C",
+   "src": "IBKR option data",
+   "sessions": 21
+  },
+  {
+   "date": "25/01/2027",
+   "what": "Dividend payable",
+   "src": "Q2 FY27 release",
+   "sessions": 26
+  },
+  {
+   "date": "26-27/01/2027",
+   "what": "FOMC decision",
+   "src": "federalreserve.gov calendar",
+   "sessions": 28
+  },
+  {
+   "date": "~10/03/2027 (ESTIMATED)",
+   "what": "Q3 FY27 results: RPO, capex, FCF vs -$5bn 2H guide",
+   "src": "Prior Q3 prints 10/03/2025 & 10/03/2026 (CNBC)",
+   "sessions": 57
+  },
+  {
+   "date": "16-17/03/2027",
+   "what": "FOMC + SEP",
+   "src": "federalreserve.gov calendar",
+   "sessions": 62
+  },
+  {
+   "date": "19/03/2027",
+   "what": "Mar opex (spans Q3 print if dated as estimated)",
+   "src": "IBKR option data",
+   "sessions": 64
+  },
+  {
+   "date": "Q3 FY27-FY29",
+   "what": "$263bn of signed operating leases commence (15-19y terms)",
+   "src": "10-Q Q2 FY27",
+   "sessions": null
+  },
+  {
+   "date": "Rolling",
+   "what": "Rating actions: S&P BBB- (stable), Moody's Baa2 (negative)",
+   "src": "S&P 09/07/2026; Moody's Jul 2026",
+   "sessions": null
+  },
+  {
+   "date": "NOT FOUND",
+   "what": "CPI / NFP release dates (bls.gov blocked; TradingView calendar quota exhausted)",
+   "src": "-",
+   "sessions": null
+  }
+ ],
+ "m7_earnings_sessions_est": 57,
+ "m8": {
+  "si_last": {
+   "date": "2026-11-30",
+   "qty": 51259257,
+   "dtc": 1.78,
+   "pct_shares_out": 0.016327479648485865,
+   "prev": 52367533,
+   "chg_prev": -0.02116341818126133
+  },
+  "si_first": {
+   "date": "2026-01-15",
+   "qty": 29096646
+  },
+  "si_chg_since_first": 0.761689543186524,
+  "si_pct_float": "NOT FOUND - insider (Ellison) holding not retrieved, float unknown",
+  "inst_13f": "NOT FOUND - 13F aggregation not accessed (quarter-lagged)",
+  "implied_moves": {
+   "2026-12-18": {
+    "straddle": 6.827000000000003,
+    "move_pct": 0.06217668488160294,
+    "lo": 102.973,
+    "hi": 116.627,
+    "days": 3
+   },
+   "2027-01-15": {
+    "straddle": 16.072,
+    "move_pct": 0.14637522768670308,
+    "lo": 93.728,
+    "hi": 125.872,
+    "days": 31
+   },
+   "2027-03-19": {
+    "straddle": 28.076999999999998,
+    "move_pct": 0.2557103825136612,
+    "lo": 81.723,
+    "hi": 137.877,
+    "days": 94
+   }
+  },
+  "skew": {
+   "mar_rr_100p_minus_120c": 0.10162674718446585,
+   "jan_100p_minus_115c": 0.0704362367235698,
+   "jan_atm_iv": 0.6315653498420568,
+   "mar_atm_iv": 0.6385341839667918,
+   "median_spread_pct": 0.3110477209247043
+  },
+  "pc_volume": 0.82211193762323,
+  "pc_volume_avg": 0.6948600949564134,
+  "opt_volume_vs_avg": 1.8673340814961725,
+  "oi": {
+   "2026-12-18 110C": 28384,
+   "2027-01-15 110P": 18720,
+   "2027-01-15 100P": 18618,
+   "2027-01-15 110C": 18190,
+   "2027-03-19 100P": 16044
+  },
+  "snapshot": {
+   "iv_ann": 0.616,
+   "hv30": 0.807,
+   "iv_pctile_52w": 0.56,
+   "high_52w": 249.38,
+   "low_52w": 92.27,
+   "ytd": -0.4322,
+   "avg90d_usd_vol_bn": 3.97,
+   "div_yield": 0.0203
+  },
+  "iv_hv_ratio": 0.7633209417596034,
+  "insider": {
+   "src": "SEC EDGAR insider transaction pages (Forms 4) for Oracle, CIK 1341439, read via web fetch 16/12/2026",
+   "tier": 1,
+   "window": "15/09/2026-07/12/2026 only (PARTIAL: earlier 12M not retrieved)",
+   "open_market_sales_sh": 36075,
+   "sellers": "2 officers (33,444 sh on 16 & 22/09/2026; 2,631 sh)",
+   "open_market_buys_sh": 25000,
+   "buyers": "1 director (29/09/2026)",
+   "other": "awards, vesting, tax-withholding only",
+   "dollar_values": "NOT FOUND",
+   "ellison_holding": "NOT FOUND"
+  },
+  "form144_12m": 11
+ },
+ "m9": {
+  "regime_2022": {
+   "ORCL": {
+    "cy": -0.06272216488934756,
+    "mdd": -0.3159722222222222
+   },
+   "SPX": {
+    "cy": -0.19443203061564895,
+    "mdd": -0.2542504331220017
+   },
+   "QQQ": {
+    "cy": -0.3307025260776676,
+    "mdd": -0.35246962756423017
+   },
+   "SOX": {
+    "cy": -0.358335778534535,
+    "mdd": -0.4630727754905489
+   },
+   "IGV": {
+    "cy": -0.356594995599145,
+    "mdd": -0.38495001144776
+   }
+  },
+  "beta_spx_2022": 0.8900847713933138,
+  "beta_spx_126d": 2.3743441816329613,
+  "corr_126d": {
+   "SPX": 0.6259430431592854,
+   "QQQ": 0.6783660012709756,
+   "SOX": 0.6240776987087729,
+   "IGV": 0.49310645908449546
+  },
+  "beta_126d": {
+   "SPX": 2.3743441816329613,
+   "QQQ": 1.5897969231532232,
+   "SOX": 0.6590336957421322,
+   "IGV": 0.9601094232671255
+  },
+  "corr_2022": {
+   "SPX": 0.7044792494693497,
+   "QQQ": 0.6762027642358491,
+   "SOX": 0.6127253744204756,
+   "IGV": 0.6620488274820854
+  },
+  "us10y": {
+   "last": 4.841,
+   "chg_63d_bp": -16.500000000000004,
+   "chg_252d_bp": 68.80000000000007,
+   "cy2022_bp": 236.59999999999997,
+   "date": "2026-12-15"
+  },
+  "dxy": {
+   "last": 106.242,
+   "chg_63d": 0.06014069750037421,
+   "chg_252d": 0.08351605764229553
+  },
+  "bench_perf": {
+   "ORCL": {
+    "21": -0.13585959313921026,
+    "63": -0.24336406817546807,
+    "126": -0.42483937768810076,
+    "252": -0.42980470600621157
+   },
+   "SPX": {
+    "21": -0.08836804568303036,
+    "63": -0.08717777592391762,
+    "126": -0.08225962344934457,
+    "252": 0.009672760720740747
+   },
+   "QQQ": {
+    "21": -0.07848328406065685,
+    "63": -0.1109518674083324,
+    "126": -0.14157509659386736,
+    "252": 0.021039079560640106
+   },
+   "SOX": {
+    "21": -0.1287300716847859,
+    "63": -0.21393366420990245,
+    "126": -0.3350355863179534,
+    "252": 0.25685709513088884
+   },
+   "IGV": {
+    "21": -0.0453602134598281,
+    "63": -0.07964939024390238,
+    "126": 0.05723979424318704,
+    "252": -0.10530702973048078
+   }
+  },
+  "momentum_12_1": -0.34015897246933724,
+  "fomc": {
+   "last": "09/12/2026: +25bp to 4.00-4.25% (12-0)",
+   "prior": "28/10/2026: hold 3.75-4.00%",
+   "next": "26-27/01/2027",
+   "src": "federalreserve.gov statements"
+  },
+  "capex_intensity_peers": {
+   "ORCL": 1.2139111659469464,
+   "MSFT": 0.39233067297839486,
+   "AMZN": 0.26984845539873725,
+   "IBM": 0.016817427148336863,
+   "CRM": 0.013794168928910371,
+   "CRWV": 2.7936475824398137
+  },
+  "factor": {
+   "beta_1y_daily": 2.2177700143011583,
+   "beta_2y_weekly": 1.7728845728927813,
+   "momentum_12_1": -0.34015897246933724,
+   "value_pe_pctile": 0.01674641148325359,
+   "quality_roic_ltm": 0.1410356018834265,
+   "growth_rev_ltm": 0.2752
+  }
+ },
+ "m10": {
+  "atr": 7.08450137269445,
+  "atr_pct": 0.06540344694141849,
+  "phase_1d": {
+   "phase": "Stage 4 (decline)",
+   "sma200_slope_20d": -0.030117099671185033,
+   "sma50_slope_20d": -0.11838555121326533,
+   "repair_tag": false,
+   "close_vs_ema20": 0.022960234177069827,
+   "close_vs_ema50": -0.07499543954611165,
+   "close_vs_sma100": -0.17917443073791717,
+   "close_vs_sma200": -0.27424466370164713,
+   "ema20_slope_5d": -0.03221039476707288
+  },
+  "phase_1w": {
+   "phase": "Stage 4 (decline)",
+   "sma30w": 140.62566666666666,
+   "sma30w_slope_4w": -0.07512117910392146,
+   "sma10w": 113.785,
+   "close_w": 108.32,
+   "rsi_w": 39.90320073445746,
+   "close_vs_sma30w": -0.2297280961038407
+  },
+  "plans": {
+   "A_support_long": {
+    "setup": "Pullback into 104.95-106.73 (BB mid 104.95, EMA20 105.89, AVWAP 2026-12-15 106.73) that holds on a closing basis; RSI>45 and OBV>13EMA on the hold",
+    "entry_zone": [
+     104.955,
+     106.73
+    ],
+    "entry_ref": 105.8425,
+    "stop_close": 101.41274931365277,
+    "stop_hard": 97.87049862730555,
+    "t1": 114.5,
+    "t2": 129.55328,
+    "rr_t1": 1.954398929646978,
+    "rr_t2": 5.352621779161995,
+    "entry_max_rr": 106.64764958819167,
+    "friction": [
+     "104.95-106.73 (score 3)",
+     "109.21-110.00 (score 2)"
+    ],
+    "stop_pct": -0.041852286995745835,
+    "qualifies_rr": true
+   },
+   "B_breakout_ladder": {
+    "setup": "Daily close > 117.76 (top of 114.50-117.76: Pivot L 2026-07-28 114.50, EMA50 117.10, BB upper 117.76) on RVOL20 >= 1.5",
+    "trigger": 117.7575989548884,
+    "entry_zone": [
+     117.7575989548884,
+     118.39596158819168
+    ],
+    "stop_close": 110.95774931365277,
+    "stop_hard": 107.41549862730555,
+    "t1": 129.55328,
+    "t2": 137.43,
+    "rr_t1": 1.7346973341263723,
+    "rr_t2": 2.8930641239203743,
+    "friction": [
+     "119.79-122.76 (score 3)"
+    ],
+    "stop_pct": -0.0577444657634415,
+    "ladder": [
+     "1/3 on close > 117.76 with RVOL>=1.5",
+     "1/3 on close > top of next zone (SMA50 band) - engine Stage-1 test",
+     "1/3 on first pullback that holds 117.76 on a closing basis"
+    ],
+    "qualifies_rr": true
+   },
+   "C_fade_short": {
+    "setup": "Rejection at 129.55-131.96 (Fib 0.236 129.55, Round 130 130.00, Pivot H 2026-11-11 130.77, Pivot L 2026-09-28 131.58, SMA100 131.96): intraday tag, close back below 129.55; Stage 4 rally-fade",
+    "entry_zone": [
+     129.55328,
+     131.96470000000002
+    ],
+    "entry_ref": 130.75899,
+    "stop_close": 135.50695068634724,
+    "stop_hard": 139.04920137269448,
+    "t1": 122.76,
+    "t2": 106.73,
+    "rr_t1": 1.6847211947228464,
+    "rr_t2": 5.060907532173851,
+    "friction": [
+     "129.55-131.96 (score 4)"
+    ],
+    "stop_pct": 0.0363107782214227,
+    "qualifies_rr": true
+   },
+   "D_exit_levels": {
+    "derisk": "Daily close < 99.34 (failed higher low; Pivot L 2026-11-25 99.34, Round 100 100.00, AVWAP 2026-12-07 100.48) -> cut 1/2",
+    "exit": "Daily close < 92.27 (52W low zone 90.00-92.27) -> exit; Stage 4 continuation",
+    "trim": "Trim into 129.55-131.96 and the 02/06 AVWAP 137.87 (your white line)",
+    "derisk_level": 99.34,
+    "exit_level": 92.27,
+    "avwap_0206": 137.87236847851653,
+    "fib_ext_1272_down": 49.299439999999976
+   }
+  },
+  "repair_rule": "engine: Stage 4/1 repair = close > EMA20 > EMA50; Stage 1 = close > SMA50 with SMA50 slope >= 0",
+  "repair_now": false,
+  "ema20": 105.88876906553367,
+  "ema50": 117.10212536341302,
+  "sma50": 119.7876,
+  "stop_vs_implied_jan": {
+   "planB_stop_pct": -0.0577444657634415,
+   "planA_stop_pct": -0.041852286995745835,
+   "jan_move": 0.14637522768670308,
+   "dec_move": 0.06217668488160294
+  }
+ }
+}

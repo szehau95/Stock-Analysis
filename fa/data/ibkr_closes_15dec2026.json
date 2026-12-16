@@ -1,0 +1,10 @@
+{
+ "_src": "IBKR get_price_history (ONE_DAY bars, regular trading hours, step_count=2), daily bar dated 15/12/2026; accessed 16/12/2026 (Asia/Kuala_Lumpur). Tier 2.",
+ "ORCL": {"open": 103.03, "high": 110.29, "low": 101.58, "close": 108.32, "volume": 67077706},
+ "MSFT": {"close": 422.28, "volume": 15490000},
+ "AMZN": {"close": 250.87},
+ "IBM":  {"close": 265.64},
+ "CRM":  {"close": 161.10},
+ "CRWV": {"close": 41.24},
+ "_note": "TradingView NYSE:ORCL 15/12/2026 bar: close 108.32, volume 98.6M (different volume convention vs IBKR 67.1M - flagged)."
+}
