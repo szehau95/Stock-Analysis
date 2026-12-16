@@ -1,0 +1,510 @@
+{
+ "as_of": "15/12/2026 close (valuation date 16/12/2026)",
+ "current": {
+  "price": 108.32,
+  "shares_m": 3139.447,
+  "mcap": 340064.89904,
+  "debt": 134851,
+  "cash": 34738,
+  "fin_lease": 10515,
+  "op_lease": 42488,
+  "pref": 4954,
+  "ev": 455646.89904,
+  "ev_simple": 440177.89904,
+  "ev_incl_oplease": 498134.89904,
+  "ltm_revenue": 77808.0,
+  "ltm_ebitda": 38905.0,
+  "ltm_ebitda_adj": 45391.0,
+  "ltm_fcf": -43171.0,
+  "ltm_gaap_eps": 5.86,
+  "ltm_nongaap_eps": 7.779999999999999,
+  "fy26_nongaap_eps": 7.55,
+  "ampere_eps": 0.7253593429158111,
+  "fy26_nongaap_ex_ampere": 6.824640657084188,
+  "q2fy27_ng_growth_reported": -0.09734513274336276,
+  "q2fy27_ng_growth_ex_ampere": 0.3293014169688375,
+  "pe_ltm_gaap": 18.484641638225252,
+  "pe_ltm_nongaap": 13.922879177377892,
+  "pe_fy27_guide": 13.37283950617284,
+  "ev_sales_ltm": 5.856041782850093,
+  "ev_sales_fy27_guide": 5.062743322666667,
+  "ev_ebitda_ltm": 11.711782522554941,
+  "ev_ebitda_adj_ltm": 10.038265273732678,
+  "fcf_yield_ltm": -0.12694929738961983,
+  "div_yield": 0.01846381093057607,
+  "eps_g_fy27_vs_fy26": 0.07284768211920523,
+  "eps_g_fy27_vs_fy26_ex_ampere": 0.1868756769767721,
+  "rpo_to_ev": 1.4002070492396608,
+  "nd_ebitda": 2.5732682174527697,
+  "short_pct_shares_out": 0.016327479648485865,
+  "peg_fy27_ex_ampere": 0.7156008594866538,
+  "peg_fy27_reported": 1.8357261503928188,
+  "short_settlement": "2026-11-30",
+  "short_qty": 51259257,
+  "days_to_cover": 1.78
+ },
+ "hist": {
+  "pe": {
+   "current": 18.484641638225252,
+   "pctile_5y": 0.01674641148325359,
+   "min": 14.858934169278994,
+   "p25": 28.307303068209457,
+   "median": 32.473214285714285,
+   "p75": 38.32530021578009,
+   "max": 76.00231481481481,
+   "date_min": "2026-12-07",
+   "date_max": "2025-09-10"
+  },
+  "ev_sales": {
+   "current": 5.8554194941394195,
+   "pctile_5y": 0.050239234449760764,
+   "min": 5.400913263842402,
+   "p25": 6.905357316604751,
+   "median": 7.820961884934139,
+   "p75": 9.648585523747295,
+   "max": 17.233937612253886,
+   "date_min": "2022-06-13",
+   "date_max": "2025-09-10"
+  },
+  "ev_ebitda": {
+   "current": 11.710537977123762,
+   "pctile_5y": 0.003987240829346092,
+   "min": 11.465615606766075,
+   "p25": 18.152583101513585,
+   "median": 19.90085603424645,
+   "p75": 22.957171458461097,
+   "max": 41.54701727870593,
+   "date_min": "2026-12-07",
+   "date_max": "2025-09-10"
+  },
+  "fcf_yield": {
+   "current": -0.1269673752284007,
+   "pctile_5y": 0.0,
+   "min": -0.1269673752284007,
+   "p25": -0.00670867697266574,
+   "median": 0.025273666101594806,
+   "p75": 0.03158730119752329,
+   "max": 0.039229209087236025,
+   "date_min": "2026-12-15",
+   "date_max": "2024-04-30"
+  },
+  "window": "2021-12-16 to 2026-12-15 (1254 sessions)",
+  "basis": "GAAP LTM, point-in-time (fundamentals switch on SEC filing date); EV = mcap + notes + finance leases + preferred - cash & marketable securities",
+  "xbrl_fixes": {
+   "rev": [
+    [
+     "2020-05-31",
+     39068000000.0,
+     10440000000.0
+    ],
+    [
+     "2021-05-31",
+     40479000000.0,
+     11227000000.0
+    ],
+    [
+     "2022-05-31",
+     42440000000.0,
+     11839000000.0
+    ]
+   ],
+   "oi": [],
+   "dep": [],
+   "am": [],
+   "eps": [],
+   "cfo": [],
+   "cap": []
+  }
+ },
+ "peers": [
+  {
+   "ticker": "ORCL",
+   "why": "Subject",
+   "period_end": "2026-11-30",
+   "price": 108.32,
+   "mcap_bn": 340.06489904,
+   "ev_bn": 440.17789904,
+   "rev_ltm_bn": 77.808,
+   "rev_growth": 0.27518560401199665,
+   "op_margin": 0.33100709438618137,
+   "ebitda_ltm_bn": 38.905,
+   "ebitda_margin": 0.5000128521488792,
+   "capex_to_rev": 1.2139111659469464,
+   "pe_ltm": 18.484641638225252,
+   "ev_sales": 5.6572318918363145,
+   "mcap_sales": 4.370564711083693,
+   "ev_ebitda": 11.314172960801953,
+   "fcf_yield": -0.12694929738961983,
+   "notes": ""
+  },
+  {
+   "ticker": "MSFT",
+   "why": "Azure IaaS/AI capacity + SQL Server + Dynamics ERP: overlaps OCI, Database and Fusion/NetSuite",
+   "period_end": "2026-09-30",
+   "price": 422.28,
+   "mcap_bn": 3135.93343541856,
+   "ev_bn": 3106.9054354185596,
+   "rev_ltm_bn": 346.445,
+   "rev_growth": 0.1791383605843193,
+   "op_margin": 0.4710444659325434,
+   "ebitda_ltm_bn": 205.791,
+   "ebitda_margin": 0.5940077068510153,
+   "capex_to_rev": 0.39233067297839486,
+   "pe_ltm": 22.03966597077244,
+   "ev_sales": 8.967961539114606,
+   "mcap_sales": 9.051749730602433,
+   "ev_ebitda": 15.097382467739404,
+   "fcf_yield": 0.01911934715285097,
+   "notes": ""
+  },
+  {
+   "ticker": "AMZN",
+   "why": "AWS is the largest IaaS competitor for AI training/inference capacity; heavy debt-funded capex cycle",
+   "period_end": "2026-09-30",
+   "price": 250.87,
+   "mcap_bn": 2712.69200682622,
+   "ev_bn": 2778.41800682622,
+   "rev_ltm_bn": 797.455,
+   "rev_growth": 0.15350845471771812,
+   "op_margin": 0.13087384241117053,
+   "ebitda_ltm_bn": 183.719,
+   "ebitda_margin": 0.23038165162924554,
+   "capex_to_rev": 0.26984845539873725,
+   "pe_ltm": 20.280517380759903,
+   "ev_sales": 3.4841063217689023,
+   "mcap_sales": 3.4016866241057113,
+   "ev_ebitda": 15.123193609948999,
+   "fcf_yield": -0.017286149655766646,
+   "notes": ""
+  },
+  {
+   "ticker": "IBM",
+   "why": "Closest legacy mix: software licence/support, hardware and services on an enterprise installed base",
+   "period_end": "2026-09-30",
+   "price": 265.64,
+   "mcap_bn": 251.0618906402,
+   "ev_bn": 305.6418906402,
+   "rev_ltm_bn": 69.868,
+   "rev_growth": 0.06826903964649933,
+   "op_margin": NaN,
+   "ebitda_ltm_bn": 17.731,
+   "ebitda_margin": 0.2537785538443923,
+   "capex_to_rev": 0.016817427148336863,
+   "pe_ltm": 22.607659574468084,
+   "ev_sales": 4.374561897294899,
+   "mcap_sales": 3.5933745153747068,
+   "ev_ebitda": 17.237713081055777,
+   "fcf_yield": 0.058376044100630554,
+   "notes": "ST investments stale (2021-03-31) -> excluded; no OperatingIncomeLoss tag: EBITDA proxy = pre-tax + interest + D&A"
+  },
+  {
+   "ticker": "CRM",
+   "why": "SaaS applications vs Fusion Cloud apps and NetSuite",
+   "period_end": "2026-10-31",
+   "price": 161.1,
+   "mcap_bn": 128.2356,
+   "ev_bn": 160.20459999999997,
+   "rev_ltm_bn": 45.309,
+   "rev_growth": 0.12381873651313335,
+   "op_margin": 0.20313844931470568,
+   "ebitda_ltm_bn": 13.2,
+   "ebitda_margin": 0.29133284777858703,
+   "capex_to_rev": 0.013794168928910371,
+   "pe_ltm": 14.32,
+   "ev_sales": 3.5358229049416225,
+   "mcap_sales": 2.830245646560286,
+   "ev_ebitda": 12.136712121212119,
+   "fcf_yield": 0.1126286304271201,
+   "notes": ""
+  },
+  {
+   "ticker": "CRWV",
+   "why": "Pure-play GPU cloud; concentrated, debt-funded AI backlog (OpenAI exposure) - OCI analogue",
+   "period_end": "2026-09-30",
+   "price": 41.24,
+   "mcap_bn": 23.05316,
+   "ev_bn": NaN,
+   "rev_ltm_bn": 9.886,
+   "rev_growth": 1.2958641004513698,
+   "op_margin": -0.007687639085575561,
+   "ebitda_ltm_bn": 5.174,
+   "ebitda_margin": 0.5233663766943152,
+   "capex_to_rev": 2.7936475824398137,
+   "pe_ltm": NaN,
+   "ev_sales": NaN,
+   "mcap_sales": 2.331899656079304,
+   "ev_ebitda": NaN,
+   "fcf_yield": -0.8858221606061816,
+   "notes": "shares = Q diluted wtd avg to 2026-09-30 (class A+B cover count not in XBRL) - PARTIAL; debt NOT FOUND at 2026-09-30 (last tagged 2026-03-31) -> EV NOT FOUND"
+  }
+ ],
+ "peer_median": {
+  "pe_ltm": 21.16009167576617,
+  "ev_sales": 3.9551924011182606,
+  "ev_ebitda": 15.110288038844201,
+  "fcf_yield": 0.01911934715285097,
+  "rev_growth": 0.15350845471771812,
+  "capex_to_rev": 0.26984845539873725
+ },
+ "wacc": {
+  "rf": 0.04841,
+  "beta_raw_2y_weekly": 1.7728845728927813,
+  "beta_blume": 1.5178326638381636,
+  "erp": 0.05,
+  "ke": 0.12430163319190818,
+  "kd_marginal": 0.0787325,
+  "kd_post_tax": 0.062198675,
+  "r_existing_runrate": 0.042128145508578345,
+  "wd": 0.3065347246505211,
+  "wacc": 0.10526492000256879,
+  "tax": 0.21,
+  "g_term": 0.03
+ },
+ "h1fy27": {
+  "rev_bn": 41.434,
+  "fcf_bn": -29.814
+ },
+ "vendor_fin_deducted_m": 25000.0,
+ "scenarios": {
+  "Bull": {
+   "prob": 0.2,
+   "why": "Management path: Q3 top of range, FY30 revenue ~$225bn, FCF positive 2H FY28, FY29 FCF >$30bn; RPO converts on schedule",
+   "fy27_rev": 92.74128,
+   "growth_fy28_31": [
+    0.4,
+    0.35,
+    0.29,
+    0.17
+   ],
+   "fcf_margin_fy28_31": [
+    -0.02,
+    0.18,
+    0.21,
+    0.23
+   ],
+   "terminal_fcf_margin": 0.24,
+   "h2fy27_fcf": -5,
+   "rev": [
+    92.7,
+    129.8,
+    175.3,
+    226.1,
+    264.6,
+    302.1,
+    336.6,
+    365.5,
+    386.7
+   ],
+   "fcf": [
+    -34.8,
+    -2.6,
+    31.6,
+    47.5,
+    60.8,
+    70.2,
+    79.1,
+    86.8,
+    92.8
+   ],
+   "fcff": [
+    -2.6,
+    2.6,
+    36.9,
+    52.8,
+    66.2,
+    75.6,
+    84.4,
+    92.1,
+    98.1
+   ],
+   "ev_bn": 901.965185144941,
+   "value_today": 242.52143296094533,
+   "target_12m": 270.6672431620327,
+   "upside_12m": 1.4987744014220157,
+   "tv_share_of_ev": 0.6712565338116037
+  },
+  "Base": {
+   "prob": 0.5,
+   "why": "FY27 guide met (mid-range); capacity/power slippage + partial OpenAI re-phasing: FY30 revenue ~3/4 of target, FCF breakeven ~1 yr late",
+   "fy27_rev": 91.63012,
+   "growth_fy28_31": [
+    0.27,
+    0.24,
+    0.18,
+    0.13
+   ],
+   "fcf_margin_fy28_31": [
+    -0.1,
+    0.05,
+    0.12,
+    0.16
+   ],
+   "terminal_fcf_margin": 0.19,
+   "h2fy27_fcf": -5,
+   "rev": [
+    91.6,
+    116.4,
+    144.3,
+    170.3,
+    192.4,
+    213.6,
+    232.8,
+    249.1,
+    261.5
+   ],
+   "fcf": [
+    -34.8,
+    -11.6,
+    7.2,
+    20.4,
+    30.8,
+    35.8,
+    40.7,
+    45.5,
+    49.7
+   ],
+   "fcff": [
+    -2.6,
+    -6.5,
+    13.1,
+    26.3,
+    36.7,
+    41.6,
+    46.6,
+    51.3,
+    55.6
+   ],
+   "ev_bn": 491.1137884367231,
+   "value_today": 111.65399143120527,
+   "target_12m": 123.53276491849941,
+   "upside_12m": 0.1404428075932369,
+   "tv_share_of_ev": 0.6981589111268579
+  },
+  "Bear": {
+   "prob": 0.3,
+   "why": "Largest AI customer cuts/re-phases commitments; RPO conversion stalls, idle capacity, more dilution / HY-cost funding",
+   "fy27_rev": 89.7516,
+   "growth_fy28_31": [
+    0.12,
+    0.09,
+    0.07,
+    0.05
+   ],
+   "fcf_margin_fy28_31": [
+    -0.2,
+    -0.06,
+    0.04,
+    0.09
+   ],
+   "terminal_fcf_margin": 0.13,
+   "h2fy27_fcf": -8.0,
+   "rev": [
+    89.8,
+    100.5,
+    109.6,
+    117.2,
+    123.1,
+    128.8,
+    134.2,
+    139.3,
+    144.0
+   ],
+   "fcf": [
+    -37.8,
+    -20.1,
+    -6.6,
+    4.7,
+    11.1,
+    12.9,
+    14.8,
+    16.7,
+    18.7
+   ],
+   "fcff": [
+    -5.6,
+    -14.8,
+    0.0,
+    11.7,
+    18.1,
+    19.9,
+    21.8,
+    23.7,
+    25.7
+   ],
+   "ev_bn": 208.1585956510007,
+   "value_today": 21.52499967382813,
+   "target_12m": 22.20059228774026,
+   "upside_12m": -0.7950462307261793,
+   "tv_share_of_ev": 0.7623001681434002
+  }
+ },
+ "prob_weighted_today": 110.78878220994014,
+ "prob_weighted_12m": 122.56000877797833,
+ "prob_weighted_12m_upside": 0.1314624148631678,
+ "sensitivity_prob_weighted_today": {
+  "2.0%": {
+   "8.5%": 148.0,
+   "9.5%": 118.1,
+   "10.5%": 95.3,
+   "11.5%": 77.5,
+   "12.5%": 63.1
+  },
+  "2.5%": {
+   "8.5%": 161.8,
+   "9.5%": 127.9,
+   "10.5%": 102.6,
+   "11.5%": 83.0,
+   "12.5%": 67.4
+  },
+  "3.0%": {
+   "8.5%": 178.2,
+   "9.5%": 139.2,
+   "10.5%": 110.8,
+   "11.5%": 89.2,
+   "12.5%": 72.2
+  },
+  "3.5%": {
+   "8.5%": 197.8,
+   "9.5%": 152.4,
+   "10.5%": 120.2,
+   "11.5%": 96.1,
+   "12.5%": 77.4
+  },
+  "4.0%": {
+   "8.5%": 221.7,
+   "9.5%": 168.0,
+   "10.5%": 131.0,
+   "11.5%": 103.9,
+   "12.5%": 83.3
+  }
+ },
+ "reverse_dcf": {
+  "base_growth_multiplier": 0.9721803983771735,
+  "implied_fy30_rev_bn": 167.6400479331963,
+  "implied_cagr_fy26_fy30": 0.2560263777455516,
+  "mgmt_fy30_rev_bn": 225,
+  "mgmt_cagr_fy26_fy30": 0.3519167395073297,
+  "implied_steady_fcf_margin_at_mgmt_revenue": 0.11797967578727006,
+  "implied_bull_probability_vs_bear": 0.39274389651985164,
+  "fcf_margin_fy21_fy24": [
+   0.34,
+   0.118,
+   0.17,
+   0.223
+  ]
+ },
+ "assumptions": {
+  "ERP": 0.05,
+  "TAX": 0.21,
+  "G_TERM": 0.03,
+  "probs": {
+   "Bull": 0.2,
+   "Base": 0.5,
+   "Bear": 0.3
+  },
+  "ampere_tax": 0.215,
+  "beta": "Blume-adjusted 2Y weekly vs SPX (TA engine)",
+  "vendor_financing": "$25bn planned supplier financing deducted as debt-like",
+  "scenario_paths": "revenue growth, FCF margins, probabilities = analyst ASSUMPTIONS anchored to company guidance 14/12/2026"
+ }
+}

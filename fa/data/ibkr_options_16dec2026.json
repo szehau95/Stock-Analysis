@@ -1,0 +1,26 @@
+{
+ "_src": "IBKR get_option_data, ORCL options, quotes captured 16/12/2026 during US overnight session (indicative, wide spreads; IBKR IV fields invalid). Underlying ref close 15/12/2026 108.32; overnight last 109.60-110.00. Tier 2. Accessed 16/12/2026 (Asia/Kuala_Lumpur).",
+ "quotes": [
+  {"exp": "2026-12-18", "strike": 108, "right": "C", "bid": 3.0, "ask": 4.6},
+  {"exp": "2026-12-18", "strike": 108, "right": "P", "bid": 2.85, "ask": 3.6},
+  {"exp": "2026-12-18", "strike": 109, "right": "C", "bid": 2.5, "ask": 4.95},
+  {"exp": "2026-12-18", "strike": 109, "right": "P", "bid": 2.97, "ask": 4.65},
+  {"exp": "2026-12-18", "strike": 110, "right": "C", "bid": 2.5, "ask": 2.9},
+  {"exp": "2026-12-18", "strike": 110, "right": "P", "bid": 3.2, "ask": 4.7},
+  {"exp": "2027-01-15", "strike": 100, "right": "P", "bid": 2.23, "ask": 5.0},
+  {"exp": "2027-01-15", "strike": 105, "right": "C", "bid": 7.85, "ask": 11.55},
+  {"exp": "2027-01-15", "strike": 105, "right": "P", "bid": 4.3, "ask": 8.3},
+  {"exp": "2027-01-15", "strike": 110, "right": "C", "bid": 6.0, "ask": 8.2},
+  {"exp": "2027-01-15", "strike": 110, "right": "P", "bid": 7.7, "ask": 10.25},
+  {"exp": "2027-01-15", "strike": 115, "right": "C", "bid": 4.75, "ask": 5.25},
+  {"exp": "2027-03-19", "strike": 100, "right": "P", "bid": 9.3, "ask": 11.05},
+  {"exp": "2027-03-19", "strike": 105, "right": "C", "bid": 14.1, "ask": 18.45},
+  {"exp": "2027-03-19", "strike": 105, "right": "P", "bid": 10.0, "ask": 13.7},
+  {"exp": "2027-03-19", "strike": 110, "right": "C", "bid": 11.95, "ask": 15.0},
+  {"exp": "2027-03-19", "strike": 110, "right": "P", "bid": 12.5, "ask": 16.7},
+  {"exp": "2027-03-19", "strike": 120, "right": "C", "bid": 7.95, "ask": 11.35}
+ ],
+ "open_interest": {"2026-12-18 110C": 28384, "2027-01-15 110P": 18720, "2027-01-15 100P": 18618, "2027-01-15 110C": 18190, "2027-03-19 100P": 16044},
+ "volume_15dec2026": {"calls": 357056, "puts": 293540, "avg_calls": 205568, "avg_puts": 142841},
+ "snapshot_15dec2026": {"iv_ann": 0.616, "hv30": 0.807, "iv_pctile_52w": 0.56, "high_52w": 249.38, "low_52w": 92.27, "ytd": -0.4322, "avg90d_usd_vol_bn": 3.97, "div_yield": 0.0203}
+}

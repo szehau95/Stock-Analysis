@@ -1,0 +1,1867 @@
+{
+ "as_of": "15/12/2026 close",
+ "accessed": "16/12/2026 (Asia/Kuala_Lumpur)",
+ "price": 108.32,
+ "verdict": {
+  "rating": "NEUTRAL",
+  "conviction": "L",
+  "t12": {
+   "base": 123.53276491849941,
+   "bull": 270.6672431620327,
+   "bear": 22.20059228774026,
+   "pw": 122.56000877797833
+  },
+  "up12": {
+   "base": 0.1404428075932369,
+   "bull": 1.4987744014220157,
+   "bear": -0.7950462307261793,
+   "pw": 0.1314624148631678
+  },
+  "tactical": "WAIT",
+  "trigger": "BUY only on a daily close > 117.76 with RVOL20 >= 1.5 (EMA50 + BB-upper reclaim)",
+  "entry": "117.76-118.40",
+  "stop": "close < 110.96 | hard 107.42",
+  "t1": "129.55",
+  "t2": "137.43",
+  "rr": "1.73",
+  "alt": "Alt: pullback that holds 104.95-106.65: stop close < 101.41 | hard 97.87; T1 114.50 / T2 129.55; R/R 1.95",
+  "change_call": "Q3 FY27 RPO (~10/03/2027, ESTIMATED): back above $664bn on diversified contracts -> OVERWEIGHT; another q/q fall or disclosed AI-customer re-phasing -> UNDERWEIGHT",
+  "weakest": "Technical (Stage 4 1D/1W). It is why the action is WAIT, not BUY, despite 5Y-low multiples; NEUTRAL, not UNDERWEIGHT, because price already embeds FY30 revenue of ~$168bn vs the >=$225bn target and the guide keeps clearing named consensus",
+  "kill": "Plan B stop: daily close < 110.96; holders: close < 99.34 cut 1/2, close < 92.27 exit",
+  "pillars": [
+   {
+    "p": "Fundamental",
+    "s": "MIXED",
+    "why": "Rev +38% Q2, guide > named consensus, 4/4 qtrs at/above top of range | LTM FCF -$43.2bn, RPO -3.9% q/q, S&P BBB-"
+   },
+   {
+    "p": "Valuation",
+    "s": "FAIR",
+    "why": "5Y-low multiples (GAAP P/E 2nd pct) but prob-weighted 12M $122.56 (+13.1%) ~ cost of equity 12.4%"
+   },
+   {
+    "p": "Technical",
+    "s": "NEGATIVE",
+    "why": "Stage 4 on 1D and 1W; close -27.4% vs SMA200; Mansfield RS -26.2 vs SPX"
+   },
+   {
+    "p": "Positioning",
+    "s": "NEUTRAL",
+    "why": "SI 1.6% of shares, DTC 1.78; P/C vol 0.82 vs 0.69 avg; put skew +10 vol pts"
+   }
+  ]
+ },
+ "cover_md": "**NYSE:ORCL | 108.32 (close 15/12/2026; +9.72 / +9.86% on the Q2 FY27 print; overnight 109.60-110.00, IBKR indicative)**\n\n| | |\n|---|---|\n| Rating | **NEUTRAL**, conviction **L** |\n| 12M | Base **$124** (+14%) / Bull $271 (+150%) / Bear $22 (-80%); prob-wtd 20/50/30 **$123** (+13%) |\n| Tactical | **WAIT**. BUY only on a daily close > 117.76 with RVOL >= 1.5 |\n| Entry | 117.76-118.40 (on trigger) |\n| Stop | close < 110.96; hard 107.42 |\n| T1 / T2 | 129.55 / 137.43 |\n| R/R | 1.73 to T1 |\n| Alt plan | Pullback that holds 104.95-106.65: stop 101.41, T1 114.50, R/R 1.95 |\n| Valuation | P/E 13.4x FY27 guide floor (NTM consensus NOT FOUND); GAAP LTM P/E 18.5x (2nd pct, 5Y); EV/EBITDA 11.7x (0th pct); FCF yield -12.7% (0th pct, 5Y low) |\n| Earnings quality | ADJUSTED-BUT-FAIR. Recurring restructuring; SBC excluded; prepayments are 40% of 1H CFO |\n| Next catalyst | FOMC 27/01/2027; Q3 FY27 results ~10/03/2027 (ESTIMATED) |\n| #1 risk | AI-customer concentration: OpenAI >50% of RPO (BofA via CNBC). RPO -3.9% q/q, -7.8% vs StreetAccount |\n| Data confidence | PARTIAL. Filings VERIFIED; consensus and ratings SECONDARY; 13F, float, full-12M Form 4 and CPI/NFP dates NOT FOUND |\n",
+ "thesis": [
+  {
+   "h": "Growth is real, and guided above the Street",
+   "pts": [
+    "Q2 FY27 revenue $22.1bn (+38%); IaaS +146%, now 45% of revenue",
+    "Q3 guide midpoint $23.72bn vs LSEG $23.35bn (+1.6%); cloud +3.9% vs StreetAccount",
+    "Last 4 quarters landed at or above the top of the revenue and EPS guidance range",
+    "EPS beat in 6 of 8 quarters (LSEG)"
+   ]
+  },
+  {
+   "h": "Cash and backlog quality are the debate",
+   "pts": [
+    "LTM FCF -$43.2bn: capex $94.5bn = 121% of revenue",
+    "RPO $638bn: -3.9% q/q and -7.8% vs StreetAccount; an approximate walk leaves a $46bn shortfall unexplained",
+    "Customer prepayments = 40% of 1H FY27 operating cash flow",
+    "OpenAI >50% of RPO (BofA, via CNBC 11/06/2026); S&P BBB- (09/07/2026)"
+   ]
+  },
+  {
+   "h": "Price discounts a haircut, not a break",
+   "pts": [
+    "Reverse DCF: FY30 revenue ~$168bn vs the >=$225bn target (25.6% vs 35.2% CAGR)",
+    "GAAP LTM P/E 18.5x = 2nd pct of the 5Y range; EV/EBITDA 11.7x = 0th pct",
+    "Equity is levered to OCI execution: 12M bear $22 / base $124 / bull $271",
+    "Market-implied odds of management's path: ~39%"
+   ]
+  }
+ ],
+ "seg_table": [
+  [
+   "FY26 (10-K Note 13)",
+   "Revenue",
+   "Mix",
+   "YoY",
+   "Margin",
+   "Margin FY25",
+   "Q2 FY27 margin",
+   "Q2 FY26 margin"
+  ],
+  [
+   "Cloud & software",
+   "$58.5bn",
+   "87%",
+   "+18.9%",
+   "58.9%",
+   "62.8%",
+   "53.9%",
+   "59.0%"
+  ],
+  [
+   "Hardware",
+   "$3.1bn",
+   "5%",
+   "+5.0%",
+   "65.4%",
+   "65.3%",
+   "59.9%",
+   "66.0%"
+  ],
+  [
+   "Services",
+   "$5.7bn",
+   "9%",
+   "+9.7%",
+   "26.7%",
+   "19.0%",
+   "28.4%",
+   "24.1%"
+  ],
+  [
+   "Total",
+   "$67.4bn",
+   "100%",
+   "+17.3%",
+   "56.4%",
+   "59.0%",
+   "-",
+   "-"
+  ]
+ ],
+ "off_table": [
+  [
+   "Offering",
+   "FY26",
+   "FY26 YoY",
+   "Q2 FY27",
+   "Q2 mix",
+   "Q2 YoY"
+  ],
+  [
+   "Cloud infrastructure (IaaS)",
+   "$18.1bn",
+   "+76.9%",
+   "$10.04bn",
+   "45%",
+   "+146%"
+  ],
+  [
+   "Cloud applications (SaaS)",
+   "$15.9bn",
+   "+11.3%",
+   "$4.29bn",
+   "19%",
+   "+10%"
+  ],
+  [
+   "Software support",
+   "$19.8bn",
+   "+1.4%",
+   "$4.84bn",
+   "22%",
+   "n/d"
+  ],
+  [
+   "Software license",
+   "$4.7bn",
+   "-8.9%",
+   "$0.79bn",
+   "4%",
+   "n/d"
+  ],
+  [
+   "Hardware",
+   "$3.1bn",
+   "+5.0%",
+   "$0.72bn",
+   "3%",
+   "n/d"
+  ],
+  [
+   "Services",
+   "$5.7bn",
+   "+9.7%",
+   "$1.40bn",
+   "6%",
+   "n/d"
+  ]
+ ],
+ "off_chart": {
+  "labels": [
+   "IaaS (+146% YoY)",
+   "SaaS (+10% YoY)",
+   "Support",
+   "License",
+   "Hardware",
+   "Services"
+  ],
+  "values": [
+   10037,
+   4291,
+   4844,
+   793,
+   723,
+   1401
+  ],
+  "total": 22089
+ },
+ "biz_facts": [
+  [
+   "Geography Q2 FY27",
+   "Americas 74% (+56%), EMEA 17% (+1%), APAC 9% (+5%)"
+  ],
+  [
+   "Customer concentration",
+   "No customer >=10% of revenue in FY24-26; risk factor: \"more concentrated among a number of large customers\" (10-K, 22/06/2026)"
+  ],
+  [
+   "Backlog concentration",
+   "OpenAI >50% of RPO (BofA, via CNBC 11/06/2026); >=$300bn of $523bn (D.A. Davidson, Feb 2026) - SECONDARY, STALE"
+  ],
+  [
+   "Backlog duration",
+   "RPO $638bn = 8.2x LTM revenue; ~12% due within 12M at 31/05/2026 (~$77bn)"
+  ],
+  [
+   "Moat",
+   "Switching costs: support $19.8bn FY26, C&S margin 59%. Scale: PP&E $152.8bn, LTM capex $94.5bn"
+  ],
+  [
+   "Capital allocation",
+   "LTM buyback $0 vs SBC $4.8bn; equity issued $31.2bn; shares out +9.3% YoY; ROIC 29% FY21 -> 14% LTM"
+  ],
+  [
+   "Insiders (Form 4)",
+   "15/09-07/12/2026 only: net -11,075 sh (sales 36,075; 1 director buy 25,000); 11 Form 144 in 12M - PARTIAL"
+  ]
+ ],
+ "rpo_callout": {
+  "rpo_bn": 638,
+  "x_ltm_rev": 8.19967098498869,
+  "due12m_bn": 76.56,
+  "qoq": -0.03915662650602414,
+  "vs_sa": -0.0778081320555628
+ },
+ "score_table": [
+  [
+   "$m / FY (May)",
+   "FY22",
+   "FY23",
+   "FY24",
+   "FY25",
+   "FY26",
+   "LTM Q2 FY27"
+  ],
+  [
+   "Revenue",
+   "42,440",
+   "49,954",
+   "52,961",
+   "57,399",
+   "67,357",
+   "77,808"
+  ],
+  [
+   "  growth",
+   "+4.8%",
+   "+17.7%",
+   "+6.0%",
+   "+8.4%",
+   "+17.3%",
+   "+27.5%"
+  ],
+  [
+   "Operating income (GAAP)",
+   "10,926",
+   "13,093",
+   "15,353",
+   "17,678",
+   "20,606",
+   "25,755"
+  ],
+  [
+   "  op. margin",
+   "25.7%",
+   "26.2%",
+   "29.0%",
+   "30.8%",
+   "30.6%",
+   "33.1%"
+  ],
+  [
+   "Diluted EPS (GAAP)",
+   "2.41",
+   "3.07",
+   "3.71",
+   "4.34",
+   "5.83",
+   "5.86"
+  ],
+  [
+   "  growth",
+   "-47.0%",
+   "+27.4%",
+   "+20.8%",
+   "+17.0%",
+   "+34.3%",
+   "+10.2%"
+  ],
+  [
+   "CFO",
+   "9,539",
+   "17,165",
+   "18,673",
+   "20,821",
+   "31,977",
+   "51,281"
+  ],
+  [
+   "Capex",
+   "4,511",
+   "8,695",
+   "6,866",
+   "21,215",
+   "55,663",
+   "94,452"
+  ],
+  [
+   "  capex % rev",
+   "10.6%",
+   "17.4%",
+   "13.0%",
+   "37.0%",
+   "82.6%",
+   "121.4%"
+  ],
+  [
+   "FCF",
+   "5,028",
+   "8,470",
+   "11,807",
+   "-394",
+   "-23,686",
+   "-43,171"
+  ],
+  [
+   "  FCF margin",
+   "11.8%",
+   "17.0%",
+   "22.3%",
+   "-0.7%",
+   "-35.2%",
+   "-55.5%"
+  ],
+  [
+   "  FCF / net income",
+   "0.75",
+   "1.00",
+   "1.13",
+   "-0.03",
+   "-1.39",
+   "-2.43"
+  ],
+  [
+   "SBC % revenue",
+   "6.2%",
+   "7.1%",
+   "7.5%",
+   "8.1%",
+   "7.1%",
+   "6.2%"
+  ],
+  [
+   "ROIC",
+   "21.2%",
+   "18.9%",
+   "16.5%",
+   "16.6%",
+   "14.9%",
+   "14.1%"
+  ],
+  [
+   "Net debt / EBITDA",
+   "3.8x",
+   "4.2x",
+   "3.5x",
+   "3.4x",
+   "3.3x",
+   "2.6x"
+  ],
+  [
+   "Diluted shares (m)",
+   "2,786",
+   "2,766",
+   "2,823",
+   "2,866",
+   "2,914",
+   "3,092"
+  ]
+ ],
+ "score_chart": {
+  "labels": [
+   "FY22",
+   "FY23",
+   "FY24",
+   "FY25",
+   "FY26",
+   "LTM"
+  ],
+  "rev": [
+   42.44,
+   49.954,
+   52.961,
+   57.399,
+   67.357,
+   77.808
+  ],
+  "fcf": [
+   5.028,
+   8.47,
+   11.807,
+   -0.394,
+   -23.686,
+   -43.171
+  ]
+ },
+ "bs_facts": [
+  [
+   "Net debt 30/11/2026",
+   "$100.1bn; 2.57x EBITDA (3.94x incl. leases)"
+  ],
+  [
+   "Interest cover LTM",
+   "4.6x (EBIT / interest)"
+  ],
+  [
+   "Maturities (STALE)",
+   "At 31/05/2026: FY27 $7.2bn, FY28 $10.1bn, FY29 $5.5bn; + $10bn notes Nov-2026"
+  ],
+  [
+   "Ratings",
+   "S&P BBB-/stable (cut 09/07/2026; trigger >4.5x); Moody's Baa2/neg.; Fitch NOT FOUND"
+  ],
+  [
+   "Growth FY21-26",
+   "Revenue CAGR 10.7%; GAAP EPS 5.1%; diluted shares -0.7%/yr"
+  ]
+ ],
+ "eq_bridge": [
+  [
+   "Q2 FY27 ($m)",
+   "Operating income",
+   "EPS"
+  ],
+  [
+   "GAAP",
+   "7,430",
+   "1.58"
+  ],
+  [
+   "+ Stock-based comp",
+   "1,140",
+   "-"
+  ],
+  [
+   "+ Amortization of intangibles",
+   "179",
+   "-"
+  ],
+  [
+   "+ Restructuring & other",
+   "588",
+   "-"
+  ],
+  [
+   "Non-GAAP",
+   "9,337",
+   "2.04"
+  ],
+  [
+   "Gap (non-GAAP over GAAP)",
+   "20.4% of non-GAAP",
+   "+29.1%"
+  ]
+ ],
+ "eq_flags": [
+  [
+   "Check",
+   "Evidence (computed)",
+   "Read"
+  ],
+  [
+   "Restructuring",
+   "Every year FY21-FY26; FY26 1,779, LTM 1,688 = 6.6% of GAAP OI",
+   "Recurring: treat as cost"
+  ],
+  [
+   "SBC excluded",
+   "6.2% of revenue; 60% of the Q2 gap",
+   "Real cost: no buyback offset"
+  ],
+  [
+   "One-off gain",
+   "Q2 FY26 non-GAAP incl. $2.7bn Ampere gain (~$0.73/sh); Q2 EPS growth -9.7% reported, +32.9% ex-gain",
+   "Comps distorted, disclosed"
+  ],
+  [
+   "Cash flow support",
+   "Prepayments 11,867 = 40% of 1H CFO; ST capex financing 4,009",
+   "OCF flattered, timing"
+  ],
+  [
+   "Depreciation ramp",
+   "Q2 depreciation +147% YoY; D&A 19.8% of revenue (Q2 FY26 13.1%); capex/D&A 7.2x",
+   "Margin headwind ahead"
+  ],
+  [
+   "Accruals",
+   "Simple (NI-CFO)/assets LTM -12.3%; cash-flow method +22.7% (capex-driven)",
+   "No working-capital red flag"
+  ],
+  [
+   "DSO",
+   "56.2 days Q2 FY27 (+2.8 YoY); range 49-57 over 10Q",
+   "Stable"
+  ],
+  [
+   "Tax",
+   "GAAP LTM 18.0%; Q2 GAAP 20.5% / non-GAAP 21.5%",
+   "Normal range"
+  ],
+  [
+   "Audit & filings",
+   "EY (PCAOB 42); ICFR effective 31/05/2026; 0 10-K/A or 10-Q/A, 0 8-K Item 4.01/4.02 since 22/06/2016",
+   "Clean"
+  ]
+ ],
+ "eq_chart": {
+  "labels": [
+   "FY21",
+   "FY22",
+   "FY23",
+   "FY24",
+   "FY25",
+   "FY26",
+   "LTM"
+  ],
+  "values": [
+   431.0,
+   191.0,
+   490.0,
+   404.0,
+   299.0,
+   1779.0,
+   1688.0
+  ]
+ },
+ "eq_verdict": "ADJUSTED-BUT-FAIR",
+ "guide_table": [
+  [
+   "Item",
+   "Company guide (14/12/2026)",
+   "Named consensus",
+   "Guide vs cons."
+  ],
+  [
+   "Q3 FY27 revenue",
+   "+36-40% USD = $23.38bn-$24.07bn",
+   "$23.35bn (LSEG)",
+   "+1.6% at mid"
+  ],
+  [
+   "Q3 FY27 cloud revenue",
+   "+75-81% USD (~$15.8bn per CNBC)",
+   "$15.21bn (StreetAccount)",
+   "+3.9%"
+  ],
+  [
+   "Q3 FY27 non-GAAP EPS",
+   "$2.03-2.11 (~3.15bn sh)",
+   "$2.03 (provider not named)",
+   "+2.0% at mid"
+  ],
+  [
+   "FY27",
+   "Rev >$90bn; EPS >$8.10; capex $90-95bn",
+   "NOT FOUND (named)",
+   "-"
+  ],
+  [
+   "Cash path",
+   "2H FY27 FCF ~-$5bn; FCF >0 2H FY28; FY29 FCF >$30bn",
+   "NOT FOUND (named)",
+   "-"
+  ],
+  [
+   "FY30",
+   "Revenue >=$225bn (CAGR >35%)",
+   "Reverse DCF: ~$168bn",
+   "Market prices ~75%"
+  ]
+ ],
+ "bm_chart": {
+  "labels": [
+   "Q3 FY25",
+   "Q4 FY25",
+   "Q1 FY26",
+   "Q2 FY26",
+   "Q3 FY26",
+   "Q4 FY26",
+   "Q1 FY27",
+   "Q2 FY27"
+  ],
+  "eps": [
+   -1.342281879194629,
+   3.658536585365857,
+   -0.6756756756756799,
+   37.80487804878048,
+   5.294117647058827,
+   3.5714285714285587,
+   10.344827586206895,
+   7.936507936507953
+  ],
+  "rev": [
+   -1.8068102849200796,
+   1.9884541372674924,
+   -0.731382978723405,
+   -0.9253547193090794,
+   1.6558249556475557,
+   0.41884816753925413,
+   1.0971786833855912,
+   3.658536585365857
+  ]
+ },
+ "track_table": [
+  [
+   "Quarter",
+   "Rev guide",
+   "Rev actual",
+   "EPS guide",
+   "EPS actual",
+   "Top of range?"
+  ],
+  [
+   "Q3 FY26",
+   "+19-21%",
+   "+21.7%",
+   "1.70-1.74",
+   "1.79",
+   "At/above"
+  ],
+  [
+   "Q4 FY26",
+   "+19-20%",
+   "+20.6%",
+   "1.92-1.96",
+   "2.03",
+   "At/above"
+  ],
+  [
+   "Q1 FY27",
+   "+27-29%",
+   "+29.6%",
+   "1.72-1.76",
+   "1.92",
+   "At/above"
+  ],
+  [
+   "Q2 FY27",
+   "+30-34%",
+   "+37.6%",
+   "1.85-1.93",
+   "2.04",
+   "At/above"
+  ]
+ ],
+ "rpo_table": [
+  [
+   "RPO ($bn)",
+   "Q2 FY26",
+   "Q3 FY26",
+   "Q4 FY26",
+   "Q1 FY27",
+   "Q2 FY27"
+  ],
+  [
+   "Actual",
+   "523",
+   "553",
+   "638",
+   "664",
+   "638"
+  ],
+  [
+   "StreetAccount",
+   "501.8",
+   "556.0",
+   "595.7",
+   "630.6",
+   "691.8"
+  ],
+  [
+   "Surprise",
+   "+4.2%",
+   "-0.5%",
+   "+7.1%",
+   "+5.3%",
+   "-7.8%"
+  ]
+ ],
+ "street": "Broker PTs (6, CNBC 15/12/2026): median $251 (+132%), range $180-300, 5/6 Buy/OW; 90-day estimate revisions NOT FOUND",
+ "q2_vs_cons": "Q2 FY27 vs LSEG: EPS $2.04 vs $1.89 (+7.9%); revenue $22.09bn vs $21.32bn (+3.7%). IBKR insight $1.82 conflicts (-3.7%): LSEG wins (named)",
+ "val_table": [
+  [
+   "ORCL @ $108.32",
+   "Current",
+   "5Y pct",
+   "5Y median",
+   "5Y range"
+  ],
+  [
+   "P/E GAAP LTM",
+   "18.5x",
+   "2nd pct",
+   "32.5x",
+   "14.9x-76.0x"
+  ],
+  [
+   "P/E non-GAAP LTM",
+   "13.9x",
+   "n/a",
+   "-",
+   "-"
+  ],
+  [
+   "P/E FY27 guide floor ($8.10)",
+   "13.4x",
+   "n/a",
+   "-",
+   "NTM cons. NOT FOUND"
+  ],
+  [
+   "EV/Sales LTM",
+   "5.9x",
+   "5th pct",
+   "7.8x",
+   "5.4x-17.2x"
+  ],
+  [
+   "EV/EBITDA LTM",
+   "11.7x",
+   "0th pct",
+   "19.9x",
+   "11.5x-41.5x"
+  ],
+  [
+   "FCF yield LTM",
+   "-12.7%",
+   "0th pct",
+   "+2.5%",
+   "-12.7% to +3.9%"
+  ],
+  [
+   "PEG (FY27 guide, ex-Ampere)",
+   "0.72",
+   "-",
+   "-",
+   "reported basis 1.84"
+  ],
+  [
+   "EV / RPO",
+   "0.71x",
+   "-",
+   "-",
+   "-"
+  ],
+  [
+   "Dividend yield",
+   "1.85%",
+   "-",
+   "-",
+   "-"
+  ]
+ ],
+ "peer_table": [
+  [
+   "Peer (why)",
+   "Mkt cap",
+   "EV",
+   "Rev g LTM",
+   "Op margin",
+   "Capex/rev",
+   "P/E LTM",
+   "EV/Sales",
+   "EV/EBITDA",
+   "FCF yld"
+  ],
+  [
+   "ORCL: Subject",
+   "$340bn",
+   "$440bn",
+   "+28%",
+   "33%",
+   "121%",
+   "18.5x",
+   "5.7x",
+   "11.3x",
+   "-12.7%"
+  ],
+  [
+   "MSFT: Azure IaaS/AI capacity + SQL Server + Dynamics ERP: overlaps",
+   "$3,136bn",
+   "$3,107bn",
+   "+18%",
+   "47%",
+   "39%",
+   "22.0x",
+   "9.0x",
+   "15.1x",
+   "+1.9%"
+  ],
+  [
+   "AMZN: AWS is the largest IaaS competitor for AI training/inference",
+   "$2,713bn",
+   "$2,778bn",
+   "+15%",
+   "13%",
+   "27%",
+   "20.3x",
+   "3.5x",
+   "15.1x",
+   "-1.7%"
+  ],
+  [
+   "IBM: Closest legacy mix: software licence/support, hardware and s",
+   "$251bn",
+   "$306bn",
+   "+7%",
+   "NOT FOUND",
+   "2%",
+   "22.6x",
+   "4.4x",
+   "17.2x",
+   "+5.8%"
+  ],
+  [
+   "CRM: SaaS applications vs Fusion Cloud apps and NetSuite",
+   "$128bn",
+   "$160bn",
+   "+12%",
+   "20%",
+   "1%",
+   "14.3x",
+   "3.5x",
+   "12.1x",
+   "+11.3%"
+  ],
+  [
+   "CRWV: Pure-play GPU cloud; concentrated, debt-funded AI backlog (O",
+   "$23bn",
+   "NOT FOUND",
+   "+130%",
+   "-1%",
+   "279%",
+   "NOT FOUND",
+   "NOT FOUND",
+   "NOT FOUND",
+   "-88.6%"
+  ],
+  [
+   "Peer median (ex-ORCL)",
+   "-",
+   "-",
+   "+15%",
+   "-",
+   "27%",
+   "21.2x",
+   "4.0x",
+   "15.1x",
+   "+1.9%"
+  ]
+ ],
+ "peer_notes": "Peer EV = mkt cap + debt - cash (no leases/preferred), ORCL shown on same basis. IBM EBITDA = pre-tax + interest + D&A (no op-income tag). CRWV: shares = diluted wtd avg, debt not tagged at 30/09/2026 -> EV NOT FOUND. NTM multiples NOT FOUND (no named consensus). Peer LTM to 30/09-31/10/2026.",
+ "hist_chart": {
+  "labels": [
+   "31/12/2021",
+   "31/01/2022",
+   "28/02/2022",
+   "31/03/2022",
+   "29/04/2022",
+   "31/05/2022",
+   "30/06/2022",
+   "29/07/2022",
+   "31/08/2022",
+   "30/09/2022",
+   "31/10/2022",
+   "30/11/2022",
+   "30/12/2022",
+   "31/01/2023",
+   "28/02/2023",
+   "31/03/2023",
+   "28/04/2023",
+   "31/05/2023",
+   "30/06/2023",
+   "31/07/2023",
+   "31/08/2023",
+   "29/09/2023",
+   "31/10/2023",
+   "30/11/2023",
+   "29/12/2023",
+   "31/01/2024",
+   "29/02/2024",
+   "28/03/2024",
+   "30/04/2024",
+   "31/05/2024",
+   "28/06/2024",
+   "31/07/2024",
+   "30/08/2024",
+   "30/09/2024",
+   "31/10/2024",
+   "29/11/2024",
+   "31/12/2024",
+   "31/01/2025",
+   "28/02/2025",
+   "31/03/2025",
+   "30/04/2025",
+   "30/05/2025",
+   "30/06/2025",
+   "31/07/2025",
+   "29/08/2025",
+   "30/09/2025",
+   "31/10/2025",
+   "28/11/2025",
+   "31/12/2025",
+   "30/01/2026",
+   "27/02/2026",
+   "31/03/2026",
+   "30/04/2026",
+   "29/05/2026",
+   "30/06/2026",
+   "31/07/2026",
+   "31/08/2026",
+   "30/09/2026",
+   "30/10/2026",
+   "30/11/2026",
+   "15/12/2026"
+  ],
+  "ev_ebitda": [
+   20.58,
+   19.43,
+   18.44,
+   19.69,
+   17.91,
+   17.63,
+   17.1,
+   18.61,
+   17.91,
+   17.56,
+   20.84,
+   21.8,
+   16.35,
+   17.32,
+   17.17,
+   17.75,
+   18.01,
+   19.62,
+   21.01,
+   20.74,
+   21.19,
+   18.46,
+   18.11,
+   19.87,
+   18.05,
+   18.89,
+   18.89,
+   20.17,
+   18.62,
+   19.07,
+   21.64,
+   21.42,
+   21.66,
+   24.65,
+   24.33,
+   26.46,
+   23.95,
+   24.37,
+   23.88,
+   20.24,
+   20.35,
+   23.33,
+   29.26,
+   33.4,
+   30.15,
+   36.08,
+   33.92,
+   26.88,
+   25.52,
+   22.11,
+   19.96,
+   19.11,
+   20.59,
+   27.26,
+   17.81,
+   16.2,
+   18.05,
+   15.25,
+   14.66,
+   12.86,
+   11.71
+  ],
+  "pe": [
+   25.35,
+   23.59,
+   22.08,
+   31.82,
+   28.23,
+   27.66,
+   29.23,
+   32.57,
+   31.03,
+   29.22,
+   37.35,
+   39.73,
+   25.7,
+   27.82,
+   27.48,
+   30.77,
+   31.36,
+   35.08,
+   38.92,
+   38.31,
+   39.34,
+   31.52,
+   30.77,
+   34.59,
+   29.12,
+   30.86,
+   30.85,
+   33.14,
+   30.01,
+   30.92,
+   38.06,
+   37.59,
+   38.08,
+   43.92,
+   43.26,
+   47.64,
+   40.74,
+   41.58,
+   40.6,
+   32.82,
+   33.03,
+   38.86,
+   50.38,
+   58.47,
+   52.1,
+   65.1,
+   60.79,
+   46.75,
+   36.64,
+   30.94,
+   27.33,
+   26.41,
+   28.97,
+   40.54,
+   25.14,
+   22.28,
+   25.58,
+   21.52,
+   20.48,
+   17.31,
+   18.48
+  ]
+ },
+ "scen_table": [
+  [
+   "Scenario",
+   "Prob.",
+   "FY27 rev",
+   "FY30 rev",
+   "Growth FY28-31",
+   "FY29 FCF",
+   "Terminal FCF m.",
+   "Value today",
+   "12M value",
+   "12M upside",
+   "TV % EV"
+  ],
+  [
+   "Bull",
+   "20%",
+   "$92.7bn",
+   "$226bn",
+   "40/35/29/17%",
+   "$31.6bn",
+   "24%",
+   "$243",
+   "$271",
+   "+150%",
+   "67%"
+  ],
+  [
+   "Base",
+   "50%",
+   "$91.6bn",
+   "$170bn",
+   "27/24/18/13%",
+   "$7.2bn",
+   "19%",
+   "$112",
+   "$124",
+   "+14%",
+   "70%"
+  ],
+  [
+   "Bear",
+   "30%",
+   "$89.8bn",
+   "$117bn",
+   "12/9/7/5%",
+   "-$6.6bn",
+   "13%",
+   "$22",
+   "$22",
+   "-80%",
+   "76%"
+  ],
+  [
+   "Prob-weighted",
+   "100%",
+   "-",
+   "-",
+   "-",
+   "-",
+   "-",
+   "$111",
+   "$123",
+   "+13%",
+   "-"
+  ]
+ ],
+ "scen_why": {
+  "Bull": "Management path: Q3 top of range, FY30 revenue ~$225bn, FCF positive 2H FY28, FY29 FCF >$30bn; RPO converts on schedule",
+  "Base": "FY27 guide met (mid-range); capacity/power slippage + partial OpenAI re-phasing: FY30 revenue ~3/4 of target, FCF breakeven ~1 yr late",
+  "Bear": "Largest AI customer cuts/re-phases commitments; RPO conversion stalls, idle capacity, more dilution / HY-cost funding"
+ },
+ "wacc_table": [
+  [
+   "WACC build",
+   "Value",
+   "Source"
+  ],
+  [
+   "Risk-free (US10Y)",
+   "4.84%",
+   "TradingView TVC:US10Y 15/12/2026"
+  ],
+  [
+   "Beta 2Y weekly vs SPX -> Blume",
+   "1.77 -> 1.52",
+   "TA engine, computed"
+  ],
+  [
+   "Equity risk premium",
+   "5.0%",
+   "ASSUMPTION"
+  ],
+  [
+   "Cost of equity",
+   "12.4%",
+   "CAPM"
+  ],
+  [
+   "Pre-tax cost of debt (marginal)",
+   "7.87%",
+   "10-Q: Nov-2026 notes, eff. rates"
+  ],
+  [
+   "Tax rate",
+   "21%",
+   "ASSUMPTION (US statutory)"
+  ],
+  [
+   "Debt weight (debt+fin. lease+pref)",
+   "30.7%",
+   "10-Q, market cap"
+  ],
+  [
+   "WACC",
+   "10.5%",
+   "Computed"
+  ],
+  [
+   "Terminal growth",
+   "3.0%",
+   "ASSUMPTION"
+  ]
+ ],
+ "sens_table": [
+  [
+   "WACC \\ g",
+   "2.0%",
+   "2.5%",
+   "3.0%",
+   "3.5%",
+   "4.0%"
+  ],
+  [
+   "8.5%",
+   "$148",
+   "$162",
+   "$178",
+   "$198",
+   "$222"
+  ],
+  [
+   "9.5%",
+   "$118",
+   "$128",
+   "$139",
+   "$152",
+   "$168"
+  ],
+  [
+   "10.5%",
+   "$95",
+   "$103",
+   "$111",
+   "$120",
+   "$131"
+  ],
+  [
+   "11.5%",
+   "$78",
+   "$83",
+   "$89",
+   "$96",
+   "$104"
+  ],
+  [
+   "12.5%",
+   "$63",
+   "$67",
+   "$72",
+   "$77",
+   "$83"
+  ]
+ ],
+ "rdcf": [
+  "Price implies 97% of base-case growth: FY30 revenue ~$168bn (CAGR 25.6% vs management 35.2%)",
+  "On management's revenue path, price implies a steady FCF margin of 11.8% (FY21-24 actual: 34%, 12%, 17%, 22%)",
+  "Bull vs bear only: price = 39% odds of the bull path"
+ ],
+ "bridge": "Equity = EV - debt $134.9bn - finance leases $10.5bn - preferred $5.0bn + cash $34.7bn - planned vendor financing $25.0bn (ASSUMPTION: debt-like); / 3,139.4m sh. FCFF = company FCF + after-tax interest; mid-year discounting from 16/12/2026; 12M value = value x (1+ke) - $2.00 DPS",
+ "dcf_chart": {
+  "labels": [
+   "Bear",
+   "Base",
+   "Prob-wtd",
+   "Bull",
+   "Street median"
+  ],
+  "values": [
+   22.20059228774026,
+   123.53276491849941,
+   122.56000877797833,
+   270.6672431620327,
+   251.0
+  ]
+ },
+ "zones": [
+  {
+   "lo": 90.0,
+   "hi": 92.27,
+   "score": 4,
+   "side": "support",
+   "label": "Round 90, BB lower, Pivot L 07/12/2026, 52W low",
+   "short": "round 90, BB lower, 52W low, 1 pivot"
+  },
+  {
+   "lo": 99.34,
+   "hi": 100.4770429428762,
+   "score": 3,
+   "side": "support",
+   "label": "Pivot L 25/11/2026, Round 100, AVWAP 07/12/2026",
+   "short": "round 100, AVWAP 07/12, 1 pivot"
+  },
+  {
+   "lo": 104.955,
+   "hi": 106.73,
+   "score": 3,
+   "side": "support",
+   "label": "BB mid, EMA20, AVWAP 15/12/2026",
+   "short": "BB mid, EMA20, AVWAP 15/12"
+  },
+  {
+   "lo": 109.21,
+   "hi": 110.0,
+   "score": 2,
+   "side": "resistance",
+   "label": "Pivot L 06/11/2026, Round 110",
+   "short": "round 110, 1 pivot"
+  },
+  {
+   "lo": 114.5,
+   "hi": 117.7575989548884,
+   "score": 3,
+   "side": "resistance",
+   "label": "Pivot L 28/07/2026, EMA50, BB upper",
+   "short": "EMA50, BB upper, 1 pivot"
+  },
+  {
+   "lo": 119.7876,
+   "hi": 122.76,
+   "score": 3,
+   "side": "resistance",
+   "label": "SMA50, Round 120, Pivot L 22/10/2026",
+   "short": "SMA50, round 120, 1 pivot"
+  },
+  {
+   "lo": 129.55328,
+   "hi": 131.96470000000002,
+   "score": 4,
+   "side": "resistance",
+   "label": "Fib 0.236, Round 130, Pivot H 11/11/2026, Pivot L 28/09/2026, SMA100",
+   "short": "Fib 23.6%, round 130, SMA100, 2 pivots"
+  },
+  {
+   "lo": 137.43,
+   "hi": 140.0,
+   "score": 3,
+   "side": "resistance",
+   "label": "Pivot L 19/08/2026, AVWAP 02/06/2026, Pivot L 16/09/2026, Pivot L 02/09/2026, Round 140",
+   "short": "AVWAP 02/06, round 140, 3 pivots"
+  },
+  {
+   "lo": 146.94,
+   "hi": 150.0,
+   "score": 4,
+   "side": "resistance",
+   "label": "Pivot H 06/10/2026, Pivot H 28/10/2026, Pivot H 09/07/2026, AVWAP 02/01/2026, SMA200, Round 150",
+   "short": "YTD AVWAP, SMA200, round 150, 3 pivots"
+  },
+  {
+   "lo": 152.61836,
+   "hi": 153.6,
+   "score": 2,
+   "side": "resistance",
+   "label": "Fib 0.382, Pivot H 22/09/2026",
+   "short": "Fib 38.2%, 1 pivot"
+  }
+ ],
+ "ta_lines": {
+  "close": 108.32,
+  "ema20": 105.88876906553367,
+  "ema50": 117.10212536341302,
+  "sma50": 119.7876,
+  "sma100": 131.96470000000002,
+  "sma200": 149.25140000000002,
+  "avwap0206": 137.87236847851653,
+  "avwap_ytd": 149.1560201840142,
+  "avwap_low": 100.4770429428762
+ },
+ "ta_table": [
+  [
+   "Signal",
+   "Reading (15/12/2026)"
+  ],
+  [
+   "Trend 1D",
+   "Stage 4 (decline): SMA200 slope -3.0%/20d, SMA50 -11.8%/20d; repair (close>EMA20>EMA50): NO"
+  ],
+  [
+   "Trend 1W",
+   "Stage 4 (decline): 30W SMA 140.63 (slope -7.5%/4w); weekly RSI 39.9"
+  ],
+  [
+   "Fib (250.25 -> 92.27)",
+   "Position 10.2% of swing; 23.6% 129.55, 38.2% 152.62, 50% 171.26"
+  ],
+  [
+   "AVWAP",
+   "02/06/2026 (your white line) 137.87 (-21.4%); YTD 149.16; 07/12 low 100.48"
+  ],
+  [
+   "Momentum",
+   "RSI14 49.5 (5d ago 36.3); bull divergence NO; MACD hist +0.77 (5d ago -0.83)"
+  ],
+  [
+   "13eOBV",
+   "OBV above 13-EMA: YES; +18.7m 20d; +223.7m since 07/12 low"
+  ],
+  [
+   "Volatility",
+   "ATR14 7.08 (6.5%); RV20 83%; BB width 24.4%"
+  ],
+  [
+   "RS (Mansfield)",
+   "QQQ -25.2 | SPX -26.2 | SOX -21.7 | IGV -31.3; beta 1Y 2.22"
+  ]
+ ],
+ "ta_short": [
+  [
+   "Signal",
+   "Reading (15/12/2026)"
+  ],
+  [
+   "Trend",
+   "1D Stage 4 (decline), SMA200 -3.0%/20d; 1W Stage 4 (decline), 30W SMA 140.63; repair (close > EMA20 > EMA50): NO, EMA20 105.89 < EMA50 117.10"
+  ],
+  [
+   "Levels",
+   "Fib: 10.2% of the 250.25->92.27 swing (23.6% 129.55); AVWAP 02/06 (white line) 137.87, close -21.4% below; YTD AVWAP 149.16"
+  ],
+  [
+   "Momentum",
+   "RSI14 49.5 (5d ago 36.3); MACD hist +0.77 (5d ago -0.83); OBV above 13-EMA: YES (+224m sh since 07/12 low)"
+  ],
+  [
+   "Volatility",
+   "ATR14 7.08 (6.5%); RV20 83%; BB width 24.4%; Jan-15 implied move +/-14.6%"
+  ],
+  [
+   "Rel. strength",
+   "Mansfield RS: QQQ -25.2 | SPX -26.2 | SOX -21.7 | IGV -31.3; 1Y beta 2.22"
+  ]
+ ],
+ "plan_table": [
+  [
+   "Plan",
+   "Trigger / setup",
+   "Entry",
+   "Stop (close)",
+   "Hard stop",
+   "T1",
+   "T2",
+   "R/R T1"
+  ],
+  [
+   "A Support long",
+   "Pullback into 104.95-106.73 (BB mid 104.95, EMA20 105.89, AVWAP 15/12/2026 106.73) that holds o",
+   "104.95-106.73",
+   "101.41",
+   "97.87",
+   "114.50",
+   "129.55",
+   "1.95"
+  ],
+  [
+   "B Breakout ladder",
+   "Daily close > 117.76 (top of 114.50-117.76: Pivot L 28/07/2026 114.50, EMA50 117.10, BB upper 1",
+   "117.76-118.40",
+   "110.96",
+   "107.42",
+   "129.55",
+   "137.43",
+   "1.73"
+  ],
+  [
+   "C Fade short",
+   "Rejection at 129.55-131.96 (Fib 0.236 129.55, Round 130 130.00, Pivot H 11/11/2026 130.77, Pivo",
+   "129.55-131.96",
+   "135.51",
+   "139.05",
+   "122.76",
+   "106.73",
+   "1.68"
+  ],
+  [
+   "D Exit levels",
+   "Cut 1/2 on close < 99.34; exit on close < 92.27 (52W low); trim at 129.55-131.96 and 137.87",
+   "-",
+   "99.34",
+   "92.27",
+   "-",
+   "-",
+   "-"
+  ]
+ ],
+ "plan_short": [
+  [
+   "Plan",
+   "Trigger / setup",
+   "Entry",
+   "Stop (close)",
+   "Hard stop",
+   "T1",
+   "T2",
+   "R/R T1"
+  ],
+  [
+   "A Support long",
+   "Pullback holds 104.95-106.73 (BB mid, EMA20, 15/12 AVWAP); max entry 106.65",
+   "104.95-106.65",
+   "101.41",
+   "97.87",
+   "114.50",
+   "129.55",
+   "1.95"
+  ],
+  [
+   "B Breakout (BUY trigger)",
+   "Daily close > 117.76 with RVOL20 >= 1.5 (EMA50 + BB upper reclaim); ladder in thirds",
+   "117.76-118.40",
+   "110.96",
+   "107.42",
+   "129.55",
+   "137.43",
+   "1.73"
+  ],
+  [
+   "C Fade short",
+   "Rejection at 129.55-131.96 (Fib 23.6%, SMA100, Nov pivot)",
+   "129.55-131.96",
+   "135.51",
+   "139.05",
+   "122.76",
+   "106.73",
+   "1.68"
+  ],
+  [
+   "D Holders: exit",
+   "Cut 1/2 on close < 99.34; exit on close < 92.27; trim 129.55-131.96 and 137.87",
+   "-",
+   "99.34",
+   "92.27",
+   "-",
+   "-",
+   "-"
+  ]
+ ],
+ "stop_vs_move": {
+  "labels": [
+   "Plan C stop",
+   "Plan A stop",
+   "Plan B stop",
+   "Implied 18/12",
+   "Implied 15/01",
+   "Implied 19/03"
+  ],
+  "values": [
+   3.63107782214227,
+   4.1852286995745835,
+   5.77444657634415,
+   6.217668488160294,
+   14.637522768670308,
+   25.57103825136612
+  ]
+ },
+ "plan_note": "Engine rules: stop = zone edge -/+ 0.5 ATR (close) / 1.0 ATR (hard); targets = next score>=3 zone at least 1 ATR away. Plan B entry capped at 118.40 to keep R/R >= 1.5; friction inside B: 119.79-122.76 (score 3). Stop distances (A -4.2%, B -5.8%) sit inside the Jan-15 implied move (+/-14.6%): size down.",
+ "cal_table": [
+  [
+   "Date",
+   "Event",
+   "Sessions",
+   "Source"
+  ],
+  [
+   "18/12/2026",
+   "Monthly opex; largest OI Dec 110C",
+   "3",
+   "IBKR option data"
+  ],
+  [
+   "18/12/2026",
+   "OCI securities class action: motion-to-dismiss briefing deadline",
+   "3",
+   "10-Q Q2 FY27"
+  ],
+  [
+   "08/01/2027",
+   "Dividend record date ($0.50/sh)",
+   "16",
+   "Q2 FY27 release"
+  ],
+  [
+   "15/01/2027",
+   "Jan opex; heavy OI 110P / 100P / 110C",
+   "21",
+   "IBKR option data"
+  ],
+  [
+   "25/01/2027",
+   "Dividend payable",
+   "26",
+   "Q2 FY27 release"
+  ],
+  [
+   "26-27/01/2027",
+   "FOMC decision",
+   "28",
+   "federalreserve.gov calendar"
+  ],
+  [
+   "~10/03/2027 (ESTIMATED)",
+   "Q3 FY27 results: RPO, capex, FCF vs -$5bn 2H guide",
+   "57",
+   "Prior Q3 prints 10/03/2025 & 10/03/2026 (CNBC)"
+  ],
+  [
+   "16-17/03/2027",
+   "FOMC + SEP",
+   "62",
+   "federalreserve.gov calendar"
+  ],
+  [
+   "19/03/2027",
+   "Mar opex (spans Q3 print if dated as estimated)",
+   "64",
+   "IBKR option data"
+  ],
+  [
+   "Q3 FY27-FY29",
+   "$263bn of signed operating leases commence (15-19y terms)",
+   "-",
+   "10-Q Q2 FY27"
+  ],
+  [
+   "Rolling",
+   "Rating actions: S&P BBB- (stable), Moody's Baa2 (negative)",
+   "-",
+   "S&P 09/07/2026; Moody's Jul 2026"
+  ],
+  [
+   "NOT FOUND",
+   "CPI / NFP release dates (bls.gov blocked; TradingView calendar quota exhausted)",
+   "-",
+   "-"
+  ]
+ ],
+ "risk_table": [
+  [
+   "#",
+   "Risk",
+   "Prob.",
+   "Impact",
+   "Signpost to watch"
+  ],
+  [
+   "1",
+   "AI-customer concentration: OpenAI commitments re-phased / unfunded",
+   "M-H",
+   "H",
+   "RPO q/q (Q2 -3.9%; ~$46bn unexplained in walk); OpenAI funding news"
+  ],
+  [
+   "2",
+   "Credit: downgrade to high yield (S&P BBB- floor of IG)",
+   "M",
+   "H",
+   "S&P leverage >4.5x; Moody's Baa2 negative outlook; CDS; new-issue yields (Nov-26 7.2-8.7%)"
+  ],
+  [
+   "3",
+   "Funding and dilution: more equity / hybrid issuance",
+   "H",
+   "M",
+   "Share count (+9.3% YoY); ATM / underwritten deals; 2H FY27 FCF vs ~-$5bn"
+  ],
+  [
+   "4",
+   "Build execution: power, GPUs, $263bn leases commencing",
+   "M",
+   "M-H",
+   "Capex vs $90-95bn guide; CIP $48.8bn; lease commencements; delivery timing"
+  ],
+  [
+   "5",
+   "Macro / AI-cycle de-rating at beta ~2.4",
+   "M",
+   "M",
+   "SOX trend (-34% 126d); US10Y >5%; FOMC 27/01/2027"
+  ]
+ ],
+ "breaks": [
+  "RPO falls again q/q at Q3 FY27, or any disclosed AI-customer contract reduction",
+  "FY27 revenue guide cut below $90bn or the FY30 >=$225bn target withdrawn",
+  "S&P downgrade to BB+ (high yield)",
+  "2H FY27 FCF materially worse than ~-$5bn guide",
+  "Weekly close below 92.27 (52W low)"
+ ],
+ "pos_table": [
+  [
+   "Positioning",
+   "Reading",
+   "Source/date"
+  ],
+  [
+   "Short interest",
+   "51.26m sh = 1.63% of shares out; DTC 1.78; +76% since 15/01/2026",
+   "FINRA 30/11/2026"
+  ],
+  [
+   "SI % float",
+   "NOT FOUND (insider holding not retrieved)",
+   "-"
+  ],
+  [
+   "Implied move (straddle)",
+   "18/12/2026 +/-6.2%; 15/01/2027 +/-14.6%; 19/03/2027 +/-25.6%",
+   "IBKR, indicative"
+  ],
+  [
+   "IV / skew",
+   "ATM IV Jan 63%, Mar 64%; IBKR IV 61.6% vs HV30 80.7%; Mar 100P-120C +10.2 vol pts",
+   "IBKR; IV from mids"
+  ],
+  [
+   "Flow 15/12/2026",
+   "P/C volume 0.82 vs 0.69 avg; total 1.87x avg; top OI Dec-18 110C 28,384",
+   "IBKR"
+  ],
+  [
+   "Insiders",
+   "Net -11,075 sh (15/09-07/12/2026 only); 11 Form 144 in 12M",
+   "SEC Form 4/144"
+  ],
+  [
+   "Institutions (13F)",
+   "NOT FOUND (13F aggregation not accessed; quarter-lagged)",
+   "-"
+  ]
+ ],
+ "macro_table": [
+  [
+   "Macro / regime",
+   "Reading",
+   "Source/date"
+  ],
+  [
+   "Fed",
+   "Hiked 25bp to 4.00-4.25% (12-0) on 09/12/2026 after a hold on 28/10/2026; next 26-27/01/2027",
+   "federalreserve.gov"
+  ],
+  [
+   "US10Y / DXY",
+   "4.841% (-17bp 63d, +69bp 252d); DXY 106.2 (+6.0% 63d)",
+   "TradingView 15/12/2026"
+  ],
+  [
+   "126d performance",
+   "ORCL -42% | SPX -8% | QQQ -14% | SOX -34% | IGV +6%",
+   "TradingView, computed"
+  ],
+  [
+   "Factor",
+   "Beta 126d 2.37 vs SPX; corr SOX 0.62 / QQQ 0.68 / IGV 0.49; 12-1M momentum -34%",
+   "Computed"
+  ],
+  [
+   "Last hiking regime (2022)",
+   "ORCL -6% vs SPX -19%, QQQ -33%, IGV -36%; beta then 0.89",
+   "TradingView, computed"
+  ],
+  [
+   "Sector cycle",
+   "AI-capex peak-financing: capex/revenue ORCL 121%, CRWV 279%, MSFT 39%, AMZN 27%",
+   "SEC XBRL, computed"
+  ]
+ ],
+ "si_chart": {
+  "labels": [
+   "15/01/2026",
+   "30/01/2026",
+   "13/02/2026",
+   "27/02/2026",
+   "13/03/2026",
+   "31/03/2026",
+   "15/04/2026",
+   "30/04/2026",
+   "15/05/2026",
+   "29/05/2026",
+   "15/06/2026",
+   "30/06/2026",
+   "15/07/2026",
+   "31/07/2026",
+   "14/08/2026",
+   "31/08/2026",
+   "15/09/2026",
+   "30/09/2026",
+   "15/10/2026",
+   "30/10/2026",
+   "13/11/2026",
+   "30/11/2026"
+  ],
+  "values": [
+   29.096646,
+   34.761104,
+   33.64474,
+   31.499783,
+   30.55314,
+   27.672792,
+   29.340158,
+   31.351305,
+   36.356379,
+   34.872175,
+   37.681841,
+   41.966703,
+   50.068756,
+   50.143917,
+   47.767442,
+   44.597874,
+   50.840436,
+   48.486262,
+   47.521444,
+   46.405138,
+   52.367533,
+   51.259257
+  ]
+ },
+ "kpi": {
+  "chg1d": 0.098580121703854,
+  "chg1d_abs": 9.719999999999999,
+  "si_pct": 0.016327479648485865,
+  "jan_move": 0.14637522768670308,
+  "beta126": 2.3743441816329613,
+  "ke": 0.12430163319190818,
+  "wacc": 0.10526492000256879,
+  "q3_sessions": 57
+ },
+ "reads": {
+  "1": "NEUTRAL / L: prob-weighted 12M $123 (+13%) is roughly the 12.4% cost of equity; WAIT until the tape confirms.",
+  "2": "Own the optionality only on a technical trigger, sized for a +/-15% one-month implied move.",
+  "3": "High-margin installed base funds a low-margin, concentrated AI build: C&S margin 53.9% vs 59.0% a year ago.",
+  "4": "Growth is accelerating (+27.5% LTM) while FCF is -$43.2bn; leverage holds at 2.6x only because of $31.2bn of new equity.",
+  "5": "ADJUSTED-BUT-FAIR: the adjustments are standard but recur every year, and customer prepayments flatter operating cash flow.",
+  "6": "Beats and guidance clear the Street; the miss is backlog (RPO -7.8% vs StreetAccount), and backlog is what the stock trades on.",
+  "7": "Cheapest in 5Y on earnings multiples and below peers on EV/EBITDA (11.3x vs 15.1x median), because FCF yield is the worst in the group bar CRWV.",
+  "8": "At 20/50/30 the DCF gives $123 in 12M (+13%): no edge. The Street median ($251) is effectively our bull case.",
+  "9": "Stage 4 on 1D and 1W, so WAIT. The only BUY is a volume close above 117.76; your 02/06 AVWAP (137.87) is where the downtrend would end.",
+  "10": "Q3 FY27 (~10/03/2027, ESTIMATED) decides the rating: RPO trajectory and 2H FCF vs ~-$5bn.",
+  "11": "Not crowded (SI 1.6%), but macro is a headwind for a beta-2.4 AI-capex proxy: Fed hiking, DXY +6% over 63d.",
+  "12": "Audit passed with gaps disclosed: every figure is traceable to ./fa/data and recomputed in ./fa code."
+ },
+ "confidence": {
+  "1": "PARTIAL",
+  "2": "VERIFIED + SECONDARY",
+  "3": "VERIFIED + SECONDARY",
+  "4": "VERIFIED",
+  "5": "VERIFIED",
+  "6": "SECONDARY",
+  "7": "PARTIAL",
+  "8": "VERIFIED + ASSUMPTIONS",
+  "9": "SECONDARY (computed)",
+  "10": "VERIFIED + ESTIMATED",
+  "11": "PARTIAL",
+  "12": "AUDIT"
+ },
+ "footers": {
+  "1": "Sources: SEC 8-K/10-Q/10-K (Tier 1); TradingView, IBKR, CNBC citing LSEG/StreetAccount and 6 brokers (Tier 2); valuation and plans computed in ./fa",
+  "2": "Sources: Oracle 8-K Ex.99.1 & 10-Q Q2 FY27 (14-15/12/2026); CNBC 11/06, 14/12, 15/12/2026; S&P 09/07/2026; computed in ./fa",
+  "3": "Sources: Oracle 10-K FY26 Notes 1 & 13; 10-Q and 8-K Q2 FY27; CNBC 11/06/2026 (BofA) and 15/12/2026 (D.A. Davidson); SEC Forms 4/144",
+  "4": "Sources: SEC XBRL companyfacts (10-K/10-Q), computed; 10-K FY26 maturities (31/05/2026); S&P 09/07/2026; Moody's 07/2026",
+  "5": "Sources: Oracle 8-K Ex.99.1 Q2 FY27 non-GAAP reconciliation; 10-Q Q2 FY27; 10-K FY26; SEC XBRL; SEC submissions index",
+  "6": "Sources: Oracle 8-K Ex.99.1 (14/12/2026); CNBC 14/12/2026 (LSEG, StreetAccount); CNBC earnings articles 10/03/2025-14/12/2026 (LSEG); CNBC 15/12/2026; IBKR",
+  "7": "Sources: SEC XBRL (ORCL, MSFT, AMZN, IBM, CRM, CRWV); IBKR daily closes 15/12/2026; TradingView NYSE:ORCL 1D; computed",
+  "8": "Sources: Oracle guidance 14/12/2026; 10-Q Q2 FY27 (debt, leases, Nov-2026 notes); TradingView US10Y; ta_engine beta; ASSUMPTIONS labelled",
+  "9": "Sources: TradingView NYSE:ORCL 1D OHLCV 04/08/2020-15/12/2026 + QQQ, SPX, SOX, IGV; ./fa/ta_engine.py",
+  "10": "Sources: federalreserve.gov; Oracle 8-K & 10-Q Q2 FY27; S&P 09/07/2026; Moody's; IBKR options; CNBC (prior Q3 dates)",
+  "11": "Sources: FINRA short interest 30/11/2026; IBKR options & snapshot 15-16/12/2026 (indicative); SEC Forms 4/144; federalreserve.gov; TradingView",
+  "12": "Sources: ./fa/data (raw), ./fa/*.py (code), ./fa/out (results)"
+ }
+}

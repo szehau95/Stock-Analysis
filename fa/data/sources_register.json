@@ -1,0 +1,553 @@
+{
+ "_note": "Facts read from documents (not computable from XBRL companyfacts). Tier per master prompt s.3. accessed = 16/12/2026 (Asia/Kuala_Lumpur).",
+ "pr_q2fy27": {
+  "src": "Oracle 8-K Ex.99.1 (SEC EDGAR acc. 0001193125-26-495937) + investor.oracle.com release 14/12/2026",
+  "tier": 1,
+  "period": "Q2 FY27 (3M to 30/11/2026)",
+  "revenue": 22089,
+  "revenue_yoy_usd": 0.38,
+  "cloud": 14328,
+  "cloud_yoy": 0.8,
+  "iaas": 10037,
+  "iaas_yoy": 1.46,
+  "saas": 4291,
+  "saas_yoy": 0.1,
+  "software": 5637,
+  "software_license": 793,
+  "software_support": 4844,
+  "hardware": 723,
+  "services": 1401,
+  "gaap_op_income": 7430,
+  "nongaap_op_income": 9337,
+  "gaap_opm": 0.34,
+  "nongaap_opm": 0.42,
+  "sbc": 1140,
+  "amort": 179,
+  "restructuring_other": 588,
+  "interest_expense": 1531,
+  "nonop_income": 338,
+  "gaap_ni": 4958,
+  "nongaap_ni": 6393,
+  "pref_div": 81,
+  "gaap_eps": 1.58,
+  "nongaap_eps": 2.04,
+  "nongaap_eps_yago": 2.26,
+  "dil_shares": 3092,
+  "gaap_tax_rate": 0.205,
+  "nongaap_tax_rate": 0.215,
+  "ytd6m_nongaap_eps": 3.96,
+  "ytd6m_gaap_eps": 3.14,
+  "ytd6m_nongaap_op_income": 17488,
+  "ytd6m_revenue": 41434,
+  "rpo_bn": 638,
+  "rpo_yoy_bn": 115,
+  "new_oci_contracts_bn": 42,
+  "ocf_q": 6407,
+  "fcf_q": -24418,
+  "fy26_quarterly_nongaap": "n/a in release",
+  "ampere_gain_q2fy26_bn": 2.7,
+  "intangibles_remaining_amort": 2848
+ },
+ "guidance_14dec2026": {
+  "src": "Oracle Q2 FY27 release 14/12/2026 (8-K Ex.99.1)",
+  "tier": 1,
+  "q3fy27_rev_growth_usd": [
+   0.36,
+   0.4
+  ],
+  "q3fy27_rev_growth_cc": [
+   0.38,
+   0.42
+  ],
+  "q3fy27_cloud_growth_usd": [
+   0.75,
+   0.81
+  ],
+  "q3fy27_cloud_growth_cc": [
+   0.77,
+   0.83
+  ],
+  "q3fy27_nongaap_eps_usd": [
+   2.03,
+   2.11
+  ],
+  "q3fy27_nongaap_eps_cc": [
+   2.07,
+   2.15
+  ],
+  "q3fy27_dil_shares_bn": 3.15,
+  "fy27_revenue_min_bn": 90,
+  "fy27_nongaap_eps_min": 8.1,
+  "fy27_dil_shares_bn": 3.1,
+  "fy27_capex_bn": [
+   90,
+   95
+  ],
+  "fy27_net_cash_capex_bn": 70,
+  "h2fy27_fcf_bn": -5,
+  "fcf_positive_from": "2H FY28",
+  "fy29_fcf_min_bn": 30,
+  "fy30_revenue_min_bn": 225,
+  "fy26_30_rev_cagr_min": 0.35,
+  "deferred_upfront_cash_bn": {
+   "customer_prepayments": 40,
+   "customer_provided_hardware": 45,
+   "vendor_financing": 25,
+   "total": 110
+  },
+  "funding": "fully funded for FY27-FY30 investment cycle, excluding refinancing of existing debt",
+  "dividend": {
+   "dps_q": 0.5,
+   "record": "08/01/2027",
+   "pay": "25/01/2027"
+  }
+ },
+ "tenq_q2fy27": {
+  "src": "Oracle 10-Q (SEC EDGAR acc. 0001193125-26-497485, filed 15/12/2026) statements + XBRL R pages",
+  "tier": 1,
+  "segments_q": {
+   "cloud_software": [
+    19965,
+    10765
+   ],
+   "hardware": [
+    723,
+    433
+   ],
+   "services": [
+    1401,
+    398
+   ]
+  },
+  "segments_q_yago": {
+   "cloud_software": [
+    13854,
+    8177
+   ],
+   "hardware": [
+    776,
+    512
+   ],
+   "services": [
+    1428,
+    344
+   ]
+  },
+  "geo_q": {
+   "americas": 16372,
+   "emea": 3791,
+   "apac": 1926
+  },
+  "geo_q_yago": {
+   "americas": 10467,
+   "emea": 3760,
+   "apac": 1831
+  },
+  "debt_current": 9924,
+  "debt_noncurrent": 124927,
+  "cash": 33884,
+  "mkt_sec": 854,
+  "nov2026_notes": [
+   {
+    "maturity": "Nov-2029",
+    "par": 2000,
+    "eff_rate": 0.0721
+   },
+   {
+    "maturity": "Nov-2031",
+    "par": 1750,
+    "eff_rate": 0.0756
+   },
+   {
+    "maturity": "Nov-2033",
+    "par": 2250,
+    "eff_rate": 0.0793
+   },
+   {
+    "maturity": "Feb-2037",
+    "par": 2500,
+    "eff_rate": 0.0807
+   },
+   {
+    "maturity": "Nov-2046",
+    "par": 1500,
+    "eff_rate": 0.0871
+   }
+  ],
+  "revolver_supplier_credit_bn": 15.7,
+  "revolver_drawn": 0,
+  "op_lease_liab": 42488,
+  "fin_lease_liab": 10515,
+  "leases_not_commenced_bn": 263,
+  "leases_not_commenced_start": "Q3 FY27 to FY29",
+  "leases_not_commenced_term_yrs": [
+   15,
+   19
+  ],
+  "purchase_obligations": 62196,
+  "ppe_net": 152787,
+  "cip": 48796,
+  "accum_dep": 29581,
+  "atm_q1fy27": {
+   "shares_m": 141,
+   "net_proceeds_bn": 19.9
+  },
+  "underwritten_q2fy27": {
+   "shares_m": 86.2,
+   "price": 116.0,
+   "net_proceeds_bn": 9.9
+  },
+  "pref_series_d": {
+   "desc": "6.50% Series D Mandatory Convertible Preferred",
+   "carrying": 4954,
+   "pref_div_per_share_q": 1625,
+   "conversion_terms": "NOT FOUND"
+  },
+  "buyback_remaining_bn": 6.3,
+  "shares_out_10dec2026": 3139.447,
+  "customer_prepayments_6m": 11867,
+  "st_financing_capex_6m": 4009,
+  "restructuring_plan_fy26_total_est": 2803,
+  "legal": [
+   "Securities class action re OCI (D. Del., filed 03/02/2026) - motion to dismiss pending, briefing to 18/12/2026",
+   "Netherlands privacy class action - remanded 17/07/2026"
+  ],
+  "rpo_next12m_pct": "NOT FOUND for 30/11/2026 (10-Q note not extracted); 10-K FY26 gives ~12% at 31/05/2026",
+  "customer_concentration_10pct": "NOT FOUND"
+ },
+ "tenk_fy26": {
+  "src": "Oracle 10-K FY26 (SEC acc. 0001193125-26-277521)",
+  "tier": 1,
+  "auditor": "Ernst & Young LLP, San Jose CA (PCAOB ID 42)",
+  "icfr_effective_31may2026": true,
+  "item9a_text": "NOT FOUND (not reached)",
+  "debt_maturities_31may2026": {
+   "FY27": 7210,
+   "FY28": 10145,
+   "FY29": 5500,
+   "FY30": 7250,
+   "FY31": 9750,
+   "thereafter": 90250,
+   "total": 130105
+  },
+  "concentration_risk_factor": "In certain OCI offerings, we are more concentrated among a number of large customers",
+  "src_segments": "Oracle 10-K FY26, Note 13 Segment Information + Note 1 (SEC XBRL viewer R24/R86-R89/R12/R4 of acc. 0001193125-26-277521), read 16/12/2026",
+  "segments_fy26": {
+   "cloud_software": [
+    58530,
+    34468
+   ],
+   "hardware": [
+    3084,
+    2017
+   ],
+   "services": [
+    5743,
+    1533
+   ],
+   "total": [
+    67357,
+    38018
+   ]
+  },
+  "segments_fy25": {
+   "cloud_software": [
+    49230,
+    30930
+   ],
+   "hardware": [
+    2936,
+    1918
+   ],
+   "services": [
+    5233,
+    993
+   ],
+   "total": [
+    57399,
+    33841
+   ]
+  },
+  "segment_recon_fy26": {
+   "rnd": -10272,
+   "gna": -1618,
+   "amort": -1671,
+   "restructuring_and_other": -1838,
+   "sbc_opseg": -1618,
+   "alloc_other": -395,
+   "interest": -4599,
+   "nonop": 3547,
+   "pretax": 19554
+  },
+  "geo_fy26": {
+   "americas": 44478,
+   "emea": 15297,
+   "apac": 7582
+  },
+  "geo_fy25": {
+   "americas": 36339,
+   "emea": 14025,
+   "apac": 7035
+  },
+  "offering_fy26": {
+   "cloud": 33989,
+   "saas": 15888,
+   "iaas": 18101,
+   "software": 24541,
+   "license": 4737,
+   "support": 19804,
+   "hardware": 3084,
+   "services": 5743
+  },
+  "offering_fy25": {
+   "cloud": 24506,
+   "saas": 14272,
+   "iaas": 10234,
+   "software": 24724,
+   "license": 5201,
+   "support": 19523,
+   "hardware": 2936,
+   "services": 5233
+  },
+  "customer_10pct_text": "No single customer accounted for 10% or more of our total revenues in fiscal 2026, 2025 or 2024.",
+  "rpo_31may2026_bn": 638,
+  "rpo_next12m_pct_31may2026": 0.12,
+  "rpo_next12m_text": "we expect to recognize approximately 12% as revenues over the next twelve months"
+ },
+ "lseg_beat_miss": {
+  "src": "CNBC earnings articles citing LSEG consensus (8 articles, 10/03/2025-14/12/2026)",
+  "tier": 2,
+  "rows": [
+   [
+    "Q3 FY25",
+    "10/03/2025",
+    1.47,
+    1.49,
+    14.13,
+    14.39,
+    "n/a"
+   ],
+   [
+    "Q4 FY25",
+    "11/06/2025",
+    1.7,
+    1.64,
+    15.9,
+    15.59,
+    "+8% AH"
+   ],
+   [
+    "Q1 FY26",
+    "09/09/2025",
+    1.47,
+    1.48,
+    14.93,
+    15.04,
+    "+30% next day"
+   ],
+   [
+    "Q2 FY26",
+    "10/12/2025",
+    2.26,
+    1.64,
+    16.06,
+    16.21,
+    "-11% AH"
+   ],
+   [
+    "Q3 FY26",
+    "10/03/2026",
+    1.79,
+    1.7,
+    17.19,
+    16.91,
+    "+10% AH"
+   ],
+   [
+    "Q4 FY26",
+    "10/06/2026",
+    2.03,
+    1.96,
+    19.18,
+    19.1,
+    "-10% AH"
+   ],
+   [
+    "Q1 FY27",
+    "10/09/2026",
+    1.92,
+    1.74,
+    19.35,
+    19.14,
+    "+4% AH"
+   ],
+   [
+    "Q2 FY27",
+    "14/12/2026",
+    2.04,
+    1.89,
+    22.1,
+    21.32,
+    "rose AH"
+   ]
+  ],
+  "cols": [
+   "quarter",
+   "date",
+   "eps_act",
+   "eps_est",
+   "rev_act_bn",
+   "rev_est_bn",
+   "reaction"
+  ],
+  "guidance_history": [
+   [
+    "Q3 FY26",
+    "rev +19-21%",
+    "EPS 1.70-1.74"
+   ],
+   [
+    "Q4 FY26",
+    "rev +19-20%",
+    "EPS 1.92-1.96"
+   ],
+   [
+    "Q1 FY27",
+    "rev +27-29%",
+    "EPS 1.72-1.76"
+   ],
+   [
+    "Q2 FY27",
+    "rev +30-34%",
+    "EPS 1.85-1.93"
+   ]
+  ],
+  "rpo_vs_streetaccount": [
+   [
+    "Q2 FY26",
+    523,
+    501.8
+   ],
+   [
+    "Q3 FY26",
+    553,
+    556
+   ],
+   [
+    "Q4 FY26",
+    638,
+    595.67
+   ],
+   [
+    "Q1 FY27",
+    664,
+    630.6
+   ],
+   [
+    "Q2 FY27",
+    638,
+    691.83
+   ]
+  ]
+ },
+ "ibkr_consensus_q2fy27": {
+  "src": "IBKR Earnings Insights (provider not named) 11-14/12/2026",
+  "tier": 2,
+  "eps_est": 1.82,
+  "rev_est": 21314378816,
+  "note": "differs from LSEG $1.89 - flagged"
+ },
+ "analyst_pts_15dec2026": {
+  "src": "CNBC 15/12/2026 'Oracle earnings beat the Street. What analysts are saying'",
+  "tier": 2,
+  "rows": [
+   [
+    "Wells Fargo",
+    "Overweight",
+    250
+   ],
+   [
+    "Citi",
+    "Buy",
+    270
+   ],
+   [
+    "UBS",
+    "Buy",
+    215
+   ],
+   [
+    "Morgan Stanley",
+    "Equal-weight",
+    180
+   ],
+   [
+    "Barclays",
+    "Overweight",
+    252
+   ],
+   [
+    "Deutsche Bank",
+    "Buy",
+    300
+   ]
+  ]
+ },
+ "openai_rpo_share": {
+  "src": "CNBC 11/06/2026 citing Bank of America; CNBC 15/12/2026 citing D.A. Davidson (Feb 2026)",
+  "tier": 2,
+  "bofa": ">50% of RPO from OpenAI",
+  "dadavidson": ">= $300bn of $523bn RPO tied to OpenAI"
+ },
+ "fy26_capital_raised": {
+  "src": "CNBC 11/06/2026",
+  "tier": 2,
+  "debt_bn": 43,
+  "equity_bn": 5,
+  "plan_jun2026_bn": 40
+ },
+ "cnbc_q2fy27_consensus": {
+  "src": "CNBC 14/12/2026 'Oracle beats on earnings and guidance as cloud revenue jumps 80%' https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html (published 14/12/2026 12:00 EST, updated 18:51 EST)",
+  "tier": 2,
+  "q3_rev_guide_mid_bn_cnbc": 23.72,
+  "q3_rev_consensus_bn": 23.35,
+  "q3_rev_consensus_provider": "LSEG",
+  "q3_cloud_guide_bn_cnbc": 15.8,
+  "q3_cloud_consensus_bn": 15.21,
+  "q3_cloud_consensus_provider": "StreetAccount",
+  "q3_eps_guide": [
+   2.03,
+   2.11
+  ],
+  "q3_eps_consensus": 2.03,
+  "q3_eps_consensus_provider": "NOT NAMED in article (average analyst estimate)",
+  "rpo_bn": 638,
+  "rpo_prev_bn": 664,
+  "rpo_consensus_bn": 691.83,
+  "rpo_consensus_provider": "StreetAccount",
+  "ah_move": "rose in extended trading (no magnitude)",
+  "fy27_guidance_change": "NOT IN ARTICLE",
+  "capex_note": "early delivery of data center capacity pulled related capital spending forward (paraphrase of CNBC)",
+  "reported_remarks": "CNBC-reported call remarks (Clay Magouyrk: cluster resold at 12% premium vs prior customer; CFO Hilary Maxson on RPO conversion) - not used as verbatim management quotes (transcript not accessed)"
+ },
+ "insider_form4_partial": {
+  "src": "SEC EDGAR insider transaction pages (Forms 4) for Oracle, CIK 1341439, read via web fetch 16/12/2026",
+  "tier": 1,
+  "window": "15/09/2026-07/12/2026 only (PARTIAL: earlier 12M not retrieved)",
+  "open_market_sales_sh": 36075,
+  "sellers": "2 officers (33,444 sh on 16 & 22/09/2026; 2,631 sh)",
+  "open_market_buys_sh": 25000,
+  "buyers": "1 director (29/09/2026)",
+  "other": "awards, vesting, tax-withholding only",
+  "dollar_values": "NOT FOUND",
+  "ellison_holding": "NOT FOUND"
+ },
+ "credit_ratings": {
+  "src": "S&P Global Ratings research update 09/07/2026 (spglobal.com); Moodys.com (late Jul 2026 outlook change; credit analysis 25/11/2026 conclusions NOT FOUND); CNBC (CDS at record early Dec 2026)",
+  "tier": 2,
+  "sp": "BBB- / A-3, outlook stable (downgraded from BBB on 09/07/2026); downgrade triggers: leverage > 4.5x sustained or no path to positive FOCF by FY2029 (CNBC cited 4x - conflict, S&P document wins)",
+  "moodys": "Baa2, outlook negative (late Jul 2026)",
+  "fitch": "NOT FOUND",
+  "nov2026_notes_rating_sp": "BBB-"
+ }
+}
