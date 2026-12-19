@@ -1,0 +1,22 @@
+key,signal,n,first,last,dates
+capvol_etf,"Capitulation volume (SOXX 2x, down day)",6,2026-10-15,2026-11-20,"15/10, 16/10, 30/10, 04/11, 05/11, 20/11"
+capvol,Capitulation volume (stocks 2x),1,2026-11-05,2026-11-05,05/11
+vix_inv,VIX above VIX3M,10,2026-11-05,2026-12-10,"05/11, 06/11, 17/11, 18/11, 19/11, 20/11, 23/11, 24/11, 25/11, 10/12"
+rsi30,Daily RSI < 30,2,2026-11-05,2026-11-20,"05/11, 20/11"
+dd40,40%+ below the 52-week high,6,2026-11-20,2026-12-15,"20/11, 24/11, 25/11, 10/12, 14/12, 15/12"
+vix35,VIX 35+,1,2026-11-20,2026-11-20,20/11
+rsidiv,Bullish RSI divergence,1,2026-11-20,2026-11-20,20/11
+br_u200_10,Breadth: <=10% above 200-day,2,2026-11-20,2026-11-24,"20/11, 24/11"
+thrust8,SOX up 8%+ in a day,2,2026-11-23,2026-12-17,"23/11, 17/12"
+vixfade,VIX fading from a 30+ peak,18,2026-11-23,2026-12-18,"23/11, 24/11, 27/11, 30/11, 01/12, 02/12, 03/12, 04/12, 07/12, 08/12, 09/12, 10/12, 11/12, 14/12, 15/12, 16/12, 17/12, 18/12"
+ftd,Follow-through day,5,2026-11-11,2026-12-03,"11/11, 27/11, 30/11, 01/12, 03/12"
+marker,Checklist bottom marker,3,2026-12-01,2026-12-17,"01/12, 03/12, 17/12"
+wrsi35,Weekly RSI < 35,0,,,
+wrsi30,Weekly RSI < 30,0,,,
+rsi25,Daily RSI < 25,0,,,
+gap25,25% below the 200-day,0,,,
+vix40,VIX 40+,0,,,
+br_lows50,Breadth: 50%+ at 52-week lows,0,,,
+above50,Reclaim the 50-day,0,,,
+above200,Reclaim the 200-day,0,,,
+br_thrust,Breadth thrust (<=15% -> 75%+ above 50-day),0,,,
